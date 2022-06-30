@@ -1,0 +1,12 @@
+# Collection of PyWr models for all major river basins in Myanmar
+* Irrawaddy: Contains Irrawaddy and Chindwin river basins
+* Salween: Contains Salween river basin
+* Sittaung: Contains Sittaung, Mekong, Rakhine and Tanintharyi river basins
+
+# Model information
+## Timestep
+Timestep of one week ("1W") was chosen as a result of a comparison study performed on all three models in which the reservoir volumes and release rates were compared in model reservoirs at three differnet timesteps: daily, weekly and monthly.
+For the time-step of 1M the water releases led to occasional emptying and overfilling of smaller reservoir present in the catchment as their hydraulic residence time (HRT) was smaller or on a similar time-scale to the time-step. A weekly timestep led to a significantly better performance whilst a 1D timestep did not offer much improvement. Hence, a weekly timestep was chosen to provide a good balance between model accuracy and the speed of execution.
+
+## Units
+

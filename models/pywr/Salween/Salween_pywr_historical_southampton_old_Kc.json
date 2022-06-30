@@ -1,0 +1,4257 @@
+{
+    "metadata": {
+        "title": "Salween River Basin - single scenario",
+        "description": "Salween River Basin model with historical input data",
+        "minimum_version": "1.0"
+    },
+    "timestepper": {
+        "start": "1979-01-31",
+        "end": "2016-12-31",
+        "timestep": 7
+    },
+    "recorders": {
+        "__Baluchaung (Upper)_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Baluchaung (Upper)_Turbine",
+            "water_elevation_parameter": "__Baluchaung (Upper)__:level",
+            "density": 1000,
+            "turbine_elevation": 977,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Baluchaung1_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Baluchaung1_Turbine",
+            "water_elevation_parameter": "__Baluchaung1__:level",
+            "density": 1000,
+            "turbine_elevation": 797,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Baluchaung2_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Baluchaung2_Turbine",
+            "water_elevation_parameter": "__Baluchaung2__:level",
+            "density": 1000,
+            "turbine_elevation": 365,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Baluchaung3_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Baluchaung3_Turbine",
+            "water_elevation_parameter": "__Baluchaung3__:level",
+            "density": 1000,
+            "turbine_elevation": 225,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hawkham (Upper)_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Hawkham (Upper)_Turbine",
+            "water_elevation_parameter": "__Hawkham (Upper)__:level",
+            "density": 1000,
+            "turbine_elevation": 86,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hpak Nam_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Hpak Nam_Turbine",
+            "water_elevation_parameter": "__Hpak Nam__:level",
+            "density": 1000,
+            "turbine_elevation": 622,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hpi Hseng_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Hpi Hseng_Turbine",
+            "water_elevation_parameter": "__Hpi Hseng__:level",
+            "density": 1000,
+            "turbine_elevation": 555,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hutgyi_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Hutgyi_Turbine",
+            "water_elevation_parameter": "__Hutgyi__:level",
+            "density": 1000,
+            "turbine_elevation": 10,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Keng Tawng_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Keng Tawng_Turbine",
+            "water_elevation_parameter": "__Keng Tawng__:level",
+            "density": 1000,
+            "turbine_elevation": 420,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Keng Tawng (Upper)_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Keng Tawng (Upper)_Turbine",
+            "water_elevation_parameter": "__Keng Tawng (Upper)__:level",
+            "density": 1000,
+            "turbine_elevation": 694,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__KunLong_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "KunLong_Turbine",
+            "water_elevation_parameter": "__KunLong__:level",
+            "density": 1000,
+            "turbine_elevation": 457,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Lam Pha_turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Lam Pha_turbine",
+            "water_elevation_parameter": "__Lam Pha__:level",
+            "density": 1000,
+            "turbine_elevation": 101,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000.0
+        },
+        "__Mantong_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Mantong_Turbine",
+            "water_elevation_parameter": "__ManTong__:level",
+            "density": 1000,
+            "turbine_elevation": 391,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__MongTon_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "MongTon_Turbine",
+            "water_elevation_parameter": "__Mong Ton__:level",
+            "density": 1000,
+            "turbine_elevation": 193,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Myet Taw Chaung_turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Myet Taw Chaung_turbine",
+            "water_elevation_parameter": "__Myet Taw Chaung__:level",
+            "density": 1000,
+            "turbine_elevation": 61,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000.0
+        },
+        "__Nam Hka_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Nam Hka_Turbine",
+            "water_elevation_parameter": "__Nam Hka__:level",
+            "density": 1000,
+            "turbine_elevation": 380,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Nam Pawn (Lower)_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Nam Pawn (Lower)_Turbine",
+            "water_elevation_parameter": "__Nam Pawn (Lower)__:level",
+            "density": 1000,
+            "turbine_elevation": 224,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Nam Pawn (Upper)_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Nam Pawn (Upper)_Turbine",
+            "water_elevation_parameter": "__Nam Pawn (Upper)__:level",
+            "density": 1000,
+            "turbine_elevation": 168,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Naopha_Turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Naopha_Turbine",
+            "water_elevation_parameter": "__Naopha__:level",
+            "density": 1000,
+            "turbine_elevation": 392,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Yunzalin_turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Yunzalin_turbine",
+            "water_elevation_parameter": "__Yunzalin__:level",
+            "density": 1000,
+            "turbine_elevation": 128,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000.0
+        },
+        "__Ywathit_turbine__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Ywathit_turbine",
+            "water_elevation_parameter": "__Ywathit__:level",
+            "density": 1000,
+            "turbine_elevation": 103,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        }
+    },
+    "parameters": {
+        "__catchment_Moe Byal_Irrigation__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Moe Byal_Irrigation__:flow"
+        },
+        "__catchment_Ngwe Taung_Irrigation__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Ngwe Taung_Irrigation__:flow"
+        },
+        "__catchment_Myet Taw Chaung_Downstream__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__Myet Taw Chaung_Downstream__:flow"
+        },
+        "__catchment_Baluchaung (Upper)__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Baluchaung (Upper)__:flow"
+        },
+        "__catchment_Baluchaung1__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Baluchaung1__:flow"
+        },
+        "__catchment_Baluchaung2__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Baluchaung2__:flow"
+        },
+        "__catchment_Bawlekhe_Station__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Bawlekhe_Station__:flow"
+        },
+        "__catchment_Hawkham (Upper)__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Hawkham (Upper)__:flow"
+        },
+        "__catchment_Hpaan_Station__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Hpaan_Station__:flow"
+        },
+        "__catchment_Hpak Nam__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Hpak Nam__:flow"
+        },
+        "__catchment_Hpi Hseng__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Hpi Hseng__:flow"
+        },
+        "__catchment_Hutgyi__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Hutgyi__:flow"
+        },
+        "__catchment_Keng Tawng__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Keng Tawng__:flow"
+        },
+        "__catchment_Keng Tawng (Upper)__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Keng Tawng (Upper)__:flow"
+        },
+        "__catchment_KunLong__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_KunLong__:flow"
+        },
+        "__catchment_KunLong_Station__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_KunLong_Station__:flow"
+        },
+        "__catchment_Lam Pha__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Lam Pha__:flow"
+        },
+        "__catchment_Mantong__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Mantong__:flow"
+        },
+        "__catchment_MongTon__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_MongTon__:flow"
+        },
+        "__catchment_Myet Taw Chaung__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Myet Taw Chaung__:flow"
+        },
+        "__catchment_Nam Hka__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Nam Hka__:flow"
+        },
+        "__catchment_Nam Pawn (Lower)__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Nam Pawn (Lower)__:flow"
+        },
+        "__catchment_Naopha__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Naopha__:flow"
+        },
+        "__catchment_Yunzalin__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Yunzalin__:flow"
+        },
+        "__catchment_Ywathit__:flow": {
+            "type": "dataframeparameter",
+            "url": "../../../model_inputs/Salween/historical/southampton/old_Kc/historical_catchment_flows.h5",
+            "index_col": "timestamp",
+            "column": "__catchment_Ywathit__:flow"
+        },
+        "__Moe Byal_Irrigation__": {
+            "type": "monthlyprofile",
+            "values": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        "__Moe Byal_Irrigation_return__": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.2,
+                "__Moe Byal_Irrigation__"
+            ]
+        },
+        "__Ngwe Taung_Irrigation__": {
+            "type": "monthlyprofile",
+            "values": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        "__Ngwe Taung_Irrigation_return__": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.2,
+                "__Ngwe Taung_Irrigation__"
+            ]
+        },
+        "__Baluchaung (Upper)__:level": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung (Upper)",
+            "volumes": [
+                2.2,
+                2.2
+            ],
+            "values": [
+                1140,
+                1140
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung (Upper)__:area": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung (Upper)",
+            "volumes": [
+                2.2,
+                2.2
+            ],
+            "values": [
+                9.7,
+                9.7
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung1__:level": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung1",
+            "volumes": [
+                2,
+                2
+            ],
+            "values": [
+                867,
+                867
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung1__:area": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung1",
+            "volumes": [
+                2,
+                2
+            ],
+            "values": [
+                0.0008,
+                0.0008
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung2__:level": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung2",
+            "volumes": [
+                2,
+                2
+            ],
+            "values": [
+                787,
+                787
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung2__:area": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung2",
+            "volumes": [
+                2,
+                2
+            ],
+            "values": [
+                0.02,
+                0.02
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung3__:level": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung3",
+            "volumes": [
+                2,
+                2
+            ],
+            "values": [
+                339,
+                339
+            ],
+            "kind": "linear"
+        },
+        "__Baluchaung3__:area": {
+            "type": "interpolatedvolume",
+            "node": "Baluchaung3",
+            "volumes": [
+                2,
+                2
+            ],
+            "values": [
+                0.024,
+                0.024
+            ],
+            "kind": "linear"
+        },
+        "__Hawkham (Upper)__:level": {
+            "type": "interpolatedvolume",
+            "node": "Hawkham (Upper)",
+            "volumes": [
+                333,
+                333
+            ],
+            "values": [
+                206,
+                206
+            ],
+            "kind": "linear"
+        },
+        "__Hawkham (Upper)__:area": {
+            "type": "interpolatedvolume",
+            "node": "Hawkham (Upper)",
+            "volumes": [
+                333,
+                333
+            ],
+            "values": [
+                15,
+                15
+            ],
+            "kind": "linear"
+        },
+        "__Hpak Nam__:level": {
+            "type": "interpolatedvolume",
+            "node": "Hpak Nam",
+            "volumes": [
+                20,
+                20
+            ],
+            "values": [
+                900,
+                900
+            ],
+            "kind": "linear"
+        },
+        "__Hpak Nam__:area": {
+            "type": "interpolatedvolume",
+            "node": "Hpak Nam",
+            "volumes": [
+                20,
+                20
+            ],
+            "values": [
+                2,
+                2
+            ],
+            "kind": "linear"
+        },
+        "__Hpi Hseng__:level": {
+            "type": "interpolatedvolume",
+            "node": "Hpi Hseng",
+            "volumes": [
+                4,
+                4
+            ],
+            "values": [
+                665,
+                665
+            ],
+            "kind": "linear"
+        },
+        "__Hpi Hseng__:area": {
+            "type": "interpolatedvolume",
+            "node": "Hpi Hseng",
+            "volumes": [
+                4,
+                4
+            ],
+            "values": [
+                1,
+                1
+            ],
+            "kind": "linear"
+        },
+        "__Hutgyi__:level": {
+            "type": "interpolatedvolume",
+            "node": "Hutgyi",
+            "volumes": [
+                509,
+                509
+            ],
+            "values": [
+                48,
+                48
+            ],
+            "kind": "linear"
+        },
+        "__Hutgyi__:area": {
+            "type": "interpolatedvolume",
+            "node": "Hutgyi",
+            "volumes": [
+                509,
+                509
+            ],
+            "values": [
+                27.1,
+                27.1
+            ],
+            "kind": "linear"
+        },
+        "__Keng Tawng__:level": {
+            "type": "interpolatedvolume",
+            "node": "Keng Tawng",
+            "volumes": [
+                0,
+                9,
+                61
+            ],
+            "values": [
+                542,
+                550,
+                560
+            ],
+            "kind": "linear"
+        },
+        "__Keng Tawng__:area": {
+            "type": "interpolatedvolume",
+            "node": "Keng Tawng",
+            "volumes": [
+                0,
+                9,
+                61
+            ],
+            "values": [
+                0.1,
+                0.1,
+                0.1
+            ],
+            "kind": "linear"
+        },
+        "__Keng Tawng (Upper)__:level": {
+            "type": "interpolatedvolume",
+            "node": "Keng Tawng (Upper)",
+            "volumes": [
+                0,
+                110,
+                128
+            ],
+            "values": [
+                693,
+                731,
+                740
+            ],
+            "kind": "linear"
+        },
+        "__Keng Tawng (Upper)__:area": {
+            "type": "interpolatedvolume",
+            "node": "Keng Tawng (Upper)",
+            "volumes": [
+                0,
+                110,
+                128
+            ],
+            "values": [
+                23.3,
+                23.3,
+                23.3
+            ],
+            "kind": "linear"
+        },
+        "__KunLong__:level": {
+            "type": "interpolatedvolume",
+            "node": "KunLong",
+            "volumes": [
+                691,
+                691
+            ],
+            "values": [
+                519,
+                519
+            ],
+            "kind": "linear"
+        },
+        "__KunLong__:area": {
+            "type": "interpolatedvolume",
+            "node": "KunLong",
+            "volumes": [
+                691,
+                691
+            ],
+            "values": [
+                65.4,
+                65.4
+            ],
+            "kind": "linear"
+        },
+        "__Lam Pha__:level": {
+            "type": "interpolatedvolume",
+            "node": "Lam Pha",
+            "volumes": [
+                5,
+                5
+            ],
+            "values": [
+                246,
+                246
+            ],
+            "kind": "linear"
+        },
+        "__Lam Pha__:area": {
+            "type": "interpolatedvolume",
+            "node": "Lam Pha",
+            "volumes": [
+                5,
+                5
+            ],
+            "values": [
+                10,
+                10
+            ],
+            "kind": "linear"
+        },
+        "__ManTong__:level": {
+            "type": "interpolatedvolume",
+            "node": "ManTong",
+            "volumes": [
+                0,
+                717,
+                1215
+            ],
+            "values": [
+                403,
+                477,
+                492
+            ],
+            "kind": "linear"
+        },
+        "__ManTong__:area": {
+            "type": "interpolatedvolume",
+            "node": "ManTong",
+            "volumes": [
+                0,
+                717,
+                1215
+            ],
+            "values": [
+                10.5,
+                10.5,
+                10.5
+            ],
+            "kind": "linear"
+        },
+        "__Mong Ton__:level": {
+            "type": "interpolatedvolume",
+            "node": "Mong Ton",
+            "volumes": [
+                0,
+                2401,
+                39800
+            ],
+            "values": [
+                207,
+                365,
+                395
+            ],
+            "kind": "linear"
+        },
+        "__Mong Ton__:area": {
+            "type": "interpolatedvolume",
+            "node": "Mong Ton",
+            "volumes": [
+                0,
+                2401,
+                39800
+            ],
+            "values": [
+                870,
+                870,
+                870
+            ],
+            "kind": "linear"
+        },
+        "__Myet Taw Chaung__:level": {
+            "type": "interpolatedvolume",
+            "node": "Myet Taw Chaung",
+            "volumes": [
+                4,
+                4
+            ],
+            "values": [
+                144,
+                144
+            ],
+            "kind": "linear"
+        },
+        "__Myet Taw Chaung__:area": {
+            "type": "interpolatedvolume",
+            "node": "Myet Taw Chaung",
+            "volumes": [
+                4,
+                4
+            ],
+            "values": [
+                4.7,
+                4.7
+            ],
+            "kind": "linear"
+        },
+        "__Nam Hka__:level": {
+            "type": "interpolatedvolume",
+            "node": "Nam Hka",
+            "volumes": [
+                0,
+                184,
+                450
+            ],
+            "values": [
+                406,
+                460,
+                483
+            ],
+            "kind": "linear"
+        },
+        "__Nam Hka__:area": {
+            "type": "interpolatedvolume",
+            "node": "Nam Hka",
+            "volumes": [
+                0,
+                184,
+                450
+            ],
+            "values": [
+                75.1,
+                75.1,
+                75.1
+            ],
+            "kind": "linear"
+        },
+        "__Nam Pawn (Lower)__:level": {
+            "type": "interpolatedvolume",
+            "node": "Nam Pawn (Lower)",
+            "volumes": [
+                526,
+                526
+            ],
+            "values": [
+                292,
+                292
+            ],
+            "kind": "linear"
+        },
+        "__Nam Pawn (Lower)__:area": {
+            "type": "interpolatedvolume",
+            "node": "Nam Pawn (Lower)",
+            "volumes": [
+                526,
+                526
+            ],
+            "values": [
+                12,
+                12
+            ],
+            "kind": "linear"
+        },
+        "__Nam Pawn (Upper)__:level": {
+            "type": "interpolatedvolume",
+            "node": "Nam Pawn (Upper)",
+            "volumes": [
+                7,
+                7
+            ],
+            "values": [
+                570,
+                570
+            ],
+            "kind": "linear"
+        },
+        "__Nam Pawn (Upper)__:area": {
+            "type": "interpolatedvolume",
+            "node": "Nam Pawn (Upper)",
+            "volumes": [
+                7,
+                7
+            ],
+            "values": [
+                4,
+                4
+            ],
+            "kind": "linear"
+        },
+        "__Naopha__:level": {
+            "type": "interpolatedvolume",
+            "node": "Naopha",
+            "volumes": [
+                445,
+                445
+            ],
+            "values": [
+                857,
+                857
+            ],
+            "kind": "linear"
+        },
+        "__Naopha__:area": {
+            "type": "interpolatedvolume",
+            "node": "Naopha",
+            "volumes": [
+                445,
+                445
+            ],
+            "values": [
+                23.8,
+                23.8
+            ],
+            "kind": "linear"
+        },
+        "__Yunzalin__:level": {
+            "type": "interpolatedvolume",
+            "node": "Yunzalin",
+            "volumes": [
+                450,
+                450
+            ],
+            "values": [
+                218,
+                218
+            ],
+            "kind": "linear"
+        },
+        "__Yunzalin__:area": {
+            "type": "interpolatedvolume",
+            "node": "Yunzalin",
+            "volumes": [
+                450,
+                450
+            ],
+            "values": [
+                40,
+                40
+            ],
+            "kind": "linear"
+        },
+        "__Ywathit__:level": {
+            "type": "interpolatedvolume",
+            "node": "Ywathit",
+            "volumes": [
+                0,
+                7427,
+                10757
+            ],
+            "values": [
+                110,
+                200,
+                215
+            ],
+            "kind": "linear"
+        },
+        "__Ywathit__:area": {
+            "type": "interpolatedvolume",
+            "node": "Ywathit",
+            "volumes": [
+                0,
+                7427,
+                10757
+            ],
+            "values": [
+                43.5,
+                43.5,
+                43.5
+            ],
+            "kind": "linear"
+        },
+        "__Keng Tawng__:rain_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_precipitation.h5",
+            "index_col": "timestamp",
+            "column": "Keng Tawng"
+        },
+        "__Keng Tawng__:rain": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Keng Tawng__:area",
+                "__Keng Tawng__:rain_mm"
+            ]
+        },
+        "__Keng Tawng__:evaporation_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_evaporation.h5",
+            "index_col": "timestamp",
+            "column": "Keng Tawng"
+        },
+        "__Keng Tawng__:evaporation": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Keng Tawng__:area",
+                "__Keng Tawng__:evaporation_mm"
+            ]
+        },
+        "__Keng Tawng (Upper)__:rain_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_precipitation.h5",
+            "index_col": "timestamp",
+            "column": "Keng Tawng (Upper)"
+        },
+        "__Keng Tawng (Upper)__:rain": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Keng Tawng (Upper)__:area",
+                "__Keng Tawng (Upper)__:rain_mm"
+            ]
+        },
+        "__Keng Tawng (Upper)__:evaporation_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_evaporation.h5",
+            "index_col": "timestamp",
+            "column": "Keng Tawng (Upper)"
+        },
+        "__Keng Tawng (Upper)__:evaporation": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Keng Tawng (Upper)__:area",
+                "__Keng Tawng (Upper)__:evaporation_mm"
+            ]
+        },
+        "__ManTong__:rain_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_precipitation.h5",
+            "index_col": "timestamp",
+            "column": "ManTong"
+        },
+        "__ManTong__:rain": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__ManTong__:area",
+                "__ManTong__:rain_mm"
+            ]
+        },
+        "__ManTong__:evaporation_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_evaporation.h5",
+            "index_col": "timestamp",
+            "column": "ManTong"
+        },
+        "__ManTong__:evaporation": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__ManTong__:area",
+                "__ManTong__:evaporation_mm"
+            ]
+        },
+        "__Mong Ton__:rain_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_precipitation.h5",
+            "index_col": "timestamp",
+            "column": "Mong Ton"
+        },
+        "__Mong Ton__:rain": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Mong Ton__:area",
+                "__Mong Ton__:rain_mm"
+            ]
+        },
+        "__Mong Ton__:evaporation_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_evaporation.h5",
+            "index_col": "timestamp",
+            "column": "Mong Ton"
+        },
+        "__Mong Ton__:evaporation": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Mong Ton__:area",
+                "__Mong Ton__:evaporation_mm"
+            ]
+        },
+        "__Nam Hka__:rain_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_precipitation.h5",
+            "index_col": "timestamp",
+            "column": "Nam Hka"
+        },
+        "__Nam Hka__:rain": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Nam Hka__:area",
+                "__Nam Hka__:rain_mm"
+            ]
+        },
+        "__Nam Hka__:evaporation_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_evaporation.h5",
+            "index_col": "timestamp",
+            "column": "Nam Hka"
+        },
+        "__Nam Hka__:evaporation": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Nam Hka__:area",
+                "__Nam Hka__:evaporation_mm"
+            ]
+        },
+        "__Ywathit__:rain_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_precipitation.h5",
+            "index_col": "timestamp",
+            "column": "Ywathit"
+        },
+        "__Ywathit__:rain": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Ywathit__:area",
+                "__Ywathit__:rain_mm"
+            ]
+        },
+        "__Ywathit__:evaporation_mm": {
+            "type": "dataframe",
+            "url": "../../../model_inputs/Salween/historical/baseline_reservoir_evaporation.h5",
+            "index_col": "timestamp",
+            "column": "Ywathit"
+        },
+        "__Ywathit__:evaporation": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                0.001,
+                "__Ywathit__:area",
+                "__Ywathit__:evaporation_mm"
+            ]
+        },
+        "__Baluchaung (Upper)_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 30
+        },
+        "__Baluchaung (Upper)__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Baluchaung (Upper)_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Baluchaung (Upper)__:level",
+            "density": 1000,
+            "min_head": 15,
+            "turbine_elevation": 977,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Baluchaung1_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 28
+        },
+        "__Baluchaung1__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Baluchaung1_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Baluchaung1__:level",
+            "density": 1000,
+            "min_head": 794,
+            "turbine_elevation": 797,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Baluchaung2_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 168
+        },
+        "__Baluchaung2__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Baluchaung2_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Baluchaung2__:level",
+            "density": 1000,
+            "min_head": 362,
+            "turbine_elevation": 365,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Baluchaung3_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 52
+        },
+        "__Baluchaung3__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Baluchaung3_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Baluchaung3__:level",
+            "density": 1000,
+            "min_head": 222,
+            "turbine_elevation": 225,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hawkham (Upper)_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 180
+        },
+        "__Hawkham (Upper)__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Hawkham (Upper)_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Hawkham (Upper)__:level",
+            "density": 1000,
+            "min_head": 15,
+            "turbine_elevation": 86,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hpak Nam_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 105
+        },
+        "__Hpak Nam__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Hpak Nam_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Hpak Nam__:level",
+            "density": 1000,
+            "min_head": 8,
+            "turbine_elevation": 622,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hpi Hseng_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 45
+        },
+        "__Hpi Hseng__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Hpi Hseng_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Hpi Hseng__:level",
+            "density": 1000,
+            "min_head": 5,
+            "turbine_elevation": 555,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Hutgyi_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 1360
+        },
+        "__Hutgyi__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Hutgyi_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Hutgyi__:level",
+            "density": 1000,
+            "min_head": 8,
+            "turbine_elevation": 10,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Keng Tawng_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 54
+        },
+        "__Keng Tawng__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Keng Tawng_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Keng Tawng__:level",
+            "density": 1000,
+            "min_head": 10,
+            "turbine_elevation": 420,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__linearstoragereleasecontrol_Keng Tawng__:control": {
+            "storage_node": "Keng Tawng",
+            "control_curves": [
+                0.975,
+                0.95,
+                0.925,
+                0.9,
+                0.875,
+                0.85,
+                0.825,
+                0.8,
+                0.775,
+                0.75,
+                0.725,
+                0.7,
+                0.675,
+                0.65,
+                0.625,
+                0.6,
+                0.575,
+                0.55,
+                0.5,
+                0.45,
+                0.4,
+                0.35,
+                0.3,
+                0.2
+            ],
+            "values": [
+                40.0,
+                37.5,
+                35.0,
+                30.0,
+                26.0,
+                25.0,
+                24.0,
+                23.0,
+                22.0,
+                21.0,
+                20.0,
+                18.0,
+                16.0,
+                15.0,
+                13.0,
+                12.0,
+                10.0,
+                8.0,
+                7.0,
+                6.0,
+                4.0,
+                2.0,
+                1.0,
+                0.5,
+                0.1,
+                0.0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        },
+        "__Keng Tawng (Upper)_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 51
+        },
+        "__Keng Tawng (Upper)__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Keng Tawng (Upper)_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Keng Tawng (Upper)__:level",
+            "density": 1000,
+            "min_head": 8,
+            "turbine_elevation": 694,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__linearstoragereleasecontrol_Keng Tawng (Upper)__:control": {
+            "storage_node": "Keng Tawng (Upper)",
+            "control_curves": [
+                0.99,
+                0.98,
+                0.97,
+                0.96,
+                0.95,
+                0.94,
+                0.93,
+                0.92,
+                0.91,
+                0.9,
+                0.89,
+                0.88,
+                0.87,
+                0.86,
+                0.85,
+                0.8,
+                0.75,
+                0.5,
+                0.25
+            ],
+            "values": [
+                60.0,
+                50.0,
+                40.0,
+                30.0,
+                20.0,
+                15.0,
+                14.0,
+                13.0,
+                12.0,
+                11.0,
+                10.0,
+                8.0,
+                6.0,
+                4.0,
+                2.0,
+                0.5,
+                0.1,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        },
+        "__KunLong_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 1400
+        },
+        "__KunLong__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__KunLong_Turbine__:power_capacity",
+            "water_elevation_parameter": "__KunLong__:level",
+            "density": 1000,
+            "min_head": 8,
+            "turbine_elevation": 457,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Lam Pha_turbine__:power_capacity": {
+            "type": "constant",
+            "value": 19.5
+        },
+        "__Lam Pha__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Lam Pha_turbine__:power_capacity",
+            "water_elevation_parameter": "__Lam Pha__:level",
+            "density": 1000,
+            "min_head": 15,
+            "turbine_elevation": 101,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000.0
+        },
+        "__Mantong_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 225
+        },
+        "__ManTong__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Mantong_Turbine__:power_capacity",
+            "water_elevation_parameter": "__ManTong__:level",
+            "density": 1000,
+            "min_head": 15,
+            "turbine_elevation": 391,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__linearstoragereleasecontrol_ManTong__:control": {
+            "storage_node": "ManTong",
+            "control_curves": [
+                0.975,
+                0.95,
+                0.925,
+                0.9,
+                0.875,
+                0.85,
+                0.825,
+                0.8,
+                0.775,
+                0.75,
+                0.725,
+                0.7,
+                0.675,
+                0.65,
+                0.625,
+                0.6,
+                0.59,
+                0.5,
+                0.25
+            ],
+            "values": [
+                30.0,
+                28.0,
+                26.0,
+                24.0,
+                22.0,
+                20.0,
+                18.0,
+                16.0,
+                14.0,
+                13.0,
+                12.0,
+                10.0,
+                8.0,
+                4.0,
+                2.0,
+                1.0,
+                0.5,
+                0.1,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        },
+        "__MongTon_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 7000
+        },
+        "__MongTon__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__MongTon_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Mong Ton__:level",
+            "density": 1000,
+            "min_head": 30,
+            "turbine_elevation": 193,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__linearstoragereleasecontrol_MongTon__:control": {
+            "storage_node": "Mong Ton",
+            "control_curves": [
+                0.95,
+                0.9,
+                0.85,
+                0.8,
+                0.75,
+                0.7,
+                0.65,
+                0.6,
+                0.575,
+                0.55,
+                0.5,
+                0.45,
+                0.4,
+                0.375,
+                0.35,
+                0.325,
+                0.3,
+                0.25,
+                0.2,
+                0.15,
+                0.125,
+                0.1,
+                0.05
+            ],
+            "values": [
+                200.0,
+                180.0,
+                160.0,
+                150.0,
+                120.0,
+                110.0,
+                100.0,
+                90.0,
+                80.0,
+                70.0,
+                60.0,
+                50.0,
+                40.0,
+                30.0,
+                25.0,
+                20.0,
+                10.0,
+                5.0,
+                2.0,
+                0.5,
+                0.25,
+                0.1,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        },
+        "__Myet Taw Chaung_turbine__:power_capacity": {
+            "type": "constant",
+            "value": 10
+        },
+        "__Myet Taw Chaung__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Myet Taw Chaung_turbine__:power_capacity",
+            "water_elevation_parameter": "__Myet Taw Chaung__:level",
+            "density": 1000,
+            "min_head": 8,
+            "turbine_elevation": 61,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000.0
+        },
+        "__Nam Hka_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 210
+        },
+        "__Nam Hka__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Nam Hka_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Nam Hka__:level",
+            "density": 1000,
+            "min_head": 23,
+            "turbine_elevation": 380,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__linearstoragereleasecontrol_Nam Hka__:control": {
+            "storage_node": "Nam Hka",
+            "control_curves": [
+                0.95,
+                0.9,
+                0.875,
+                0.825,
+                0.8,
+                0.75,
+                0.7,
+                0.65,
+                0.55,
+                0.5,
+                0.475,
+                0.45,
+                0.425,
+                0.4,
+                0.375
+            ],
+            "values": [
+                80.0,
+                75.0,
+                70.0,
+                50.0,
+                30.0,
+                20.0,
+                18.0,
+                16.0,
+                9.0,
+                7.0,
+                6.0,
+                5.0,
+                4.0,
+                2.0,
+                0.5,
+                0.25,
+                0.0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        },
+        "__Nam Pawn (Lower)_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 105
+        },
+        "__Nam Pawn (Lower)__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Nam Pawn (Lower)_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Nam Pawn (Lower)__:level",
+            "density": 1000,
+            "min_head": 7,
+            "turbine_elevation": 224,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Nam Pawn (Upper)_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 150
+        },
+        "__Nam Pawn (Upper)__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Nam Pawn (Upper)_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Nam Pawn (Upper)__:level",
+            "density": 1000,
+            "min_head": 10,
+            "turbine_elevation": 168,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Naopha_Turbine__:power_capacity": {
+            "type": "constant",
+            "value": 1200
+        },
+        "__Naopha__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Naopha_Turbine__:power_capacity",
+            "water_elevation_parameter": "__Naopha__:level",
+            "density": 1000,
+            "min_head": 5,
+            "turbine_elevation": 392,
+            "efficiency": 0.9,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__Yunzalin_turbine__:power_capacity": {
+            "type": "constant",
+            "value": 100
+        },
+        "__Yunzalin__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Yunzalin_turbine__:power_capacity",
+            "water_elevation_parameter": "__Yunzalin__:level",
+            "density": 1000,
+            "min_head": 10,
+            "turbine_elevation": 128,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000.0
+        },
+        "__Ywathit_turbine__:power_capacity": {
+            "type": "constant",
+            "value": 4000
+        },
+        "__Ywathit__:max_power_flow": {
+            "type": "HydropowerTargetParameter",
+            "target": "__Ywathit_turbine__:power_capacity",
+            "water_elevation_parameter": "__Ywathit__:level",
+            "density": 1000,
+            "min_head": 14,
+            "turbine_elevation": 103,
+            "efficiency": 0.85,
+            "energy_unit_conversion": 1.15741e-11,
+            "flow_unit_conversion": 1000000
+        },
+        "__linearstoragereleasecontrol_Ywathit__:control": {
+            "storage_node": "Ywathit",
+            "control_curves": [
+                0.99,
+                0.98,
+                0.97,
+                0.96,
+                0.95,
+                0.94,
+                0.93,
+                0.92,
+                0.91,
+                0.9,
+                0.88,
+                0.86,
+                0.84,
+                0.82,
+                0.8,
+                0.79,
+                0.78,
+                0.76,
+                0.74,
+                0.72
+            ],
+            "values": [
+                320,
+                310,
+                300,
+                280,
+                260,
+                250,
+                240,
+                230,
+                220,
+                210,
+                200,
+                180,
+                160,
+                140,
+                120,
+                110,
+                80,
+                50,
+                40,
+                20,
+                10,
+                0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        }
+    },
+    "nodes": [
+        {
+            "name": "Baluchaung (Upper)",
+            "comment": "Under-Construction",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 2.2,
+            "min_volume": 2.2,
+            "max_volume": 2.2,
+            "position": {
+                "geographic": [
+                    96.7817,
+                    20.4843
+                ]
+            }
+        },
+        {
+            "name": "Baluchaung (Upper)_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    96.8226,
+                    20.4198
+                ]
+            },
+            "max_flow": "__Baluchaung (Upper)__:max_power_flow"
+        },
+        {
+            "name": "Baluchaung Confluence",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3979,
+                    19.5417
+                ]
+            }
+        },
+        {
+            "name": "Baluchaung1",
+            "comment": "Built",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 2,
+            "min_volume": 2,
+            "max_volume": 2,
+            "position": {
+                "geographic": [
+                    97.2872,
+                    19.648
+                ]
+            }
+        },
+        {
+            "name": "Baluchaung1_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.3126,
+                    19.6431
+                ]
+            },
+            "max_flow": "__Baluchaung1__:max_power_flow"
+        },
+        {
+            "name": "Baluchaung2",
+            "comment": "Built",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 2,
+            "min_volume": 2,
+            "max_volume": 2,
+            "position": {
+                "geographic": [
+                    97.358,
+                    19.5569
+                ]
+            }
+        },
+        {
+            "name": "Baluchaung2_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.3717,
+                    19.5607
+                ]
+            },
+            "max_flow": "__Baluchaung2__:max_power_flow"
+        },
+        {
+            "name": "Baluchaung3",
+            "comment": "Built",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 2,
+            "min_volume": 2,
+            "max_volume": 2,
+            "position": {
+                "geographic": [
+                    97.3824,
+                    19.5491
+                ]
+            }
+        },
+        {
+            "name": "Baluchaung3_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.3885,
+                    19.5585
+                ]
+            },
+            "max_flow": "__Baluchaung3__:max_power_flow"
+        },
+        {
+            "name": "Bawlekhe_Station",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3433,
+                    19.1681
+                ]
+            }
+        },
+        {
+            "name": "catchment_Baluchaung (Upper)",
+            "type": "catchment",
+            "flow": "__catchment_Baluchaung (Upper)__:flow",
+            "position": {
+                "geographic": [
+                    96.7201,
+                    20.5419
+                ]
+            }
+        },
+        {
+            "name": "catchment_Baluchaung1",
+            "type": "catchment",
+            "flow": "__catchment_Baluchaung1__:flow",
+            "position": {
+                "geographic": [
+                    97.3074,
+                    19.6874
+                ]
+            }
+        },
+        {
+            "name": "catchment_Baluchaung2",
+            "type": "catchment",
+            "flow": "__catchment_Baluchaung2__:flow",
+            "position": {
+                "geographic": [
+                    97.3345,
+                    19.5356
+                ]
+            }
+        },
+        {
+            "name": "catchment_Bawlekhe_Station",
+            "type": "catchment",
+            "flow": "__catchment_Bawlekhe_Station__:flow",
+            "position": {
+                "geographic": [
+                    97.2436,
+                    19.1731
+                ]
+            }
+        },
+        {
+            "name": "catchment_Hawkham (Upper)",
+            "type": "catchment",
+            "flow": "__catchment_Hawkham (Upper)__:flow",
+            "position": {
+                "geographic": [
+                    97.3545,
+                    19.3167
+                ]
+            }
+        },
+        {
+            "name": "catchment_Hpaan_Station",
+            "type": "catchment",
+            "flow": "__catchment_Hpaan_Station__:flow",
+            "position": {
+                "geographic": [
+                    97.6717,
+                    16.8442
+                ]
+            }
+        },
+        {
+            "name": "catchment_Hpak Nam",
+            "type": "catchment",
+            "flow": "__catchment_Hpak Nam__:flow",
+            "position": {
+                "geographic": [
+                    97.4185,
+                    20.2693
+                ]
+            }
+        },
+        {
+            "name": "catchment_Hpi Hseng",
+            "type": "catchment",
+            "flow": "__catchment_Hpi Hseng__:flow",
+            "position": {
+                "geographic": [
+                    97.3667,
+                    20.1427
+                ]
+            }
+        },
+        {
+            "name": "catchment_Hutgyi",
+            "type": "catchment",
+            "flow": "__catchment_Hutgyi__:flow",
+            "position": {
+                "geographic": [
+                    97.796,
+                    17.6152
+                ]
+            }
+        },
+        {
+            "name": "catchment_Keng Tawng",
+            "type": "catchment",
+            "flow": "__catchment_Keng Tawng__:flow",
+            "position": {
+                "geographic": [
+                    98.3739,
+                    20.6702
+                ]
+            }
+        },
+        {
+            "name": "catchment_Keng Tawng (Upper)",
+            "type": "catchment",
+            "flow": "__catchment_Keng Tawng (Upper)__:flow",
+            "position": {
+                "geographic": [
+                    98.1005,
+                    20.8321
+                ]
+            }
+        },
+        {
+            "name": "catchment_KunLong",
+            "type": "catchment",
+            "flow": "__catchment_KunLong__:flow",
+            "position": {
+                "geographic": [
+                    98.6527,
+                    23.5995
+                ]
+            }
+        },
+        {
+            "name": "catchment_KunLong_Station",
+            "type": "catchment",
+            "flow": "__catchment_KunLong_Station__:flow",
+            "position": {
+                "geographic": [
+                    98.6709,
+                    23.4676
+                ]
+            }
+        },
+        {
+            "name": "catchment_Lam Pha",
+            "type": "catchment",
+            "flow": "__catchment_Lam Pha__:flow",
+            "position": {
+                "geographic": [
+                    98.4353,
+                    16.2486
+                ]
+            }
+        },
+        {
+            "name": "catchment_Mantong",
+            "type": "catchment",
+            "flow": "__catchment_Mantong__:flow",
+            "position": {
+                "geographic": [
+                    98.622,
+                    23.012
+                ]
+            }
+        },
+        {
+            "name": "catchment_Moe Byal_Irrigation",
+            "type": "catchment",
+            "flow": "__catchment_Moe Byal_Irrigation__:flow",
+            "position": {
+                "geographic": [
+                    97.1087,
+                    19.8957
+                ]
+            }
+        },
+        {
+            "name": "catchment_MongTon",
+            "type": "catchment",
+            "flow": "__catchment_MongTon__:flow",
+            "position": {
+                "geographic": [
+                    98.6486,
+                    20.6452
+                ]
+            }
+        },
+        {
+            "name": "catchment_Myet Taw Chaung",
+            "type": "catchment",
+            "flow": "__catchment_Myet Taw Chaung__:flow",
+            "position": {
+                "geographic": [
+                    98.1856,
+                    15.6143
+                ]
+            }
+        },
+        {
+            "name": "catchment_Nam Hka",
+            "type": "catchment",
+            "flow": "__catchment_Nam Hka__:flow",
+            "position": {
+                "geographic": [
+                    99.0576,
+                    21.8559
+                ]
+            }
+        },
+        {
+            "name": "catchment_Nam Pawn (Lower)",
+            "type": "catchment",
+            "flow": "__catchment_Nam Pawn (Lower)__:flow",
+            "position": {
+                "geographic": [
+                    97.4503,
+                    19.5432
+                ]
+            }
+        },
+        {
+            "name": "catchment_Naopha",
+            "type": "catchment",
+            "flow": "__catchment_Naopha__:flow",
+            "position": {
+                "geographic": [
+                    98.5356,
+                    23.0287
+                ]
+            }
+        },
+        {
+            "name": "catchment_Ngwe Taung_Irrigation",
+            "type": "catchment",
+            "flow": "__catchment_Ngwe Taung_Irrigation__:flow",
+            "position": {
+                "geographic": [
+                    97.1771,
+                    19.7249
+                ]
+            }
+        },
+        {
+            "name": "catchment_Yunzalin",
+            "type": "catchment",
+            "flow": "__catchment_Yunzalin__:flow",
+            "position": {
+                "geographic": [
+                    97.2905,
+                    18.3557
+                ]
+            }
+        },
+        {
+            "name": "catchment_Ywathit",
+            "type": "catchment",
+            "flow": "__catchment_Ywathit__:flow",
+            "position": {
+                "geographic": [
+                    97.6779,
+                    19.2439
+                ]
+            }
+        },
+        {
+            "name": "ControlSpill_Keng Tawng",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.3033,
+                    20.5745
+                ]
+            }
+        },
+        {
+            "name": "ControlSpill_Keng Tawng (Upper)",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.2699,
+                    20.7478
+                ]
+            }
+        },
+        {
+            "name": "ControlSpill_Mantong",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.5529,
+                    22.9642
+                ]
+            }
+        },
+        {
+            "name": "ControlSpill_MongTon",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.4266,
+                    20.2723
+                ]
+            }
+        },
+        {
+            "name": "ControlSpill_Nam Hka",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.9101,
+                    21.6281
+                ]
+            }
+        },
+        {
+            "name": "ControlSpill_Ywathit",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4868,
+                    18.9889
+                ]
+            }
+        },
+        {
+            "name": "Hawkham (Upper)",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 333,
+            "min_volume": 333,
+            "max_volume": 333,
+            "position": {
+                "geographic": [
+                    97.3997,
+                    19.2134
+                ]
+            }
+        },
+        {
+            "name": "Hawkham (Upper)_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.3554,
+                    19.2084
+                ]
+            },
+            "max_flow": "__Hawkham (Upper)__:max_power_flow"
+        },
+        {
+            "name": "Hpaan_Station",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.6167,
+                    16.8754
+                ]
+            }
+        },
+        {
+            "name": "Hpak Nam",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 20,
+            "min_volume": 20,
+            "max_volume": 20,
+            "position": {
+                "geographic": [
+                    97.4531,
+                    20.2104
+                ]
+            }
+        },
+        {
+            "name": "Hpak Nam_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.4264,
+                    20.1789
+                ]
+            },
+            "max_flow": "__Hpak Nam__:max_power_flow"
+        },
+        {
+            "name": "Hpi Hseng",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 4,
+            "min_volume": 4,
+            "max_volume": 4,
+            "position": {
+                "geographic": [
+                    97.435,
+                    20.1179
+                ]
+            }
+        },
+        {
+            "name": "Hpi Hseng_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.4239,
+                    20.1079
+                ]
+            },
+            "max_flow": "__Hpi Hseng__:max_power_flow"
+        },
+        {
+            "name": "Hutgyi",
+            "type": "storage",
+            "cost": -1000,
+            "initial_volume": 509,
+            "min_volume": 509,
+            "max_volume": 509,
+            "position": {
+                "geographic": [
+                    97.7466,
+                    17.5273
+                ]
+            }
+        },
+        {
+            "name": "Hutgyi_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.7765,
+                    17.4368
+                ]
+            },
+            "max_flow": "__Hutgyi__:max_power_flow"
+        },
+        {
+            "name": "Keng Tawng",
+            "comment": "Built",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 61,
+            "min_volume": 9,
+            "max_volume": 61,
+            "position": {
+                "geographic": [
+                    98.2927,
+                    20.5986
+                ]
+            }
+        },
+        {
+            "name": "Keng Tawng (Upper)",
+            "comment": "Under-construction",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 128,
+            "min_volume": 110,
+            "max_volume": 128,
+            "position": {
+                "geographic": [
+                    98.1838,
+                    20.7453
+                ]
+            }
+        },
+        {
+            "name": "Keng Tawng (Upper)_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.3084,
+                    20.7945
+                ]
+            },
+            "max_flow": "__Keng Tawng (Upper)__:max_power_flow"
+        },
+        {
+            "name": "Keng Tawng_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.3393,
+                    20.5602
+                ]
+            },
+            "max_flow": "__Keng Tawng__:max_power_flow"
+        },
+        {
+            "name": "KunLong",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 691,
+            "min_volume": 691,
+            "max_volume": 691,
+            "position": {
+                "geographic": [
+                    98.6109,
+                    23.5316
+                ]
+            }
+        },
+        {
+            "name": "KunLong_Station",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.6549,
+                    23.4152
+                ]
+            }
+        },
+        {
+            "name": "KunLong_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.6255,
+                    23.4977
+                ]
+            },
+            "max_flow": "__KunLong__:max_power_flow"
+        },
+        {
+            "name": "Lam Pha",
+            "comment": "Identified",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 5,
+            "min_volume": 5,
+            "max_volume": 5,
+            "position": {
+                "geographic": [
+                    98.1512,
+                    16.5014
+                ]
+            }
+        },
+        {
+            "name": "Lam Pha_turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.109,
+                    16.5822
+                ]
+            },
+            "max_flow": "__Lam Pha__:max_power_flow"
+        },
+        {
+            "name": "linearstoragereleasecontrol_Keng Tawng",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.3121,
+                    20.5868
+                ]
+            },
+            "max_flow": "__linearstoragereleasecontrol_Keng Tawng__:control"
+        },
+        {
+            "name": "linearstoragereleasecontrol_Keng Tawng (Upper)",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.2387,
+                    20.7843
+                ]
+            },
+            "max_flow": "__linearstoragereleasecontrol_Keng Tawng (Upper)__:control"
+        },
+        {
+            "name": "linearstoragereleasecontrol_ManTong",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.5683,
+                    22.9615
+                ]
+            },
+            "max_flow": "__linearstoragereleasecontrol_ManTong__:control"
+        },
+        {
+            "name": "linearstoragereleasecontrol_MongTon",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.5855,
+                    20.3539
+                ]
+            },
+            "max_flow": "__linearstoragereleasecontrol_MongTon__:control"
+        },
+        {
+            "name": "linearstoragereleasecontrol_Nam Hka",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.8783,
+                    21.6796
+                ]
+            },
+            "max_flow": "__linearstoragereleasecontrol_Nam Hka__:control"
+        },
+        {
+            "name": "linearstoragereleasecontrol_Ywathit",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.5766,
+                    19.0428
+                ]
+            },
+            "max_flow": "__linearstoragereleasecontrol_Ywathit__:control"
+        },
+        {
+            "name": "link_10",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.5234,
+                    22.9511
+                ]
+            }
+        },
+        {
+            "name": "link_14",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.8804,
+                    21.5368
+                ]
+            }
+        },
+        {
+            "name": "link_19",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.5009,
+                    20.0873
+                ]
+            }
+        },
+        {
+            "name": "link_19:19:52",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.356,
+                    19.1794
+                ]
+            }
+        },
+        {
+            "name": "link_2",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.5935,
+                    23.4714
+                ]
+            }
+        },
+        {
+            "name": "link_22",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.3217,
+                    20.7193
+                ]
+            }
+        },
+        {
+            "name": "link_22:28:57",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3778,
+                    19.5519
+                ]
+            }
+        },
+        {
+            "name": "link_23:33:47",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.7237,
+                    16.4566
+                ]
+            }
+        },
+        {
+            "name": "link_27",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.2915,
+                    20.5574
+                ]
+            }
+        },
+        {
+            "name": "link_32",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.4084,
+                    18.8224
+                ]
+            }
+        },
+        {
+            "name": "link_33",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.327,
+                    18.882
+                ]
+            }
+        },
+        {
+            "name": "link_35",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.7228,
+                    17.3909
+                ]
+            }
+        },
+        {
+            "name": "link_37",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.2994,
+                    19.6246
+                ]
+            }
+        },
+        {
+            "name": "link_4",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.5113,
+                    22.957
+                ]
+            }
+        },
+        {
+            "name": "link_41",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3927,
+                    19.5511
+                ]
+            }
+        },
+        {
+            "name": "link_42",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3988,
+                    19.5516
+                ]
+            }
+        },
+        {
+            "name": "link_43",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.6685,
+                    17.3785
+                ]
+            }
+        },
+        {
+            "name": "link_59",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.431,
+                    20.0901
+                ]
+            }
+        },
+        {
+            "name": "link_61",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.4343,
+                    20.1466
+                ]
+            }
+        },
+        {
+            "name": "link_63",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.4033,
+                    19.9985
+                ]
+            }
+        },
+        {
+            "name": "link_65",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3996,
+                    19.5548
+                ]
+            }
+        },
+        {
+            "name": "link_66",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.3771,
+                    18.233
+                ]
+            }
+        },
+        {
+            "name": "link_67",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.0314,
+                    16.5814
+                ]
+            }
+        },
+        {
+            "name": "link_68",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.9629,
+                    16.1336
+                ]
+            }
+        },
+        {
+            "name": "link_69",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    96.8776,
+                    20.5373
+                ]
+            }
+        },
+        {
+            "name": "link_7",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.5501,
+                    22.9528
+                ]
+            }
+        },
+        {
+            "name": "link_70",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.9054,
+                    20.4753
+                ]
+            }
+        },
+        {
+            "name": "link_9",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    98.537,
+                    22.9608
+                ]
+            }
+        },
+        {
+            "name": "ManTong",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 1215,
+            "min_volume": 717,
+            "max_volume": 1215,
+            "position": {
+                "geographic": [
+                    98.5571,
+                    22.9747
+                ]
+            }
+        },
+        {
+            "name": "Mantong_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.5692,
+                    22.9492
+                ]
+            },
+            "max_flow": "__ManTong__:max_power_flow"
+        },
+        {
+            "name": "Moe Byal_Irrigation",
+            "comment": "7251 ha",
+            "type": "output",
+            "max_flow": "__Moe Byal_Irrigation__",
+            "position": {
+                "geographic": [
+                    97.2888,
+                    19.8617
+                ]
+            }
+        },
+        {
+            "name": "Moe Byal_Irrigation_Abstraction",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.1943,
+                    19.8163
+                ]
+            }
+        },
+        {
+            "name": "Moe Byal_Irrigation_Merge",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.1254,
+                    19.6807
+                ]
+            }
+        },
+        {
+            "name": "Moe Byal_Irrigation_return",
+            "type": "catchment",
+            "position": {
+                "geographic": [
+                    96.9858,
+                    19.716
+                ]
+            },
+            "flow": "__Moe Byal_Irrigation_return__",
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Moe Byal_Irrigation_Rivergauge",
+            "type": "rivergauge",
+            "position": {
+                "geographic": [
+                    97.11,
+                    19.7336
+                ]
+            }
+        },
+        {
+            "name": "Moe Byal_Irrigation_Split",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.0868,
+                    19.7929
+                ]
+            }
+        },
+        {
+            "name": "Mong Ton",
+            "type": "storage",
+            "cost": -1000,
+            "initial_volume": 39800,
+            "min_volume": 2401,
+            "max_volume": 39800,
+            "position": {
+                "geographic": [
+                    98.6488,
+                    20.456
+                ]
+            }
+        },
+        {
+            "name": "MongTon_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.6225,
+                    20.2399
+                ]
+            },
+            "max_flow": "__MongTon__:max_power_flow"
+        },
+        {
+            "name": "Myet Taw Chaung",
+            "comment": "Identified",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 4,
+            "min_volume": 4,
+            "max_volume": 4,
+            "position": {
+                "geographic": [
+                    97.9466,
+                    15.9978
+                ]
+            }
+        },
+        {
+            "name": "catchment_Myet Taw Chaung_Downstream",
+            "type": "catchment",
+            "flow": "__catchment_Myet Taw Chaung_Downstream__:flow",
+            "position": {
+                "geographic": [
+                    98.0151,
+                    16.4184
+                ]
+            }
+        },
+        {
+            "name": "Myet Taw Chaung_turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.0219,
+                    16.0787
+                ]
+            },
+            "max_flow": "__Myet Taw Chaung__:max_power_flow"
+        },
+        {
+            "name": "Nam Hka",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 450,
+            "min_volume": 184,
+            "max_volume": 450,
+            "position": {
+                "geographic": [
+                    98.9499,
+                    21.7339
+                ]
+            }
+        },
+        {
+            "name": "Nam Hka_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.8352,
+                    21.6265
+                ]
+            },
+            "max_flow": "__Nam Hka__:max_power_flow"
+        },
+        {
+            "name": "Nam Pawn (Lower)",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 526,
+            "min_volume": 526,
+            "max_volume": 526,
+            "position": {
+                "geographic": [
+                    97.4084,
+                    19.558
+                ]
+            }
+        },
+        {
+            "name": "Nam Pawn (Lower)_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.4008,
+                    19.5621
+                ]
+            },
+            "max_flow": "__Nam Pawn (Lower)__:max_power_flow"
+        },
+        {
+            "name": "Nam Pawn (Upper)",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 7,
+            "min_volume": 7,
+            "max_volume": 7,
+            "position": {
+                "geographic": [
+                    97.4374,
+                    20.062
+                ]
+            }
+        },
+        {
+            "name": "Nam Pawn (Upper)_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.4027,
+                    20.0407
+                ]
+            },
+            "max_flow": "__Nam Pawn (Upper)__:max_power_flow"
+        },
+        {
+            "name": "Nam Teng Confluence",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.7315,
+                    19.8271
+                ]
+            }
+        },
+        {
+            "name": "Naopha",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 445,
+            "min_volume": 445,
+            "max_volume": 445,
+            "position": {
+                "geographic": [
+                    98.4994,
+                    22.9872
+                ]
+            }
+        },
+        {
+            "name": "Naopha_Turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    98.5181,
+                    22.981
+                ]
+            },
+            "max_flow": "__Naopha__:max_power_flow"
+        },
+        {
+            "name": "Ngwe Taung_Irrigation",
+            "comment": "2546 ha",
+            "type": "output",
+            "max_flow": "__Ngwe Taung_Irrigation__",
+            "position": {
+                "geographic": [
+                    97.1957,
+                    19.5353
+                ]
+            }
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_Abstraction",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.1865,
+                    19.6048
+                ]
+            }
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_Merge",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.2572,
+                    19.6713
+                ]
+            }
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_return",
+            "type": "catchment",
+            "position": {
+                "geographic": [
+                    97.2718,
+                    19.7448
+                ]
+            },
+            "flow": "__Ngwe Taung_Irrigation_return__",
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_Rivergauge",
+            "type": "rivergauge",
+            "position": {
+                "geographic": [
+                    97.2267,
+                    19.6761
+                ]
+            }
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_Split",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.1873,
+                    19.6674
+                ]
+            }
+        },
+        {
+            "name": "outflow_Salween",
+            "type": "output",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.6147,
+                    16.5035
+                ]
+            }
+        },
+        {
+            "name": "Spill_Baluchaung1",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.2775,
+                    19.6277
+                ]
+            }
+        },
+        {
+            "name": "Spill_Baluchaung2",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.37,
+                    19.5493
+                ]
+            }
+        },
+        {
+            "name": "Spill_Baluchaung3",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.3904,
+                    19.5442
+                ]
+            }
+        },
+        {
+            "name": "Spill_Hawkham (Upper)",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.3912,
+                    19.1791
+                ]
+            }
+        },
+        {
+            "name": "Spill_Hpak Nam",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4675,
+                    20.1758
+                ]
+            }
+        },
+        {
+            "name": "Spill_Hpi Hseng",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4435,
+                    20.1047
+                ]
+            }
+        },
+        {
+            "name": "Spill_Hutgyi",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.7146,
+                    17.4649
+                ]
+            }
+        },
+        {
+            "name": "Spill_Keng Tawng",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.2676,
+                    20.5789
+                ]
+            }
+        },
+        {
+            "name": "Spill_Keng Tawng (Upper)",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.2296,
+                    20.6985
+                ]
+            }
+        },
+        {
+            "name": "Spill_KunLong",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.574,
+                    23.5075
+                ]
+            }
+        },
+        {
+            "name": "Spill_Lam Pha",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.0536,
+                    16.4918
+                ]
+            }
+        },
+        {
+            "name": "Spill_Mantong",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.5432,
+                    22.9721
+                ]
+            }
+        },
+        {
+            "name": "Spill_MongTon",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.8098,
+                    20.2372
+                ]
+            }
+        },
+        {
+            "name": "spill_Myet Taw Chaung",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.8882,
+                    16.0908
+                ]
+            }
+        },
+        {
+            "name": "Spill_Nam Hka",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.9992,
+                    21.6679
+                ]
+            }
+        },
+        {
+            "name": "Spill_Nam Pawn (Lower)",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4064,
+                    19.5514
+                ]
+            }
+        },
+        {
+            "name": "Spill_Nam Pawn (Upper)",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4339,
+                    20.0272
+                ]
+            }
+        },
+        {
+            "name": "Spill_Naopha",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    98.492,
+                    22.9715
+                ]
+            }
+        },
+        {
+            "name": "Spill_Yunzalin",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4042,
+                    18.2561
+                ]
+            }
+        },
+        {
+            "name": "Spill_Ywathit",
+            "type": "link",
+            "cost": 1000,
+            "position": {
+                "geographic": [
+                    97.4115,
+                    19.0508
+                ]
+            }
+        },
+        {
+            "name": "Yunzalin",
+            "comment": "Identified",
+            "type": "storage",
+            "cost": -100,
+            "initial_volume": 450,
+            "min_volume": 450,
+            "max_volume": 450,
+            "position": {
+                "geographic": [
+                    97.3654,
+                    18.2632
+                ]
+            }
+        },
+        {
+            "name": "Yunzalin_turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.3396,
+                    18.2369
+                ]
+            },
+            "max_flow": "__Yunzalin__:max_power_flow"
+        },
+        {
+            "name": "Ywathit",
+            "type": "storage",
+            "cost": -1000,
+            "initial_volume": 10757,
+            "min_volume": 7427,
+            "max_volume": 10757,
+            "position": {
+                "geographic": [
+                    97.5213,
+                    19.1309
+                ]
+            }
+        },
+        {
+            "name": "Ywathit_turbine",
+            "type": "link",
+            "cost": -1000,
+            "position": {
+                "geographic": [
+                    97.5667,
+                    18.9205
+                ]
+            },
+            "max_flow": "__Ywathit__:max_power_flow"
+        },
+        {
+            "name": "Keng Tawng_rain",
+            "type": "catchment",
+            "flow": "__Keng Tawng__:rain"
+        },
+        {
+            "name": "Keng Tawng_evaporation",
+            "type": "output",
+            "cost": -10,
+            "min_flow": "__Keng Tawng__:evaporation",
+            "max_flow": "__Keng Tawng__:evaporation"
+        },
+        {
+            "name": "Keng Tawng (Upper)_rain",
+            "type": "catchment",
+            "flow": "__Keng Tawng (Upper)__:rain"
+        },
+        {
+            "name": "Keng Tawng (Upper)_evaporation",
+            "type": "output",
+            "cost": -10,
+            "min_flow": "__Keng Tawng (Upper)__:evaporation",
+            "max_flow": "__Keng Tawng (Upper)__:evaporation"
+        },
+        {
+            "name": "ManTong_rain",
+            "type": "catchment",
+            "flow": "__ManTong__:rain"
+        },
+        {
+            "name": "ManTong_evaporation",
+            "type": "output",
+            "cost": -10,
+            "min_flow": "__ManTong__:evaporation",
+            "max_flow": "__ManTong__:evaporation"
+        },
+        {
+            "name": "Mong Ton_rain",
+            "type": "catchment",
+            "flow": "__Mong Ton__:rain"
+        },
+        {
+            "name": "Mong Ton_evaporation",
+            "type": "output",
+            "cost": -10,
+            "min_flow": "__Mong Ton__:evaporation",
+            "max_flow": "__Mong Ton__:evaporation"
+        },
+        {
+            "name": "Nam Hka_rain",
+            "type": "catchment",
+            "flow": "__Nam Hka__:rain"
+        },
+        {
+            "name": "Nam Hka_evaporation",
+            "type": "output",
+            "cost": -10,
+            "min_flow": "__Nam Hka__:evaporation",
+            "max_flow": "__Nam Hka__:evaporation"
+        },
+        {
+            "name": "Ywathit_rain",
+            "type": "catchment",
+            "flow": "__Ywathit__:rain"
+        },
+        {
+            "name": "Ywathit_evaporation",
+            "type": "output",
+            "cost": -10,
+            "min_flow": "__Ywathit__:evaporation",
+            "max_flow": "__Ywathit__:evaporation"
+        }
+    ],
+    "edges": [
+        [
+            "Baluchaung (Upper)",
+            "Baluchaung (Upper)_Turbine"
+        ],
+        [
+            "Baluchaung (Upper)",
+            "link_69"
+        ],
+        [
+            "catchment_Baluchaung (Upper)",
+            "Baluchaung (Upper)"
+        ],
+        [
+            "Baluchaung (Upper)_Turbine",
+            "link_70"
+        ],
+        [
+            "link_70",
+            "Moe Byal_Irrigation_Split"
+        ],
+        [
+            "Baluchaung Confluence",
+            "Hawkham (Upper)"
+        ],
+        [
+            "Baluchaung1",
+            "Baluchaung1_Turbine"
+        ],
+        [
+            "Baluchaung1",
+            "Spill_Baluchaung1"
+        ],
+        [
+            "catchment_Baluchaung1",
+            "Baluchaung1"
+        ],
+        [
+            "Baluchaung1_Turbine",
+            "link_37"
+        ],
+        [
+            "Baluchaung2",
+            "Baluchaung2_Turbine"
+        ],
+        [
+            "Baluchaung2",
+            "Spill_Baluchaung2"
+        ],
+        [
+            "catchment_Baluchaung2",
+            "Baluchaung2"
+        ],
+        [
+            "Baluchaung2_Turbine",
+            "link_22:28:57"
+        ],
+        [
+            "Baluchaung3",
+            "Baluchaung3_Turbine"
+        ],
+        [
+            "Baluchaung3",
+            "Spill_Baluchaung3"
+        ],
+        [
+            "Baluchaung3_Turbine",
+            "link_41"
+        ],
+        [
+            "Bawlekhe_Station",
+            "link_33"
+        ],
+        [
+            "catchment_Bawlekhe_Station",
+            "Bawlekhe_Station"
+        ],
+        [
+            "catchment_Myet Taw Chaung_Downstream",
+            "link_23:33:47"
+        ],
+        [
+            "catchment_Moe Byal_Irrigation",
+            "Moe Byal_Irrigation_Split"
+        ],
+        [
+            "catchment_Ngwe Taung_Irrigation",
+            "Ngwe Taung_Irrigation_Split"
+        ],
+        [
+            "ControlSpill_Keng Tawng (Upper)",
+            "link_22"
+        ],
+        [
+            "ControlSpill_Keng Tawng",
+            "link_27"
+        ],
+        [
+            "ControlSpill_Mantong",
+            "link_7"
+        ],
+        [
+            "ControlSpill_MongTon",
+            "link_19"
+        ],
+        [
+            "ControlSpill_Nam Hka",
+            "link_14"
+        ],
+        [
+            "ControlSpill_Ywathit",
+            "link_32"
+        ],
+        [
+            "Hawkham (Upper)",
+            "Hawkham (Upper)_Turbine"
+        ],
+        [
+            "Hawkham (Upper)",
+            "Spill_Hawkham (Upper)"
+        ],
+        [
+            "catchment_Hawkham (Upper)",
+            "Hawkham (Upper)"
+        ],
+        [
+            "Hawkham (Upper)_Turbine",
+            "link_19:19:52"
+        ],
+        [
+            "Hpaan_Station",
+            "outflow_Salween"
+        ],
+        [
+            "catchment_Hpaan_Station",
+            "Hpaan_Station"
+        ],
+        [
+            "Hpak Nam",
+            "Hpak Nam_Turbine"
+        ],
+        [
+            "Hpak Nam",
+            "Spill_Hpak Nam"
+        ],
+        [
+            "catchment_Hpak Nam",
+            "Hpak Nam"
+        ],
+        [
+            "Hpak Nam_Turbine",
+            "link_61"
+        ],
+        [
+            "Hpi Hseng",
+            "Hpi Hseng_Turbine"
+        ],
+        [
+            "Hpi Hseng",
+            "Spill_Hpi Hseng"
+        ],
+        [
+            "catchment_Hpi Hseng",
+            "Hpi Hseng"
+        ],
+        [
+            "Hpi Hseng_Turbine",
+            "link_59"
+        ],
+        [
+            "Hutgyi",
+            "Hutgyi_Turbine"
+        ],
+        [
+            "Hutgyi",
+            "Spill_Hutgyi"
+        ],
+        [
+            "catchment_Hutgyi",
+            "Hutgyi"
+        ],
+        [
+            "Hutgyi_Turbine",
+            "link_35"
+        ],
+        [
+            "Keng Tawng (Upper)",
+            "linearstoragereleasecontrol_Keng Tawng (Upper)"
+        ],
+        [
+            "Keng Tawng (Upper)",
+            "Spill_Keng Tawng (Upper)"
+        ],
+        [
+            "catchment_Keng Tawng (Upper)",
+            "Keng Tawng (Upper)"
+        ],
+        [
+            "Spill_Keng Tawng (Upper)",
+            "link_22"
+        ],
+        [
+            "Keng Tawng (Upper)_Turbine",
+            "link_22"
+        ],
+        [
+            "Keng Tawng",
+            "linearstoragereleasecontrol_Keng Tawng"
+        ],
+        [
+            "Keng Tawng",
+            "Spill_Keng Tawng"
+        ],
+        [
+            "catchment_Keng Tawng",
+            "Keng Tawng"
+        ],
+        [
+            "Keng Tawng_Turbine",
+            "link_27"
+        ],
+        [
+            "KunLong",
+            "KunLong_Turbine"
+        ],
+        [
+            "KunLong",
+            "Spill_KunLong"
+        ],
+        [
+            "catchment_KunLong",
+            "KunLong"
+        ],
+        [
+            "KunLong_Station",
+            "Naopha"
+        ],
+        [
+            "catchment_KunLong_Station",
+            "KunLong_Station"
+        ],
+        [
+            "KunLong_Turbine",
+            "link_2"
+        ],
+        [
+            "Lam Pha",
+            "Lam Pha_turbine"
+        ],
+        [
+            "Lam Pha",
+            "Spill_Lam Pha"
+        ],
+        [
+            "catchment_Lam Pha",
+            "Lam Pha"
+        ],
+        [
+            "Lam Pha_turbine",
+            "link_67"
+        ],
+        [
+            "linearstoragereleasecontrol_Keng Tawng (Upper)",
+            "ControlSpill_Keng Tawng (Upper)"
+        ],
+        [
+            "linearstoragereleasecontrol_Keng Tawng (Upper)",
+            "Keng Tawng (Upper)_Turbine"
+        ],
+        [
+            "linearstoragereleasecontrol_Keng Tawng",
+            "ControlSpill_Keng Tawng"
+        ],
+        [
+            "linearstoragereleasecontrol_Keng Tawng",
+            "Keng Tawng_Turbine"
+        ],
+        [
+            "linearstoragereleasecontrol_ManTong",
+            "ControlSpill_Mantong"
+        ],
+        [
+            "linearstoragereleasecontrol_ManTong",
+            "Mantong_Turbine"
+        ],
+        [
+            "linearstoragereleasecontrol_MongTon",
+            "ControlSpill_MongTon"
+        ],
+        [
+            "linearstoragereleasecontrol_MongTon",
+            "MongTon_Turbine"
+        ],
+        [
+            "linearstoragereleasecontrol_Nam Hka",
+            "ControlSpill_Nam Hka"
+        ],
+        [
+            "linearstoragereleasecontrol_Nam Hka",
+            "Nam Hka_Turbine"
+        ],
+        [
+            "linearstoragereleasecontrol_Ywathit",
+            "ControlSpill_Ywathit"
+        ],
+        [
+            "linearstoragereleasecontrol_Ywathit",
+            "Ywathit_turbine"
+        ],
+        [
+            "link_10",
+            "Nam Hka"
+        ],
+        [
+            "link_14",
+            "Mong Ton"
+        ],
+        [
+            "Moe Byal_Irrigation_Split",
+            "Moe Byal_Irrigation_Abstraction"
+        ],
+        [
+            "Moe Byal_Irrigation_Split",
+            "Moe Byal_Irrigation_Rivergauge"
+        ],
+        [
+            "link_19",
+            "Nam Teng Confluence"
+        ],
+        [
+            "link_19:19:52",
+            "Bawlekhe_Station"
+        ],
+        [
+            "link_2",
+            "KunLong_Station"
+        ],
+        [
+            "link_22",
+            "Keng Tawng"
+        ],
+        [
+            "link_22:28:57",
+            "Baluchaung3"
+        ],
+        [
+            "link_23:33:47",
+            "outflow_Salween"
+        ],
+        [
+            "link_27",
+            "Nam Teng Confluence"
+        ],
+        [
+            "link_32",
+            "link_33"
+        ],
+        [
+            "link_33",
+            "Hutgyi"
+        ],
+        [
+            "link_35",
+            "link_43"
+        ],
+        [
+            "link_37",
+            "Baluchaung2"
+        ],
+        [
+            "link_4",
+            "link_10"
+        ],
+        [
+            "link_41",
+            "link_42"
+        ],
+        [
+            "link_42",
+            "Baluchaung Confluence"
+        ],
+        [
+            "link_43",
+            "Hpaan_Station"
+        ],
+        [
+            "link_59",
+            "Nam Pawn (Upper)"
+        ],
+        [
+            "link_61",
+            "Hpi Hseng"
+        ],
+        [
+            "link_63",
+            "Nam Pawn (Lower)"
+        ],
+        [
+            "link_65",
+            "link_42"
+        ],
+        [
+            "link_66",
+            "link_43"
+        ],
+        [
+            "link_67",
+            "outflow_Salween"
+        ],
+        [
+            "link_68",
+            "link_23:33:47"
+        ],
+        [
+            "link_69",
+            "link_70"
+        ],
+        [
+            "link_7",
+            "link_9"
+        ],
+        [
+            "Spill_Keng Tawng",
+            "link_27"
+        ],
+        [
+            "link_9",
+            "link_10"
+        ],
+        [
+            "ManTong",
+            "linearstoragereleasecontrol_ManTong"
+        ],
+        [
+            "ManTong",
+            "Spill_Mantong"
+        ],
+        [
+            "catchment_Mantong",
+            "ManTong"
+        ],
+        [
+            "Mantong_Turbine",
+            "link_7"
+        ],
+        [
+            "Moe Byal_Irrigation_Abstraction",
+            "Moe Byal_Irrigation"
+        ],
+        [
+            "Moe Byal_Irrigation_Merge",
+            "Ngwe Taung_Irrigation_Split"
+        ],
+        [
+            "Moe Byal_Irrigation_Rivergauge",
+            "Moe Byal_Irrigation_Merge"
+        ],
+        [
+            "Moe Byal_Irrigation_return",
+            "Moe Byal_Irrigation_Merge"
+        ],
+        [
+            "Mong Ton",
+            "linearstoragereleasecontrol_MongTon"
+        ],
+        [
+            "Mong Ton",
+            "Spill_MongTon"
+        ],
+        [
+            "catchment_MongTon",
+            "Mong Ton"
+        ],
+        [
+            "MongTon_Turbine",
+            "link_19"
+        ],
+        [
+            "Myet Taw Chaung",
+            "Myet Taw Chaung_turbine"
+        ],
+        [
+            "Myet Taw Chaung",
+            "spill_Myet Taw Chaung"
+        ],
+        [
+            "catchment_Myet Taw Chaung",
+            "Myet Taw Chaung"
+        ],
+        [
+            "Myet Taw Chaung_turbine",
+            "link_68"
+        ],
+        [
+            "Nam Hka",
+            "linearstoragereleasecontrol_Nam Hka"
+        ],
+        [
+            "Nam Hka",
+            "Spill_Nam Hka"
+        ],
+        [
+            "catchment_Nam Hka",
+            "Nam Hka"
+        ],
+        [
+            "Nam Hka_Turbine",
+            "link_14"
+        ],
+        [
+            "Nam Pawn (Lower)",
+            "Nam Pawn (Lower)_Turbine"
+        ],
+        [
+            "Nam Pawn (Lower)",
+            "Spill_Nam Pawn (Lower)"
+        ],
+        [
+            "catchment_Nam Pawn (Lower)",
+            "Nam Pawn (Lower)"
+        ],
+        [
+            "Nam Pawn (Lower)_Turbine",
+            "link_65"
+        ],
+        [
+            "Nam Pawn (Upper)",
+            "Nam Pawn (Upper)_Turbine"
+        ],
+        [
+            "Nam Pawn (Upper)",
+            "Spill_Nam Pawn (Upper)"
+        ],
+        [
+            "Nam Pawn (Upper)_Turbine",
+            "link_63"
+        ],
+        [
+            "Nam Teng Confluence",
+            "Ywathit"
+        ],
+        [
+            "Naopha",
+            "Naopha_Turbine"
+        ],
+        [
+            "Naopha",
+            "Spill_Naopha"
+        ],
+        [
+            "catchment_Naopha",
+            "Naopha"
+        ],
+        [
+            "Naopha_Turbine",
+            "link_4"
+        ],
+        [
+            "Ngwe Taung_Irrigation_Abstraction",
+            "Ngwe Taung_Irrigation"
+        ],
+        [
+            "Ngwe Taung_Irrigation_Merge",
+            "Baluchaung1"
+        ],
+        [
+            "Ngwe Taung_Irrigation_return",
+            "Ngwe Taung_Irrigation_Merge"
+        ],
+        [
+            "Ngwe Taung_Irrigation_Rivergauge",
+            "Ngwe Taung_Irrigation_Merge"
+        ],
+        [
+            "Ngwe Taung_Irrigation_Split",
+            "Ngwe Taung_Irrigation_Abstraction"
+        ],
+        [
+            "Ngwe Taung_Irrigation_Split",
+            "Ngwe Taung_Irrigation_Rivergauge"
+        ],
+        [
+            "Spill_Baluchaung1",
+            "link_37"
+        ],
+        [
+            "Spill_Baluchaung2",
+            "link_22:28:57"
+        ],
+        [
+            "Spill_Baluchaung3",
+            "link_41"
+        ],
+        [
+            "Spill_Hawkham (Upper)",
+            "link_19:19:52"
+        ],
+        [
+            "Spill_Hpak Nam",
+            "link_61"
+        ],
+        [
+            "Spill_Hpi Hseng",
+            "link_59"
+        ],
+        [
+            "Spill_Hutgyi",
+            "link_35"
+        ],
+        [
+            "Spill_KunLong",
+            "link_2"
+        ],
+        [
+            "Spill_Lam Pha",
+            "link_67"
+        ],
+        [
+            "Spill_Mantong",
+            "link_9"
+        ],
+        [
+            "Spill_MongTon",
+            "link_19"
+        ],
+        [
+            "spill_Myet Taw Chaung",
+            "link_68"
+        ],
+        [
+            "Spill_Nam Hka",
+            "link_14"
+        ],
+        [
+            "Spill_Nam Pawn (Lower)",
+            "link_65"
+        ],
+        [
+            "Spill_Nam Pawn (Upper)",
+            "link_63"
+        ],
+        [
+            "Spill_Naopha",
+            "link_4"
+        ],
+        [
+            "Spill_Yunzalin",
+            "link_66"
+        ],
+        [
+            "Spill_Ywathit",
+            "link_32"
+        ],
+        [
+            "Yunzalin",
+            "Spill_Yunzalin"
+        ],
+        [
+            "Yunzalin",
+            "Yunzalin_turbine"
+        ],
+        [
+            "catchment_Yunzalin",
+            "Yunzalin"
+        ],
+        [
+            "Yunzalin_turbine",
+            "link_66"
+        ],
+        [
+            "Ywathit",
+            "linearstoragereleasecontrol_Ywathit"
+        ],
+        [
+            "Ywathit",
+            "Spill_Ywathit"
+        ],
+        [
+            "catchment_Ywathit",
+            "Ywathit"
+        ],
+        [
+            "Ywathit_turbine",
+            "link_32"
+        ],
+        [
+            "Keng Tawng_rain",
+            "Keng Tawng"
+        ],
+        [
+            "Keng Tawng",
+            "Keng Tawng_evaporation"
+        ],
+        [
+            "Keng Tawng (Upper)_rain",
+            "Keng Tawng (Upper)"
+        ],
+        [
+            "Keng Tawng (Upper)",
+            "Keng Tawng (Upper)_evaporation"
+        ],
+        [
+            "ManTong_rain",
+            "ManTong"
+        ],
+        [
+            "ManTong",
+            "ManTong_evaporation"
+        ],
+        [
+            "Mong Ton_rain",
+            "Mong Ton"
+        ],
+        [
+            "Mong Ton",
+            "Mong Ton_evaporation"
+        ],
+        [
+            "Nam Hka_rain",
+            "Nam Hka"
+        ],
+        [
+            "Nam Hka",
+            "Nam Hka_evaporation"
+        ],
+        [
+            "Ywathit_rain",
+            "Ywathit"
+        ],
+        [
+            "Ywathit",
+            "Ywathit_evaporation"
+        ]
+    ]
+}
