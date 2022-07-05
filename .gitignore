@@ -129,9 +129,9 @@ dmypy.json
 .pyre/
 
 # Model input data
-input_data/Irrawaddy
-input_data/Salween
-input_data/Sittaung
+model_inputs/Irrawaddy
+model_inputs/Salween
+model_inputs/Sittaung
 
 # Linear program debug/error reports
 *.lp
