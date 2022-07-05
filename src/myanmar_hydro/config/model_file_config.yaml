@@ -1,0 +1,23 @@
+---
+# Model variants and their correspondin JSON files per basin.
+Sittaung:
+  base: "Sittaung_pywr_base.json"
+  hist_oldKc: "Sittaung_pywr_historical_southampton_old_Kc.json"
+  hist_newKc: "Sittaung_pywr_historical_southampton_new_Kc.json"
+  future_oldKc: "Sittaung_pywr_climate_southampton_old_Kc.json"
+  future_newKc: "Sittaung_pywr_climate_southampton_new_Kc.json"
+Salween:
+  base: "Salween_pywr_base.json"
+  hist_oldKc: "Salween_pywr_historical_southampton_old_Kc.json"
+  hist_newKc: "Salween_pywr_historical_southampton_new_Kc.json"
+  future_oldKc: "Salween_pywr_climate_southampton_old_Kc.json"
+  future_newKc: "Salween_pywr_climate_southampton_new_Kc.json"
+Irrawaddy:
+  base: "Irrawaddy_pywr_base.json"
+  hist_hms: "Irrawaddy_pywr_historical_hms.json"
+  hist_oldKc: "Irrawaddy_pywr_historical_southampton_old_Kc.json"
+  hist_newKc: "Irrawaddy_pywr_historical_southampton_new_Kc.json"
+  future_hms: "Irrawaddy_pywr_climate_hms.json"
+  future_oldKc: "Irrawaddy_pywr_climate_southampton_old_Kc.json"
+  future_newKc: "Irrawaddy_pywr_climate_southampton_new_Kc.json"
+...
