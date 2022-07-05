@@ -10,3 +10,6 @@ For the time-step of 1M the water releases led to occasional emptying and overfi
 
 ## Units
 
+
+## Modelling conventions
+It is assumed that RoR reservoirs have a negligble surface area and therefore, the effects of evaporation and rainfall on the water balance in those reservoirs, is also negligible. For this reason, the areas in all RoR hydropower have been set to zero to e.g. avoid run-time errors manifested as `non-feasible` solutions in the linear water allocation programme in case the amount of inflow to the reservoir < (inflow + rainfall).
