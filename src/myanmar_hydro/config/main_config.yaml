@@ -1,0 +1,36 @@
+---
+logging:
+  level: DEBUG
+  log_dir: './tmp/mya_hydro'
+  log_filename: mya_hydro.log
+  mode: w # w for writing and a for append
+remote_data:
+  pywr:
+    Irrawaddy:
+      url: ""
+      download_folder: ""
+    Salween:
+      url: ""
+      download_folder: ""
+    Sittaung:
+      url: ""
+      download_folder: ""
+  ifc:
+    url: ""
+    download_folder: ""
+local_data:
+  pywr:
+    model_folder: '../../models/pywr/'
+    Sittaung:
+      hist_newKc: "Sittaung/Sittaung_pywr_historical_southampton_new_Kc.json"
+      future_newKc: "Sittaung/Sittaung_pywr_climate_southampton_new_Kc.json"
+    Salween:
+      hist_newKc: "Salween/Salween_pywr_historical_southampton_new_Kc.json"
+      future_newKc: "Salween/Salween_pywr_climate_southampton_new_Kc.json"
+    Irrawaddy:
+      hist_hms: "Irrawaddy/Irrawaddy_pywr_historical_hms.json"
+      hist_newKc: "Irrawaddy/Irrawaddy_pywr_historical_southampton_new_Kc.json"
+      future_hms: "Irrawaddy/Irrawaddy_pywr_climate_hms.json"
+      future_newKc: "Irrawaddy/Irrawaddy_pywr_climate_southampton_new_Kc.json"
+  ifc: "../../bin_data/ifc_database/all_dams_replaced_refactored.shp"
+...

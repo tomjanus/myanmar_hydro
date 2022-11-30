@@ -6,12 +6,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Baluchaung1_Turbine"
-turbine_cost = 
-spill = ""
-spill_cost = 
-default_max_volume = 2.0
-default_min_volume = 2.0
-active = "on"
 
 [Baluchaung2]
 Name_IFC = "Baluchaung 2"
@@ -21,9 +15,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Baluchaung2_Turbine"
-default_max_volume = 2.0
-default_min_volume = 2.0
-active = "on"
 
 [Baluchaung3]
 Name_IFC = "Baluchaung 3"
@@ -32,10 +23,6 @@ status2 = "E"
 model = "Salween"
 type = "RoR"
 has_data = "Yes"
-turbine = "Baluchaung3_Turbine"
-default_max_volume = 2.0
-default_min_volume = 2.0
-active = "on"
 
 ["Baluchaung (Upper)"]
 Name_IFC = "Baluchaung (upper)"
@@ -45,9 +32,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Baluchaung (Upper)_Turbine"
-default_max_volume = 2.2
-default_min_volume = 2.2
-active = "off"
 
 ["Hawkham (Upper)"]
 Name_IFC = "Hawkham (upper)"
@@ -57,9 +41,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Hawkham (Upper)_Turbine"
-default_max_volume = 333.0
-default_min_volume = 333.0
-active = "off"
 
 [Hutgyi]
 Name_IFC = "Hutgyi"
@@ -69,9 +50,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Hutgyi_Turbine"
-default_max_volume = 509.0
-default_min_volume = 509.0
-active = "off"
 
 ["Keng Tawng"]
 Name_IFC = "Keng Tawng"
@@ -81,9 +59,6 @@ model = "Salween"
 type = "S"
 has_data = "Yes"
 turbine = "Keng Tawng_Turbine"
-default_max_volume = 61.0
-default_min_volume = 9.0
-active = "on"
 
 ["Keng Tawng (Upper)"]
 Name_IFC = "Keng Tawng (upper)"
@@ -93,9 +68,6 @@ model = "Salween"
 type = "S"
 has_data = "Yes"
 turbine = "Keng Tawng (Upper)_Turbine"
-default_max_volume = 128.0
-default_min_volume = 110.0
-active = "off"
 
 [KunLong]
 Name_IFC = "KunLong"
@@ -105,9 +77,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "KunLong_Turbine"
-default_max_volume = 691.0
-default_min_volume = 691.0
-active = "off"
 
 ["Nam Pawn (Lower)"]
 Name_IFC = "Nam Pawn (lower)"
@@ -117,9 +86,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Nam Pawn (Lower)_Turbine"
-default_max_volume = 526.0
-default_min_volume = 526.0
-active = "off"
 
 ["Mong Ton"]
 Name_IFC = "Mong Ton"
@@ -129,9 +95,6 @@ model = "Salween"
 type = "S"
 has_data = "Yes"
 turbine = "MongTon_Turbine"
-default_max_volume = 39800.0
-default_min_volume = 2401.0
-active = "off"
 
 [ManTong]
 Name_IFC = "Mantong"
@@ -141,9 +104,6 @@ model = "Salween"
 type = "S"
 has_data = "Yes"
 turbine = "Mantong_Turbine"
-default_max_volume = 1215.0
-default_min_volume = 717.0
-active = "off"
 
 ["Nam Hka"]
 Name_IFC = "Nam Hka"
@@ -153,9 +113,6 @@ model = "Salween"
 type = "S"
 has_data = "Yes"
 turbine = "Nam Hka_Turbine"
-default_max_volume = 450.0
-default_min_volume = 184.0
-active = "off"
 
 ["Nam Pawn (Upper)"]
 Name_IFC = "Nam Pawn (upper)"
@@ -165,9 +122,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Nam Pawn (Upper)_Turbine"
-default_max_volume = 7.0
-default_min_volume = 7.0
-active = "off"
 
 [Naopha]
 Name_IFC = "Naopha"
@@ -177,9 +131,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Naopha_Turbine"
-default_max_volume = 445.0
-default_min_volume = 445.0
-active = "off"
 
 ["Hpak Nam"]
 Name_IFC = "Hpak Nam"
@@ -189,9 +140,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Hpak Nam_Turbine"
-default_max_volume = 20.0
-default_min_volume = 20.0
-active = "off"
 
 ["Hpi Hseng"]
 Name_IFC = "Hpi Hseng"
@@ -201,9 +149,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Hpi Hseng_Turbine"
-default_max_volume = 4.0
-default_min_volume = 4.0
-active = "off"
 
 [Ywathit]
 Name_IFC = "Ywathit"
@@ -213,9 +158,6 @@ model = "Salween"
 type = "S"
 has_data = "Yes"
 turbine = "Ywathit_turbine"
-default_max_volume = 10757.0
-default_min_volume = 7427.0
-active = "off"
 
 [Yunzalin]
 Name_IFC = "Yunzalin"
@@ -225,9 +167,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Yunzalin_turbine"
-default_max_volume = 450.0
-default_min_volume = 450.0
-active = "off"
 
 ["Lam Pha"]
 Name_IFC = "Lam Pha"
@@ -237,9 +176,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Lam Pha_turbine"
-default_max_volume = 5.0
-default_min_volume = 5.0
-active = "off"
 
 ["Myet Taw Chaung"]
 Name_IFC = "Myet Taw Chaung"
@@ -249,9 +185,6 @@ model = "Salween"
 type = "RoR"
 has_data = "Yes"
 turbine = "Myet Taw Chaung_turbine"
-default_max_volume = 4.0
-default_min_volume = 4.0
-active = "off"
 
 [Bawgata]
 Name_IFC = "Bawgata"
@@ -261,9 +194,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "turbine_Bawgata"
-default_max_volume = 835.0
-default_min_volume = 557.0
-active = "off"
 
 [Belin]
 Name_IFC = "Belin"
@@ -273,9 +203,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "turbine_Belin"
-default_max_volume = 9711.0
-default_min_volume = 220.0
-active = "off"
 
 ["He Kou"]
 Name_IFC = "He Kou"
@@ -285,9 +212,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_He Kou"
-default_max_volume = 12.0
-default_min_volume = 12.0
-active = "off"
 
 [Kabaung]
 Name_IFC = "Kabaung"
@@ -297,9 +221,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Kabaung"
-default_max_volume = 1468.0
-default_min_volume = 1083.78
-active = "on"
 
 ["Keng Tong"]
 Name_IFC = "Keng Tong"
@@ -309,9 +230,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_Keng Tong"
-default_max_volume = 12.0
-default_min_volume = 12.0
-active = "off"
 
 ["Keng Yang"]
 Name_IFC = "Keng Yang"
@@ -321,9 +239,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_Keng Yang"
-default_max_volume = 8.0
-default_min_volume = 8.0
-active = "off"
 
 [Lemro_1]
 Name_IFC = "Lemro 1"
@@ -333,21 +248,15 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "turbine_Lemro_1"
-default_max_volume = 9129.0
-default_min_volume = 1520.0
-active = "off"
 
 [Lemro_2]
 Name_IFC = "Lemro 2"
 status = "MOU"
 status2 = "P"
 model = "Sittaung"
-type = "ROR"
+type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Lemro_2"
-default_max_volume = 4.0
-default_min_volume = 4.0
-active = "off"
 
 ["Nam Lin"]
 Name_IFC = "Nam Lin"
@@ -357,9 +266,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Nam Lin"
-default_max_volume = 12.0
-default_min_volume = 12.0
-active = "off"
 
 [Nancho]
 Name_IFC = "Nancho"
@@ -369,9 +275,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_Nancho"
-default_max_volume = 3.0
-default_min_volume = 3.0
-active = "on"
 
 ["Paung Laung (Lower)"]
 Name_IFC = "Paung Laung (lower)"
@@ -381,9 +284,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Paung Laung (Lower)"
-default_max_volume = 690.0
-default_min_volume = 340.0
-active = "on"
 
 ["Paung Laung (Middle)"]
 Name_IFC = "Paung Laung (middle)"
@@ -393,9 +293,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Paung Laung (Middle)"
-default_max_volume = 428.9
-default_min_volume = 215.2
-active = "off"
 
 ["Paung Laung (Upper)"]
 Name_IFC = "Paung Laung (upper)"
@@ -405,9 +302,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Paung Laung (Upper)"
-default_max_volume = 1286.0
-default_min_volume = 426.0
-active = "on"
 
 ["Phyu Chaung"]
 Name_IFC = "Phyu Chaung"
@@ -417,9 +311,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Phyu Chaung"
-default_max_volume = 779.57
-default_min_volume = 52.35
-active = "on"
 
 ["Suo Lwe"]
 Name_IFC = "Suo Lwe"
@@ -429,9 +320,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Suo Lwe"
-default_max_volume = 1338.0
-default_min_volume = 624.0
-active = "off"
 
 [Taninthayi]
 Name_IFC = "Taninthayi"
@@ -441,9 +329,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "turbine_Taninthayi"
-default_max_volume = 27086.0
-default_min_volume = 18471.0
-active = "off"
 
 [Thahtay]
 Name_IFC = "Thahtay"
@@ -453,9 +338,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Thahtay"
-default_max_volume = 428.92
-default_min_volume = 215.19
-active = "off"
 
 [Yenwe]
 Name_IFC = "Yenwe"
@@ -465,9 +347,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_Yenwe"
-default_max_volume = 149.0
-default_min_volume = 149.0
-active = "on"
 
 [Zaungtu]
 Name_IFC = "Zaungtu"
@@ -477,9 +356,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "turbine_Zaungtu"
-default_max_volume = 407.06
-default_min_volume = 104.85
-active = "on"
 
 ["Mong Hsat"]
 Name_IFC = "Mong Hsat"
@@ -489,9 +365,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Mong Hsat"
-default_max_volume = 5.0
-default_min_volume = 5.0
-active = "off"
 
 ["Sar Ra Wa Chaung"]
 Name_IFC = "Sar Ra Wa Chaung"
@@ -501,9 +374,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Sar Ra Wa Chaung"
-default_max_volume = 50.0
-default_min_volume = 50.0
-active = "off"
 
 [Mongwa]
 Name_IFC = "Mongwa"
@@ -513,9 +383,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_Mongwa"
-default_max_volume = 22.0
-default_min_volume = 22.0
-active = "on"
 
 ["Thauk Ye Khat 1"]
 Name_IFC = "Thauk Ye Khat 1"
@@ -525,9 +392,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "Turbine_Thauk Ye Khat 1"
-default_max_volume = 5.0
-default_min_volume = 5.0
-active = "off"
 
 [Mi_Chaung]
 Name_IFC = "Mi Chaung"
@@ -537,9 +401,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Mi_Chaung"
-default_max_volume = 50.0
-default_min_volume = 50.0
-active = "off"
 
 ["Thauk Ye Khat 2"]
 Name_IFC = "Thauk Ye Khat 2"
@@ -549,9 +410,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Thauk Ye Khat 2"
-default_max_volume = 444.06
-default_min_volume = 296.04
-active = "on"
 
 ["Kun Chaung"]
 Name_IFC = "Kun Chaung"
@@ -561,9 +419,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "Turbine_Kun Chaung"
-default_max_volume = 1468.0
-default_min_volume = 333.0
-active = "on"
 
 ["Thein Kun Chaung"]
 Name_IFC = "Thein Kun Chaung"
@@ -573,9 +428,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Thein Kun Chaung"
-default_max_volume = 50.0
-default_min_volume = 50.0
-active = "off"
 
 ["Tha Gyet Chaung"]
 Name_IFC = "Tha Gyet Chaung"
@@ -585,9 +437,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Tha Gyet Chaung"
-default_max_volume = 50.0
-default_min_volume = 50.0
-active = "off"
 
 ["Glohong Kra"]
 Name_IFC = "Glohong Kra"
@@ -597,9 +446,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Glohong Kra"
-default_max_volume = 50.0
-default_min_volume = 50.0
-active = "off"
 
 ["Than Dwe"]
 Name_IFC = "Than Dwe"
@@ -609,9 +455,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Than Dwe"
-default_max_volume = 5.0
-default_min_volume = 5.0
-active = "off"
 
 ["Kyein Ta Li"]
 Name_IFC = "Kyein Ta Li"
@@ -621,9 +464,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Kyein Ta Li"
-default_max_volume = 5.0
-default_min_volume = 5.0
-active = "off"
 
 ["Nam Hkok"]
 Name_IFC = "Nam Hkok"
@@ -633,9 +473,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Nam Hkok"
-default_max_volume = 5.0
-default_min_volume = 5.0
-active = "off"
 
 [Saing_Din]
 Name_IFC = "Saing Din"
@@ -645,9 +482,6 @@ model = "Sittaung"
 type = "RoR"
 has_data = "Yes"
 turbine = "turbine_Saing_Din"
-default_max_volume = 50.0
-default_min_volume = 50.0
-active = "off"
 
 [Shwegyin]
 Name_IFC = "Shwegyin"
@@ -657,9 +491,6 @@ model = "Sittaung"
 type = "S"
 has_data = "Yes"
 turbine = "turbine_Shwegyin"
-default_max_volume = 2080.0
-default_min_volume = 1664.0
-active = "on"
 
 ["Upper Buywa"]
 Name_IFC = "Buywa (upper)"
@@ -669,9 +500,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Upper Buywa_Turbine"
-default_max_volume = 721.17
-default_min_volume = 602.0
-active = "off"
 
 [Buywa]
 Name_IFC = "Buywa"
@@ -681,9 +509,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Buywa_Turbine"
-default_max_volume = 209.0
-default_min_volume = 70.0
-active = "off"
 
 [Chipwi]
 Name_IFC = "Chipwi"
@@ -693,9 +518,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Chipwi_Turbine"
-default_max_volume = 1910.0
-default_min_volume = 1530.0
-active = "off"
 
 ["Chipwi Nge"]
 Name_IFC = "Chipwi Nge"
@@ -705,9 +527,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Chipwi Nge_Turbine"
-default_max_volume = 1.2
-default_min_volume = 0.0
-active = "on"
 
 ["Dapein 1"]
 Name_IFC = "Dapein 1"
@@ -717,9 +536,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Dapein 1_Turbine"
-default_max_volume = 23.0
-default_min_volume = 8.0
-active = "on"
 
 ["Dapein 2"]
 Name_IFC = "Dapein 2"
@@ -729,9 +545,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Dapein 2_Turbine"
-default_max_volume = 55.0
-default_min_volume = 19.0
-active = "off"
 
 [Deedoke]
 Name_IFC = "Deedoke"
@@ -741,9 +554,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Deedoke_Turbine"
-default_max_volume = 26.19
-default_min_volume = 10.0
-active = "off"
 
 ["Dum Ban"]
 Name_IFC = "Dum Ban"
@@ -753,9 +563,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Dum Ban_Turbine"
-default_max_volume = 34.0
-default_min_volume = 4.0
-active = "off"
 
 ["Gaw Lan"]
 Name_IFC = "Gaw Lan"
@@ -765,9 +572,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Gaw Lan_Turbine"
-default_max_volume = 1.4
-default_min_volume = 0.0
-active = "off"
 
 [Hkankawn]
 Name_IFC = "Hkankawn"
@@ -777,9 +581,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Hkankawn_Turbine"
-default_max_volume = 5.0
-default_min_volume = 0.0
-active = "off"
 
 [Pisa]
 Name_IFC = "Pisa"
@@ -789,9 +590,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Pisa_Turbine"
-default_max_volume = 535.0
-default_min_volume = 306.0
-active = "off"
 
 [Tamanthi]
 Name_IFC = "Tamanthi"
@@ -801,9 +599,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "No"
 turbine = "Tamanthi_Turbine"
-default_max_volume = 20922.0
-default_min_volume = 6312.0
-active = "off"
 
 [Khaunglanphu]
 Name_IFC = "Khaunglanphu"
@@ -813,9 +608,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Khaunglanphu_Turbine"
-default_max_volume = 3100.0
-default_min_volume = 1574.0
-active = "off"
 
 [Kinda]
 Name_IFC = "Kinda"
@@ -825,9 +617,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Kinda_Turbine"
-default_max_volume = 1078.0
-default_min_volume = 207.0
-active = "on"
 
 ["Kyee Ohn Kyee Wa"]
 Name_IFC = "Kyee Ohn Kyee Wa"
@@ -837,9 +626,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Kyee Ohn Kyee Wa_Turbine"
-default_max_volume = 571.0
-default_min_volume = 0.0
-active = "on"
 
 [Lawngdin]
 Name_IFC = "Lawngdin"
@@ -849,9 +635,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Lawngdin_Turbine"
-default_max_volume = 67.0
-default_min_volume = 27.0
-active = "off"
 
 [Laza]
 Name_IFC = "Laza"
@@ -861,9 +644,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Laza_Turbine"
-default_max_volume = 11780.0
-default_min_volume = 6080.0
-active = "off"
 
 [Manipur]
 Name_IFC = "Manipur"
@@ -873,9 +653,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Manipur_Turbine"
-default_max_volume = 1643.0
-default_min_volume = 769.0
-active = "off"
 
 ["Mone Chaung"]
 Name_IFC = "Mone Chaung"
@@ -885,9 +662,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Mone Chaung_Turbine"
-default_max_volume = 832.0
-default_min_volume = 190.0
-active = "on"
 
 [Myitsone]
 Name_IFC = "Myitsone"
@@ -897,9 +671,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "No"
 turbine = "Myitsone_Turbine"
-default_max_volume = 13190.0
-default_min_volume = 8687.0
-active = "off"
 
 [Myittha]
 Name_IFC = "Myittha"
@@ -909,9 +680,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Myittha_Turbine"
-default_max_volume = 325.0
-default_min_volume = 153.0
-active = "on"
 
 [Myogyi]
 Name_IFC = "Myogyi"
@@ -921,9 +689,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Myogyi_Turbine"
-default_max_volume = 444.0
-default_min_volume = 170.0
-active = "on"
 
 ["Nam Hsim"]
 Name_IFC = "Nam Hsim"
@@ -933,9 +698,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "No"
 turbine = "Nam Hsim_Turbine"
-default_max_volume = 150.0
-default_min_volume = 0.0
-active = "off"
 
 ["Nam Lang"]
 Name_IFC = "Nam Lang"
@@ -945,9 +707,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Nam Lang_Turbine"
-default_max_volume = 1100.0
-default_min_volume = 0.0
-active = "off"
 
 ["Nam Li"]
 Name_IFC = "Nam Li"
@@ -957,9 +716,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Nam Li_Turbine"
-default_max_volume = 0.0
-default_min_volume = 2.0
-active = "off"
 
 [Nam_Paw]
 Name_IFC = "Nam Paw"
@@ -969,9 +725,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Nam Paw_Turbine"
-default_max_volume = 52.0
-default_min_volume = 21.0
-active = "off"
 
 ["Nam Tabak I"]
 Name_IFC = "Nam Tabak I"
@@ -981,9 +734,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Nam Tabak I_Turbine"
-default_max_volume = 14.5
-default_min_volume = 0.0
-active = "off"
 
 ["Nam Tu"]
 Name_IFC = "Nam Tu"
@@ -993,9 +743,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Nam Tu_Turbine"
-default_max_volume = 319.0
-default_min_volume = 121.4
-active = "off"
 
 [Renan]
 Name_IFC = "Renan"
@@ -1005,9 +752,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Renan_Turbine"
-default_max_volume = 1183.0
-default_min_volume = 605.0
-active = "off"
 
 [Sedawgyi]
 Name_IFC = "Sedawgyi"
@@ -1017,9 +761,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Sedawgyi_Turbine"
-default_max_volume = 448.0
-default_min_volume = 104.0
-active = "on"
 
 ["Upper Sedawgyi"]
 Name_IFC = "Sedawgyi (upper)"
@@ -1029,9 +770,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Upper Sedawgyi_Turbine"
-default_max_volume = 593.0
-default_min_volume = 112.0
-active = "off"
 
 [Shweli1]
 Name_IFC = "Shweli 1"
@@ -1041,9 +779,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Shweli1_Turbine"
-default_max_volume = 24.11
-default_min_volume = 0.0
-active = "on"
 
 [Shweli2]
 Name_IFC = "Shweli 2"
@@ -1053,9 +788,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Shweli2_Turbine"
-default_max_volume = 72.0
-default_min_volume = 30.0
-active = "off"
 
 [Shweli3]
 Name_IFC = "Shweli 3"
@@ -1065,9 +797,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Shweli3_Turbine"
-default_max_volume = 5464.0
-default_min_volume = 1854.0
-active = "off"
 
 [Thapanzeik]
 Name_IFC = "Thapanzeik"
@@ -1077,9 +806,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Thapanzeik_Turbine"
-default_max_volume = 3553.0
-default_min_volume = 481.0
-active = "on"
 
 [Tongxinqiao]
 Name_IFC = "Tongxinqiao"
@@ -1089,9 +815,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Tongxinqiao_Turbine"
-default_max_volume = 6.1
-default_min_volume = 2.0
-active = "off"
 
 [Wutsok]
 Name_IFC = "Wutsok"
@@ -1101,9 +824,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Wutsok_Turbine"
-default_max_volume = 605.0
-default_min_volume = 0.0
-active = "off"
 
 [Yeywa]
 Name_IFC = "Yeywa"
@@ -1113,9 +833,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Yeywa_Turbine"
-default_max_volume = 2630.0
-default_min_volume = 1000.0
-active = "on"
 
 ["Middle Yeywa"]
 Name_IFC = "Yeywa (middle)"
@@ -1125,9 +842,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Middle Yeywa_Turbine"
-default_max_volume = 454.0
-default_min_volume = 258.0
-active = "off"
 
 ["Upper Yeywa"]
 Name_IFC = "Yeywa (upper)"
@@ -1137,9 +851,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Upper Yeywa_Turbine"
-default_max_volume = 341.0
-default_min_volume = 145.0
-active = "off"
 
 [Zawgyi1]
 Name_IFC = "Zawgyi I"
@@ -1149,9 +860,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Zawgyi1_Turbine"
-default_max_volume = 1.0
-default_min_volume = 1.0
-active = "on"
 
 [Zawgyi2]
 Name_IFC = "Zawgyi II"
@@ -1161,9 +869,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "Yes"
 turbine = "Zawgyi2_Turbine"
-default_max_volume = 638.0
-default_min_volume = 123.0
-active = "on"
 
 [Mali]
 Name_IFC = "Mali"
@@ -1173,9 +878,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "No"
 turbine = "Mali_Turbine"
-default_max_volume = 5.0
-default_min_volume = 0.0
-active = "off"
 
 ["Nam Tabak II"]
 Name_IFC = "Nam Tabak II"
@@ -1185,9 +887,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "Yes"
 turbine = "Nam Tabak II_Turbine"
-default_max_volume = 15.0
-default_min_volume = 0.0
-active = "off"
 
 ["Tawog Hka"]
 Name_IFC = "Tawog Hka"
@@ -1197,9 +896,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "No"
 turbine = "Tawog Hka_Turbine"
-default_max_volume = 700.0
-default_min_volume = 0.0
-active = "off"
 
 ["Ta Rung Hka"]
 Name_IFC = "Ta Rung Hka"
@@ -1209,9 +905,6 @@ model = "Irrawaddy"
 type = "S"
 has_data = "No"
 turbine = "Ta Rung Hka_Turbine"
-default_max_volume = 700.0
-default_min_volume = 0.0
-active = "off"
 
 ["Ta Nai Hka"]
 Name_IFC = "Ta Nai Hka"
@@ -1221,9 +914,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "No"
 turbine = "Ta Nai Hka_Turbine"
-default_max_volume = 1.0
-default_min_volume = 0.0
-active = "off"
 
 ["U Yu Chaung"]
 Name_IFC = "U Yu Chaung"
@@ -1233,9 +923,6 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "No"
 turbine = "U Yu Chaung_Turbine"
-default_max_volume = 8.0
-default_min_volume = 0.0
-active = "off"
 
 [Mindon]
 Name_IFC = "Mindon"
@@ -1245,6 +932,3 @@ model = "Irrawaddy"
 type = "RoR"
 has_data = "No"
 turbine = "Mindon_Turbine"
-default_max_volume = 4.0
-default_min_volume = 0.0
-active = "off"
