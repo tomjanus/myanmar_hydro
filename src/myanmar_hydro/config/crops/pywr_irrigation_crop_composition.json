@@ -1,0 +1,1888 @@
+{
+    "Moe Byal_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "2": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "3": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "4": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "5": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "6": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "7": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "8": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "9": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "10": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "11": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "12": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        }
+    },
+    "Ngwe Taung_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "2": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "3": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "4": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "5": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "6": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "7": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "8": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "9": {
+            "MONSOON_RICE": 0.68,
+            "SESAME": 0.16,
+            "MAIZE": 0.16
+        },
+        "10": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "11": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        },
+        "12": {
+            "SUMMER_RICE": 0.72,
+            "SMALL_VEG": 0.18,
+            "SOYBEAN": 0.1
+        }
+    },
+    "Sinthe_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "2": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "3": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "4": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "5": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "6": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "7": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "8": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "9": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "11": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "12": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        }
+    },
+    "Yezin_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "2": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "3": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "4": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "5": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "6": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "7": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "8": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "9": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "11": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "12": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        }
+    },
+    "Paung Laung (Lower)_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "2": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "3": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "4": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "5": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "6": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "7": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "8": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "9": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "11": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "12": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        }
+    },
+    "Ngalaik_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "2": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "3": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "4": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "5": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "6": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "7": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "8": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "9": {
+            "SESAME": 0.47,
+            "MONSOON_RICE": 0.33,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "11": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        },
+        "12": {
+            "SUMMER_RICE": 0.73,
+            "SMALL_VEG": 0.15,
+            "SESAME": 0.12
+        }
+    },
+    "Chaungmange_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "2": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "3": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "4": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "5": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "6": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "7": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "8": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "9": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "11": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "12": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        }
+    },
+    "Madam_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "2": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "3": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "4": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "5": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "6": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "7": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "8": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "9": {
+            "SESAME": 0.45,
+            "MONSOON_RICE": 0.35,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "11": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        },
+        "12": {
+            "SUMMER_RICE": 0.65,
+            "SESAME": 0.22,
+            "SMALL_VEG": 0.13
+        }
+    },
+    "Swa_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Pathi_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Kabaung_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Phyu Chaung_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "KunChaung_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Yenwe_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Baingda_Kawlyia_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Ngamoeyeik_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "SUMMER_RICE": 0.72,
+            "BEAN": 0.28
+        },
+        "7": {
+            "SUMMER_RICE": 0.72,
+            "BEAN": 0.28
+        },
+        "8": {
+            "SUMMER_RICE": 0.72,
+            "BEAN": 0.28
+        },
+        "9": {
+            "SUMMER_RICE": 0.72,
+            "BEAN": 0.28
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "South_Khayan_Yezagyo_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "2": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "3": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "4": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "5": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "6": {
+            "MONSOON_RICE": 0.46,
+            "SESAME": 0.34,
+            "BEAN": 0.2
+        },
+        "7": {
+            "MONSOON_RICE": 0.46,
+            "SESAME": 0.34,
+            "BEAN": 0.2
+        },
+        "8": {
+            "MONSOON_RICE": 0.46,
+            "SESAME": 0.34,
+            "BEAN": 0.2
+        },
+        "9": {
+            "MONSOON_RICE": 0.46,
+            "SESAME": 0.34,
+            "BEAN": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "11": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        },
+        "12": {
+            "SUMMER_RICE": 0.75,
+            "WHEAT": 0.13,
+            "SESAME": 0.12
+        }
+    },
+    "Thapanzeik_Kintat_Irrigation": {
+        "1": {
+            "SMALL_VEG": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.52,
+            "BEAN": 0.27,
+            "GROUNDNUT": 0.21
+        },
+        "7": {
+            "MONSOON_RICE": 0.52,
+            "BEAN": 0.27,
+            "GROUNDNUT": 0.21
+        },
+        "8": {
+            "MONSOON_RICE": 0.52,
+            "BEAN": 0.27,
+            "GROUNDNUT": 0.21
+        },
+        "9": {
+            "MONSOON_RICE": 0.52,
+            "BEAN": 0.27,
+            "GROUNDNUT": 0.21
+        },
+        "10": {
+            "SMALL_VEG": 1.0
+        },
+        "11": {
+            "SMALL_VEG": 1.0
+        },
+        "12": {
+            "SMALL_VEG": 1.0
+        }
+    },
+    "Sedawgyi_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        },
+        "2": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        },
+        "3": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        },
+        "4": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        },
+        "5": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        },
+        "6": {
+            "MONSOON_RICE": 0.51,
+            "GREEN_GRAM": 0.28,
+            "GROUNDNUT": 0.21
+        },
+        "7": {
+            "MONSOON_RICE": 0.51,
+            "GREEN_GRAM": 0.28,
+            "GROUNDNUT": 0.21
+        },
+        "8": {
+            "MONSOON_RICE": 0.51,
+            "GREEN_GRAM": 0.28,
+            "GROUNDNUT": 0.21
+        },
+        "9": {
+            "MONSOON_RICE": 0.51,
+            "GREEN_GRAM": 0.28,
+            "GROUNDNUT": 0.21
+        },
+        "10": {
+            "MONSOON_RICE": 0.51,
+            "GREEN_GRAM": 0.28,
+            "GROUNDNUT": 0.21
+        },
+        "11": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        },
+        "12": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.16,
+            "BEAN": 0.06
+        }
+    },
+    "Male-Nattaung_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "2": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "3": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "4": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "5": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "6": {
+            "CHICKPEA": 0.56,
+            "SESAME": 0.24,
+            "RAPESEED": 0.2
+        },
+        "7": {
+            "CHICKPEA": 0.56,
+            "SESAME": 0.24,
+            "RAPESEED": 0.2
+        },
+        "8": {
+            "CHICKPEA": 0.56,
+            "SESAME": 0.24,
+            "RAPESEED": 0.2
+        },
+        "9": {
+            "CHICKPEA": 0.56,
+            "SESAME": 0.24,
+            "RAPESEED": 0.2
+        },
+        "10": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "11": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        },
+        "12": {
+            "SUMMER_RICE": 0.53,
+            "SESAME": 0.34,
+            "WHEAT": 0.13
+        }
+    },
+    "Myittha_Irrigation": {
+        "1": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        },
+        "2": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        },
+        "3": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        },
+        "4": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        },
+        "5": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        },
+        "6": {
+            "SESAME": 0.4,
+            "SUNFLOWER": 0.35,
+            "BEAN": 0.25
+        },
+        "7": {
+            "SESAME": 0.4,
+            "SUNFLOWER": 0.35,
+            "BEAN": 0.25
+        },
+        "8": {
+            "SESAME": 0.4,
+            "SUNFLOWER": 0.35,
+            "BEAN": 0.25
+        },
+        "9": {
+            "SESAME": 0.4,
+            "SUNFLOWER": 0.35,
+            "BEAN": 0.25
+        },
+        "10": {
+            "SESAME": 0.4,
+            "SUNFLOWER": 0.35,
+            "BEAN": 0.25
+        },
+        "11": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        },
+        "12": {
+            "SESAME": 0.43,
+            "CHICKPEA": 0.32,
+            "POTATO": 0.25
+        }
+    },
+    "North_Yamar_et_al_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.42,
+            "BEAN": 0.39,
+            "GROUNDNUT": 0.19
+        },
+        "7": {
+            "MONSOON_RICE": 0.42,
+            "BEAN": 0.39,
+            "GROUNDNUT": 0.19
+        },
+        "8": {
+            "MONSOON_RICE": 0.42,
+            "BEAN": 0.39,
+            "GROUNDNUT": 0.19
+        },
+        "9": {
+            "MONSOON_RICE": 0.42,
+            "BEAN": 0.39,
+            "GROUNDNUT": 0.19
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Zawgyi2_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "2": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "3": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "4": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "5": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "6": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "7": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "8": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "9": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "10": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "11": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "12": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        }
+    },
+    "Myogyi_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "2": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "3": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "4": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "5": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "6": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "7": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "8": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "9": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "10": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "11": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "12": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        }
+    },
+    "Thinbone_et_al_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "2": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "3": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "4": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "5": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "6": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "7": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "8": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "9": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "10": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "11": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "12": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        }
+    },
+    "Kinda_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "2": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "3": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "4": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "5": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "6": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "7": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "8": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "9": {
+            "SESAME": 0.46,
+            "MONSOON_RICE": 0.31,
+            "BEAN": 0.23
+        },
+        "10": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "11": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        },
+        "12": {
+            "SUMMER_RICE": 0.78,
+            "SMALL_VEG": 0.14,
+            "BEAN": 0.08
+        }
+    },
+    "Linzin_et_al_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "2": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "3": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "4": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "5": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "6": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "7": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "8": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "9": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "10": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "11": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "12": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        }
+    },
+    "Mazali_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "2": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "3": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "4": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "5": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "6": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "7": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "8": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "9": {
+            "SESAME": 0.45,
+            "BEAN": 0.26,
+            "MONSOON_RICE": 0.29
+        },
+        "10": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "11": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        },
+        "12": {
+            "SUMMER_RICE": 0.83,
+            "SMALL_VEG": 0.09,
+            "BEAN": 0.08
+        }
+    },
+    "Eyema_et_al_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "2": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "3": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "4": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "5": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "6": {
+            "SESAME": 0.426,
+            "BEAN": 0.303,
+            "MONSOON_RICE": 0.271
+        },
+        "7": {
+            "SESAME": 0.426,
+            "BEAN": 0.303,
+            "MONSOON_RICE": 0.271
+        },
+        "8": {
+            "SESAME": 0.426,
+            "BEAN": 0.303,
+            "MONSOON_RICE": 0.271
+        },
+        "9": {
+            "SESAME": 0.426,
+            "BEAN": 0.303,
+            "MONSOON_RICE": 0.271
+        },
+        "10": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "11": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        },
+        "12": {
+            "SUMMER_RICE": 0.749,
+            "SMALL_VEG": 0.047,
+            "BEAN": 0.085,
+            "SESAME": 0.119
+        }
+    },
+    "Shwedaung_et_al_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.803,
+            "BEAN": 0.177,
+            "GROUNDNUT": 0.02
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "7": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "8": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "9": {
+            "MONSOON_RICE": 0.6,
+            "BEAN": 0.4
+        },
+        "10": {
+            "SUMMER_RICE": 0.803,
+            "BEAN": 0.177,
+            "GROUNDNUT": 0.02
+        },
+        "11": {
+            "SUMMER_RICE": 0.803,
+            "BEAN": 0.177,
+            "GROUNDNUT": 0.02
+        },
+        "12": {
+            "SUMMER_RICE": 0.803,
+            "BEAN": 0.177,
+            "GROUNDNUT": 0.02
+        }
+    },
+    "Ma_Mya_et_al_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.65,
+            "BEAN": 0.35
+        },
+        "7": {
+            "MONSOON_RICE": 0.65,
+            "BEAN": 0.35
+        },
+        "8": {
+            "MONSOON_RICE": 0.65,
+            "BEAN": 0.35
+        },
+        "9": {
+            "MONSOON_RICE": 0.65,
+            "BEAN": 0.35
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Delta_Central_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.659,
+            "BEAN": 0.341
+        },
+        "7": {
+            "MONSOON_RICE": 0.659,
+            "BEAN": 0.341
+        },
+        "8": {
+            "MONSOON_RICE": 0.659,
+            "BEAN": 0.341
+        },
+        "9": {
+            "MONSOON_RICE": 0.659,
+            "BEAN": 0.341
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Delta_West_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 1.0
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.7,
+            "BEAN": 0.3
+        },
+        "7": {
+            "MONSOON_RICE": 0.7,
+            "BEAN": 0.3
+        },
+        "8": {
+            "MONSOON_RICE": 0.7,
+            "BEAN": 0.3
+        },
+        "9": {
+            "MONSOON_RICE": 0.7,
+            "BEAN": 0.3
+        },
+        "10": {
+            "SUMMER_RICE": 1.0
+        },
+        "11": {
+            "SUMMER_RICE": 1.0
+        },
+        "12": {
+            "SUMMER_RICE": 1.0
+        }
+    },
+    "Delta_East_Irrigation": {
+        "1": {
+            "SUMMER_RICE": 0.555,
+            "BLACK_GRAM": 0.445
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.81,
+            "BEAN": 0.19
+        },
+        "7": {
+            "MONSOON_RICE": 0.81,
+            "BEAN": 0.19
+        },
+        "8": {
+            "MONSOON_RICE": 0.81,
+            "BEAN": 0.19
+        },
+        "9": {
+            "MONSOON_RICE": 0.81,
+            "BEAN": 0.19
+        },
+        "10": {
+            "SUMMER_RICE": 0.555,
+            "BLACK_GRAM": 0.445
+        },
+        "11": {
+            "SUMMER_RICE": 0.555,
+            "BLACK_GRAM": 0.445
+        },
+        "12": {
+            "SUMMER_RICE": 0.555,
+            "BLACK_GRAM": 0.445
+        }
+    },
+    "North_Yangon_Irrigation": {
+        "1": {
+            "BEAN": 0.712,
+            "GROUNDNUT": 0.079,
+            "SUMMER_RICE": 0.209
+        },
+        "2": {
+            "SUMMER_RICE": 1.0
+        },
+        "3": {
+            "SUMMER_RICE": 1.0
+        },
+        "4": {
+            "SUMMER_RICE": 1.0
+        },
+        "5": {
+            "SUMMER_RICE": 1.0
+        },
+        "6": {
+            "MONSOON_RICE": 0.625,
+            "BEAN": 0.375
+        },
+        "7": {
+            "MONSOON_RICE": 0.625,
+            "BEAN": 0.375
+        },
+        "8": {
+            "MONSOON_RICE": 0.625,
+            "BEAN": 0.375
+        },
+        "9": {
+            "MONSOON_RICE": 0.625,
+            "BEAN": 0.375
+        },
+        "10": {
+            "BEAN": 0.712,
+            "GROUNDNUT": 0.079,
+            "SUMMER_RICE": 0.209
+        },
+        "11": {
+            "BEAN": 0.712,
+            "GROUNDNUT": 0.079,
+            "SUMMER_RICE": 0.209
+        },
+        "12": {
+            "BEAN": 0.712,
+            "GROUNDNUT": 0.079,
+            "SUMMER_RICE": 0.209
+        }
+    }
+}

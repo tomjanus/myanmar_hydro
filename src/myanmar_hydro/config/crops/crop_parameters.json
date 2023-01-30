@@ -1,0 +1,130 @@
+{
+    "SUMMER_RICE": {
+        "crop_name": "summer rice",
+        "Kc_init": 1.1,
+        "Kc_mid": 1.11,
+        "Kc_end": 1.0,
+        "Yield": 3.905,
+        "Price": 250.0
+    },
+    "MONSOON_RICE": {
+        "crop_name": "monsoon rice",
+        "Kc_init": 1.1,
+        "Kc_mid": 1.05,
+        "Kc_end": 1.0,
+        "Yield": 3.905,
+        "Price": 250.0
+    },
+    "SMALL_VEG": {
+        "crop_name": "small vegetables",
+        "Kc_init": 0.7,
+        "Kc_mid": 1.05,
+        "Kc_end": 0.95,
+        "Yield": 15.5,
+        "Price": null
+    },
+    "SESAME": {
+        "crop_name": "sesame",
+        "Kc_init": 0.6,
+        "Kc_mid": 1.1,
+        "Kc_end": 0.25,
+        "Yield": 0.56125,
+        "Price": null
+    },
+    "GREEN_GRAM": {
+        "crop_name": "green gram",
+        "Kc_init": 0.4,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.35,
+        "Yield": 1.28,
+        "Price": null
+    },
+    "PULSES": {
+        "crop_name": "pulses",
+        "Kc_init": 0.4,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.35,
+        "Yield": 1.29,
+        "Price": null
+    },
+    "CHICKPEA": {
+        "crop_name": "chickpea",
+        "Kc_init": 0.4,
+        "Kc_mid": 1.0,
+        "Kc_end": 0.35,
+        "Yield": 1.48125,
+        "Price": null
+    },
+    "BLACK_GRAM": {
+        "crop_name": "blackgram",
+        "Kc_init": 0.62,
+        "Kc_mid": 1.18,
+        "Kc_end": 0.56,
+        "Yield": 1.4125,
+        "Price": null
+    },
+    "GROUNDNUT": {
+        "crop_name": "groundnut",
+        "Kc_init": 0.4,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.6,
+        "Yield": 1.58625,
+        "Price": null
+    },
+    "BEAN": {
+        "crop_name": "bean",
+        "Kc_init": 0.5,
+        "Kc_mid": 1.05,
+        "Kc_end": 0.9,
+        "Yield": 1.86625,
+        "Price": null
+    },
+    "WHEAT": {
+        "crop_name": "wheat",
+        "Kc_init": 0.7,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.4,
+        "Yield": 1.87,
+        "Price": 594.0
+    },
+    "SUNFLOWER": {
+        "crop_name": "sunflower",
+        "Kc_init": 0.35,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.35,
+        "Yield": 0.96,
+        "Price": null
+    },
+    "RAPESEED": {
+        "crop_name": "rapeseed/mustard seed",
+        "Kc_init": 0.15,
+        "Kc_mid": 1.025,
+        "Kc_end": 0.2,
+        "Yield": 0.6794,
+        "Price": null
+    },
+    "MAIZE": {
+        "crop_name": "maize",
+        "Kc_init": 0.3,
+        "Kc_mid": 1.2,
+        "Kc_end": 0.475,
+        "Yield": null,
+        "Price": null
+    },
+    "SOYBEAN": {
+        "crop_name": "soybean",
+        "Kc_init": 0.4,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.5,
+        "Yield": null,
+        "Price": null
+    },
+    "POTATO": {
+        "crop_name": "potato",
+        "Kc_init": 0.5,
+        "Kc_mid": 1.15,
+        "Kc_end": 0.75,
+        "Yield": null,
+        "Price": null
+    }
+}

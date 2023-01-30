@@ -1,0 +1,4195 @@
+{
+    "Eyema": {
+        "area [ha]": 14645.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.26,
+                        "BEAN"
+                    ],
+                    [
+                        0.29,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kantinbeelin": {
+        "area [ha]": 15486.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.9,
+                        "BEAN"
+                    ],
+                    [
+                        0.1,
+                        "GROUNDNUT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kinda": {
+        "area [ha]": 59600.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.46,
+                        "SESAME"
+                    ],
+                    [
+                        0.31,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.23,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Linzin": {
+        "area [ha]": 13894.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.26,
+                        "BEAN"
+                    ],
+                    [
+                        0.29,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Mazali": {
+        "area [ha]": 33436.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.26,
+                        "BEAN"
+                    ],
+                    [
+                        0.29,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Meikhtila": {
+        "area [ha]": 10642.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.46,
+                        "SESAME"
+                    ],
+                    [
+                        0.31,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.23,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Mezali2": {
+        "area [ha]": 16188.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "BLACK_GRAM"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Myogyi": {
+        "area [ha]": 13355.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.46,
+                        "SESAME"
+                    ],
+                    [
+                        0.31,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.23,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Natmauk": {
+        "area [ha]": 10049.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.66,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.25,
+                        "SESAME"
+                    ],
+                    [
+                        0.09,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.66,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.25,
+                        "SESAME"
+                    ],
+                    [
+                        0.09,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.4,
+                        "SESAME"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ],
+                    [
+                        0.25,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Ngamoeyeik": {
+        "area [ha]": 14310.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.28,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "North Nawin": {
+        "area [ha]": 16390.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Northyamar": {
+        "area [ha]": 11769.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.42,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.39,
+                        "BEAN"
+                    ],
+                    [
+                        0.19,
+                        "GROUNDNUT"
+                    ]
+                ]
+            }
+        }
+    },
+    "Sedawgyi": {
+        "area [ha]": 51000.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "NOV",
+                "duration": 3,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.16,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.06,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.16,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.06,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 5,
+                "makeup": [
+                    [
+                        0.51,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.28,
+                        "GREEN_GRAM"
+                    ],
+                    [
+                        0.21,
+                        "GROUNDNUT"
+                    ]
+                ]
+            }
+        }
+    },
+    "South Nawin": {
+        "area [ha]": 23171.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Tabuhla": {
+        "area [ha]": 12280.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.28,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Taungnyo": {
+        "area [ha]": 13075.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.9,
+                        "BEAN"
+                    ],
+                    [
+                        0.1,
+                        "GROUNDNUT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Thapanzeik": {
+        "area [ha]": 198983.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.52,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.27,
+                        "BEAN"
+                    ],
+                    [
+                        0.21,
+                        "GROUNDNUT"
+                    ]
+                ]
+            }
+        }
+    },
+    "Thonese": {
+        "area [ha]": 16998.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.9,
+                        "BEAN"
+                    ],
+                    [
+                        0.1,
+                        "GROUNDNUT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Wegyi": {
+        "area [ha]": 13832.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Zawgyi": {
+        "area [ha]": 77343.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.78,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.14,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.46,
+                        "SESAME"
+                    ],
+                    [
+                        0.31,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.23,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kabaung": {
+        "area [ha]": 54000.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kun Chaung (Sittaung)": {
+        "area [ha]": 14164.5,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Myittha": {
+        "area [ha]": 4856.4,
+        "cropping pattern": {
+            "winter": {
+                "start": "NOV",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.43,
+                        "SESAME"
+                    ],
+                    [
+                        0.32,
+                        "CHICKPEA"
+                    ],
+                    [
+                        0.25,
+                        "POTATO"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "MAR",
+                "duration": 3,
+                "makeup": [
+                    [
+                        0.43,
+                        "SESAME"
+                    ],
+                    [
+                        0.32,
+                        "CHICKPEA"
+                    ],
+                    [
+                        0.25,
+                        "POTATO"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 5,
+                "makeup": [
+                    [
+                        0.4,
+                        "SESAME"
+                    ],
+                    [
+                        0.35,
+                        "SUNFLOWER"
+                    ],
+                    [
+                        0.25,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Paung Laung (lower)": {
+        "area [ha]": 14164.5,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.22,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.22,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.35,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Phyu Chaung": {
+        "area [ha]": 59000.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Yenwe": {
+        "area [ha]": 47956.95,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Baingda": {
+        "area [ha]": 10014.3015,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kawliya": {
+        "area [ha]": 2711.49,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Sinthe": {
+        "area [ha]": 4718.3973,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.73,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.15,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.73,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.15,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.47,
+                        "SESAME"
+                    ],
+                    [
+                        0.33,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Yezin": {
+        "area [ha]": 3618.4227,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.73,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.15,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.73,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.15,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.47,
+                        "SESAME"
+                    ],
+                    [
+                        0.33,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Ngalaik": {
+        "area [ha]": 7197.1848,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.73,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.15,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.73,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.15,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.47,
+                        "SESAME"
+                    ],
+                    [
+                        0.33,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Chaungmange": {
+        "area [ha]": 2921.5293,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.22,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.22,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.35,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Madam": {
+        "area [ha]": 3237.6,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.22,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.22,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "SMALL_VEG"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.35,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Swa": {
+        "area [ha]": 9358.2828,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Pathi": {
+        "area [ha]": 611.5017,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Moe Byel": {
+        "area [ha]": 7251.0099,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.18,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.1,
+                        "SOYBEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.18,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.1,
+                        "SOYBEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.68,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.16,
+                        "SESAME"
+                    ],
+                    [
+                        0.16,
+                        "MAIZE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Ngwe Taung": {
+        "area [ha]": 2545.9677,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.18,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.1,
+                        "SOYBEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.18,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.1,
+                        "SOYBEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.68,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.16,
+                        "SESAME"
+                    ],
+                    [
+                        0.16,
+                        "MAIZE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Male Nattaung": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.53,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.34,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "WHEAT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.53,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.34,
+                        "SESAME"
+                    ],
+                    [
+                        0.13,
+                        "WHEAT"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.56,
+                        "CHICKPEA"
+                    ],
+                    [
+                        0.24,
+                        "SESAME"
+                    ],
+                    [
+                        0.2,
+                        "RAPESEED"
+                    ]
+                ]
+            }
+        }
+    },
+    "Yanpe": {
+        "area [ha]": 4370.76,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.66,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.25,
+                        "SESAME"
+                    ],
+                    [
+                        0.09,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.66,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.25,
+                        "SESAME"
+                    ],
+                    [
+                        0.09,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.4,
+                        "SESAME"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ],
+                    [
+                        0.25,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "KyeeNi/Kyee Ni Kan": {
+        "area [ha]": 2497.4037,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.17,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.11,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.72,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.17,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.11,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.48,
+                        "SESAME"
+                    ],
+                    [
+                        0.26,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.26,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Man Chaung": {
+        "area [ha]": 1288.9695,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.83,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.09,
+                        "SMALL_VEG"
+                    ],
+                    [
+                        0.08,
+                        "BEAN"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.45,
+                        "SESAME"
+                    ],
+                    [
+                        0.26,
+                        "BEAN"
+                    ],
+                    [
+                        0.29,
+                        "MONSOON_RICE"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kun Chaung (Irrawady)": {
+        "area [ha]": 5943.623282,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Bawbin": {
+        "area [ha]": 5342.04,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.9,
+                        "BEAN"
+                    ],
+                    [
+                        0.1,
+                        "GROUNDNUT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Min Hla": {
+        "area [ha]": 4745.1075,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.9,
+                        "BEAN"
+                    ],
+                    [
+                        0.1,
+                        "GROUNDNUT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "The Gaw": {
+        "area [ha]": 3792.8484,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.9,
+                        "BEAN"
+                    ],
+                    [
+                        0.1,
+                        "GROUNDNUT"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.6,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.4,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kanyin": {
+        "area [ha]": 10117.5,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Ma Mya": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Nankathu": {
+        "area [ha]": 5502.920228,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Yayzago": {
+        "area [ha]": 3440.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.75,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.13,
+                        "WHEAT"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.75,
+                        "SUMMER_RICE"
+                    ],
+                    [
+                        0.13,
+                        "WHEAT"
+                    ],
+                    [
+                        0.12,
+                        "SESAME"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.46,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.34,
+                        "SESAME"
+                    ],
+                    [
+                        0.2,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Wardaw": {
+        "area [ha]": 3438.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Htanee": {
+        "area [ha]": 1961.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Hline Kar": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Malato": {
+        "area [ha]": 1821.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Taputta Naunggyi": {
+        "area [ha]": 3642.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Moemakha": {
+        "area [ha]": 5403.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Pantaput": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Minbaw": {
+        "area [ha]": 1619.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Ngaphaaing": {
+        "area [ha]": 2266.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Pantaw": {
+        "area [ha]": 1902.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Htanpinkwe": {
+        "area [ha]": 1902.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Panhlaing": {
+        "area [ha]": 3100.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Mezali": {
+        "area [ha]": 7019.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Koatkowa": {
+        "area [ha]": 3642.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Thanpayar Chaung": {
+        "area [ha]": 2428.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Tapaykalar": {
+        "area [ha]": 1214.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Minsel": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Sinchaung": {
+        "area [ha]": 6070.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Zeepin": {
+        "area [ha]": 6070.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Htwechat": {
+        "area [ha]": 2023.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Matthamun": {
+        "area [ha]": 1619.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Tawtaya": {
+        "area [ha]": 2023.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kawtha laing": {
+        "area [ha]": 6070.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Bawdi": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Dawwar": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Pyinmataw": {
+        "area [ha]": 1821.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.65,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.35,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Pyinmachaung": {
+        "area [ha]": 1214.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Mwaytaw": {
+        "area [ha]": 2023.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Thaminchan": {
+        "area [ha]": 1012.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Htanpinchaung": {
+        "area [ha]": 1214.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Htanpinpyo": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.85,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.15,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kyauktaungsu": {
+        "area [ha]": 2045.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.85,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.15,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Dayalcho": {
+        "area [ha]": 4047.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.85,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.15,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Htawkanute": {
+        "area [ha]": 2357.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Taung-u": {
+        "area [ha]": 2086.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kala": {
+        "area [ha]": 1037.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "East Darin": {
+        "area [ha]": 1632.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Phayarkone": {
+        "area [ha]": 1912.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Mezali3": {
+        "area [ha]": 2787.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Ou Kyune": {
+        "area [ha]": 2703.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kyonkapyin": {
+        "area [ha]": 2117.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "KyweGaung": {
+        "area [ha]": 1022.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kyonekhaye": {
+        "area [ha]": 1457.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Alangyi": {
+        "area [ha]": 3237.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Kyoungpadaw": {
+        "area [ha]": 1457.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    },
+    "Natpay": {
+        "area [ha]": 1619.0,
+        "cropping pattern": {
+            "winter": {
+                "start": "OCT",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "summer": {
+                "start": "FEB",
+                "duration": 4,
+                "makeup": [
+                    [
+                        1.0,
+                        "SUMMER_RICE"
+                    ]
+                ]
+            },
+            "monsoon": {
+                "start": "JUN",
+                "duration": 4,
+                "makeup": [
+                    [
+                        0.7,
+                        "MONSOON_RICE"
+                    ],
+                    [
+                        0.3,
+                        "BEAN"
+                    ]
+                ]
+            }
+        }
+    }
+}

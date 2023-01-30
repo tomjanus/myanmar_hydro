@@ -23,6 +23,7 @@ status2 = "E"
 model = "Salween"
 type = "RoR"
 has_data = "Yes"
+turbine = "Baluchaung3_Turbine"
 
 ["Baluchaung (Upper)"]
 Name_IFC = "Baluchaung (upper)"

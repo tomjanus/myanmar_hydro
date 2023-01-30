@@ -1,0 +1,261 @@
+{
+    "Moe Byal_Irrigation": {
+        "Basin": "Salween",
+        "Irrigations": [
+            "Moe Byel"
+        ]
+    },
+    "Ngwe Taung_Irrigation": {
+        "Basin": "Salween",
+        "Irrigations": [
+            "Ngwe Taung"
+        ]
+    },
+    "Sinthe_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Sinthe"
+        ]
+    },
+    "Yezin_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Yezin"
+        ]
+    },
+    "Paung Laung (Lower)_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Paung Laung (lower)"
+        ]
+    },
+    "Ngalaik_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Ngalaik"
+        ]
+    },
+    "Chaungmange_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Chaungmange"
+        ]
+    },
+    "Madam_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Madam"
+        ]
+    },
+    "Swa_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Swa"
+        ]
+    },
+    "Pathi_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Pathi"
+        ]
+    },
+    "Kabaung_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Kabaung"
+        ]
+    },
+    "Phyu Chaung_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Phyu Chaung"
+        ]
+    },
+    "KunChaung_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Kun Chaung (Sittaung)"
+        ]
+    },
+    "Yenwe_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Yenwe"
+        ]
+    },
+    "Baingda_Kawlyia_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Baingda",
+            "Kawliya"
+        ]
+    },
+    "Ngamoeyeik_Irrigation": {
+        "Basin": "Sittaung",
+        "Irrigations": [
+            "Ngamoeyeik"
+        ]
+    },
+    "South_Khayan_Yezagyo_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Yayzago"
+        ]
+    },
+    "Thapanzeik_Kintat_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Thapanzeik"
+        ]
+    },
+    "Sedawgyi_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Sedawgyi"
+        ]
+    },
+    "Male-Nattaung_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Male Nattaung"
+        ]
+    },
+    "Myittha_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Myittha"
+        ]
+    },
+    "North_Yamar_et_al_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Northyamar"
+        ]
+    },
+    "Zawgyi2_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Zawgyi"
+        ]
+    },
+    "Myogyi_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Myogyi"
+        ]
+    },
+    "Thinbone_et_al_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Meikhtila"
+        ]
+    },
+    "Kinda_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Kinda"
+        ]
+    },
+    "Linzin_et_al_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Linzin"
+        ]
+    },
+    "Mazali_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Mazali"
+        ]
+    },
+    "Eyema_et_al_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Eyema",
+            "Man Chaung",
+            "Natmauk",
+            "Yanpe"
+        ]
+    },
+    "Shwedaung_et_al_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Wegyi",
+            "Taungnyo",
+            "North Nawin",
+            "South Nawin"
+        ]
+    },
+    "Ma_Mya_et_al_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Ma Mya",
+            "Kanyin",
+            "Nankathu"
+        ]
+    },
+    "Delta_Central_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "KyweGaung",
+            "Kyonkapyin",
+            "Htawkanute",
+            "Taung-u",
+            "Kala",
+            "Phayarkone",
+            "East Darin",
+            "Malato",
+            "Taputta Naunggyi",
+            "Pantaput",
+            "Minbaw",
+            "Htanpinkwe",
+            "Wardaw",
+            "Htanee",
+            "Hline Kar",
+            "Pantaw",
+            "Ngaphaaing",
+            "Minsel",
+            "Sinchaung",
+            "Zeepin",
+            "Htwechat",
+            "Bawdi",
+            "Dawwar"
+        ]
+    },
+    "Delta_West_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Kyonekhaye",
+            "Alangyi",
+            "Kyoungpadaw",
+            "Natpay",
+            "Pyinmachaung",
+            "Mwaytaw",
+            "Thaminchan",
+            "Htanpinchaung"
+        ]
+    },
+    "Delta_East_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Mezali",
+            "Panhlaing",
+            "Koatkowa",
+            "Tapaykalar",
+            "Thanpayar Chaung",
+            "Mezali2",
+            "Mezali3"
+        ]
+    },
+    "North_Yangon_Irrigation": {
+        "Basin": "Irrawaddy",
+        "Irrigations": [
+            "Bawbin",
+            "Min Hla",
+            "Kantinbeelin",
+            "The Gaw",
+            "Thonese",
+            "Tabuhla"
+        ]
+    }
+}
