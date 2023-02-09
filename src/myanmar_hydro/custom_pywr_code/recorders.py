@@ -1,21 +1,26 @@
+from typing import Optional
 import pandas
-import numpy  as np
+import numpy as np
 
-from pywr.recorders    import Recorder, NumpyArrayNodeRecorder, NodeRecorder, NumpyArrayParameterRecorder, Aggregator, NumpyArrayStorageRecorder
-from pywr.parameters   import load_parameter
-from scipy             import stats
+from pywr.recorders import (
+    Recorder, NumpyArrayNodeRecorder, NodeRecorder,
+    NumpyArrayParameterRecorder, Aggregator, NumpyArrayStorageRecorder)
+from pywr.parameters import load_parameter
+from scipy import stats
 from scipy.interpolate import interp1d
-from matplotlib      import pyplot as plt
+from matplotlib import pyplot as plt
 
 
 class RelativeCropYieldRecorder(Recorder):
     """Relative crop yield recorder.
-    This recorder computes the relative crop yield based on a curtailment ratio between a node's
-    actual flow and it's `max_flow` expected flow. It is assumed the `max_flow` parameter is an
-    `AggregatedParameter` containing only `IrrigationWaterRequirementParameter` parameters.
+    This recorder computes the mass of crops produced in each time step based on 
+    a curtailment ratio between a node's actual flow and it's `max_flow`
+    expected flow. It is assumed the `max_flow` parameter is an
+    `AggregatedParameter` containing only `IrrigationWaterRequirementParameter` 
+    parameters.
     """
 
-    def __init__(self, model, nodes, **kwargs):
+    def __init__(self, model, nodes, crop_cultivation_steps, **kwargs):
         temporal_agg_func = kwargs.pop('temporal_agg_func', 'mean')
         super().__init__(model, **kwargs)
 
@@ -24,11 +29,14 @@ class RelativeCropYieldRecorder(Recorder):
             self.children.add(max_flow_param)
 
         self.nodes = nodes
+        self.crop_cultivation_steps = crop_cultivation_steps
         self._temporal_aggregator = Aggregator(temporal_agg_func)
-        self.data = None
+        self.data: Optional[np.ndarray] = None
 
     def setup(self):
+        # Number of scenarios
         ncomb = len(self.model.scenarios.combinations)
+        # Number of timesteps in the simulation
         nts = len(self.model.timestepper)
         self.data = np.zeros((nts, ncomb))
 
@@ -36,7 +44,7 @@ class RelativeCropYieldRecorder(Recorder):
         self.data[:, :] = 0.0
 
     def after(self):
-
+        """ """
         ts = self.model.timestepper.current
         self.data[ts.index, :] = 0
         norm_yield = 0
@@ -46,10 +54,13 @@ class RelativeCropYieldRecorder(Recorder):
             actual = node.flow
             requirement = np.array(crop_aggregated_parameter.get_all_values())
             # Divide non-zero elements
-            curtailment_ratio = np.divide(actual, requirement, out=np.zeros_like(actual), where=requirement != 0)
+            curtailment_ratio = np.divide(
+                actual, requirement, out=np.zeros_like(actual), 
+                where=requirement != 0)
 
             for parameter in crop_aggregated_parameter.parameters:
-                crop_yield = parameter.crop_yield(curtailment_ratio)
+                crop_yield = parameter.ave_observed_crop_yield(
+                    curtailment_ratio, ts.month) / self.crop_cultivation_steps
                 # Increment effective yield, scaled by the first crop's revenue
                 norm_yield += crop_yield
 
@@ -61,10 +72,9 @@ class RelativeCropYieldRecorder(Recorder):
     def values(self):
         """Compute a value for each scenario using `temporal_agg_func`.
         """
-
         new_data = np.array(self.data)[~np.isnan(self.data).any(axis=1)]
         values = self._temporal_aggregator.aggregate_2d(new_data, axis=0)
-        #self._temporal_aggregator.aggregate_2d(self.data, axis=0, ignore_nan=self.ignore_nan)
+        # self._temporal_aggregator.aggregate_2d(self.data, axis=0, ignore_nan=self.ignore_nan)
         return values
 
     def to_dataframe(self):
@@ -76,7 +86,8 @@ class RelativeCropYieldRecorder(Recorder):
         index = self.model.timestepper.datetime_index
         sc_index = self.model.scenarios.multiindex
 
-        return pandas.DataFrame(data=np.array(self.data), index=index, columns=sc_index)
+        return pandas.DataFrame(
+            data=np.array(self.data), index=index, columns=sc_index)
 
     @classmethod
     def load(cls, model, data):
@@ -111,7 +122,8 @@ class AbstractComparisonNodeRecorder(NumpyArrayNodeRecorder):
         index_col = self.observed.index.tolist()
         start, end = index_col[0], index_col[-1]
         timestepper = pandas.period_range(start=start, end=end, freq=freq)
-        self._aligned_observed = align_and_resample_dataframe(self.observed, timestepper, 'mean')
+        self._aligned_observed = align_and_resample_dataframe(
+            self.observed, timestepper, 'mean')
 
     @classmethod
     def load(cls, model, data):
@@ -124,7 +136,9 @@ class AbstractComparisonNodeRecorder(NumpyArrayNodeRecorder):
 
         data_observed = pandas.read_excel(url)
 
-        observed = pandas.DataFrame(data=np.array(data_observed[observed]), index=data_observed[index_col])
+        observed = pandas.DataFrame(
+            data=np.array(data_observed[observed]), 
+            index=data_observed[index_col])
 
         node = model._get_node_from_ref(model, data.pop("node"))
 
@@ -142,9 +156,12 @@ class RootMeanSquaredErrorNodeRecorder(AbstractComparisonNodeRecorder):
         if freq is None:
             mod = self.data
         else:
-            mod = pandas.DataFrame(self.data, index=self.model.timestepper.datetime_index).resample(freq).mean()
+            mod = pandas.DataFrame(
+                self.data, 
+                index=self.model.timestepper.datetime_index).resample(freq).mean()
 
-        new = pandas.merge(obs, mod, how='inner', left_index=True, right_index=True)
+        new = pandas.merge(
+            obs, mod, how='inner', left_index=True, right_index=True)
         obs = new.iloc[:, 0].to_frame().T.reset_index(drop=True).T
         mod = new.iloc[:, 1].to_frame().T.reset_index(drop=True).T
 
@@ -168,9 +185,12 @@ class NashSutcliffeEfficiencyNodeRecorder(AbstractComparisonNodeRecorder):
         if freq is None:
             mod = self.data
         else:
-            mod = pandas.DataFrame(self.data, index=self.model.timestepper.datetime_index).resample(freq).mean()
+            mod = pandas.DataFrame(
+                self.data, 
+                index=self.model.timestepper.datetime_index).resample(freq).mean()
 
-        new = pandas.merge(obs,mod, how='inner', left_index=True, right_index=True)
+        new = pandas.merge(
+            obs, mod, how='inner', left_index=True, right_index=True)
         obs = new.iloc[:, 0].to_frame().T.reset_index(drop=True).T
         mod = new.iloc[:, 1].to_frame().T.reset_index(drop=True).T
 
@@ -195,9 +215,11 @@ class PercentBiasNodeRecorder(AbstractComparisonNodeRecorder):
         if freq is None:
             mod = self.data
         else:
-            mod = pandas.DataFrame(self.data, index=self.model.timestepper.datetime_index).resample(freq).mean()
+            mod = pandas.DataFrame(
+                self.data, 
+                index=self.model.timestepper.datetime_index).resample(freq).mean()
 
-        new = pandas.merge(obs,mod, how='inner', left_index=True, right_index=True)
+        new = pandas.merge(obs, mod, how='inner', left_index=True, right_index=True)
         obs = new.iloc[:, 0].to_frame().T.reset_index(drop=True).T
         mod = new.iloc[:, 1].to_frame().T.reset_index(drop=True).T
 
@@ -373,7 +395,9 @@ class SeasonalFlowsNodeRecorder(AbstractComparisonNodeRecorder):
         if freq is None:
             mod = self.data
         else:
-            mod = pandas.DataFrame(self.data, index=self.model.timestepper.datetime_index).resample(freq).sum()
+            mod = pandas.DataFrame(
+                self.data, 
+                index=self.model.timestepper.datetime_index).resample(freq).sum()
 
         import calendar
 
@@ -448,7 +472,9 @@ class MonthsBelowLowThresholdNodeRecorder(AbstractComparisonNodeRecorder):
         if freq is None:
             mod = self.data
         else:
-            mod = pandas.DataFrame(self.data, index=self.model.timestepper.datetime_index).resample(freq).sum()
+            mod = pandas.DataFrame(
+                self.data, 
+                index=self.model.timestepper.datetime_index).resample(freq).sum()
 
         mode = mod.le(threshold).resample('Y').sum()
         obse = obs.le(threshold).resample('Y').sum()
@@ -477,7 +503,9 @@ class MonthsMinFlowNodeRecorder(AbstractComparisonNodeRecorder):
         if freq is None:
             mod = self.data
         else:
-            mod = pandas.DataFrame(self.data, index=self.model.timestepper.datetime_index).resample(freq).sum()
+            mod = pandas.DataFrame(
+                self.data, 
+                index=self.model.timestepper.datetime_index).resample(freq).sum()
 
         columns = ['Simulated', 'Observed']
         values = pandas.concat([mod, obs], axis=1)
@@ -525,7 +553,8 @@ class LowFlowSequencesNodeRecorder(AbstractComparisonNodeRecorder):
 
         mode['Cumulative'] = mode.Simulated.eq(0).cumsum()
         mode['_Simulated'] = mode.groupby('Cumulative').Simulated.transform('cumsum').ge(2)
-        mode['_Simulated'] = mode['_Simulated'].loc[mode['_Simulated'] != mode['_Simulated'].shift()]
+        mode['_Simulated'] = \
+            mode['_Simulated'].loc[mode['_Simulated'] != mode['_Simulated'].shift()]
 
         mod = mode['_Simulated'].resample('Y').sum()
 
@@ -534,7 +563,8 @@ class LowFlowSequencesNodeRecorder(AbstractComparisonNodeRecorder):
 
         obse['Cumulative'] = obse.Observed.eq(0).cumsum()
         obse['_Observed'] = obse.groupby('Cumulative').Observed.transform('cumsum').ge(2)
-        obse['_Observed'] = obse['_Observed'].loc[obse['_Observed'] != obse['_Observed'].shift()]
+        obse['_Observed'] = \
+            obse['_Observed'].loc[obse['_Observed'] != obse['_Observed'].shift()]
 
         obs = obse['_Observed'].resample('Y').sum()
 

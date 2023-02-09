@@ -1,16 +1,27 @@
+""" """
+from typing import Dict
 import numpy as np
-from pywr.parameters import Parameter, load_dataframe, load_parameter, AbstractInterpolatedParameter
+import json
+from pywr.parameters import (
+    Parameter, load_dataframe, load_parameter, AbstractInterpolatedParameter)
 from pywr.parameter_property import parameter_property
 from pywr.parameters._parameters import wrap_const
 from scipy.interpolate import interp1d
 from scipy import stats
 
 
+def load_json(json_file: str) -> Dict:
+    """ """
+    with open(json_file, 'r', encoding='utf-8') as file_handler:
+        data = json.load(file_handler)
+    return data
+
+
 class InterpolatedFlowParameter(AbstractInterpolatedParameter):
     """
     Generic interpolation parameter for a non-storage node:
 
-     It interpolates a value based on node flow at previous timestep
+    It interpolates a value based on node flow at previous timestep
     """
     def __init__(self, model, node, x, y, interp_kwargs=None, **kwargs):
         super().__init__(model, x, y, interp_kwargs, **kwargs)
@@ -123,6 +134,7 @@ class AnnualInterpolationParameter(Parameter):
 
         interp = interp1d(x, y, **self.interp_kwargs)
         return interp(ts.year)
+
     @classmethod
     def load(cls, model, data):
 
@@ -151,7 +163,8 @@ class MonthlyDataFrameParameter(Parameter):
         super().setup()
         self._scenario_indices = []
         for i, scenario in enumerate(self.scenarios):
-            self._scenario_indices.append(self.model.scenarios.get_scenario_index(scenario))
+            self._scenario_indices.append(
+                self.model.scenarios.get_scenario_index(scenario))
 
             level_length = len(self.dataframe.columns.levels[i])
             if level_length != scenario.size:
@@ -227,64 +240,102 @@ RollingCountOfIndexParameter.register()
 
 class IrrigationWaterRequirementParameter(Parameter):
     """Simple irrigation water requirement model. """
+    # Remove parameters from the parameter tree to avoid recursion in
+    # in parameter execution
+    rainfall_parameter = parameter_property("_rainfall_parameter")
+    et_parameter = parameter_property("_et_parameter")
+    crop_water_factor_parameter = \
+        parameter_property("_crop_water_factor_parameter")
 
-    def __init__(self, model, rainfall_parameter, et_parameter, crop_water_factor_parameter, area,
-                 reference_et, yield_per_area, revenue_per_yield,
-                 application_efficiency=0.8, conveyance_efficiency=0.7, **kwargs):
+    def __init__(
+            self, model, rainfall_parameter, et_parameter,
+            crop_water_factor_parameter, crop_db: Dict, area,
+            crop_composition: Dict,
+            reference_et,
+            application_efficiency=0.8, conveyance_efficiency=0.7, **kwargs):
         super().__init__(model, **kwargs)
 
         self._rainfall_parameter = None
-        self.rainfall_parameter = rainfall_parameter
         self._et_parameter = None
-        self.et_parameter = et_parameter
         self._crop_water_factor_parameter = None
+        # Add support for a 12 element and for one composition across all months
+        twelve_months = [str(i) for i in range(1, 13)]
+        if list(crop_composition.keys()) != twelve_months:
+            # Assume that a dictionary of month frac compositions for a
+            # representative month has been provided
+            crop_composition = {
+                month: crop_composition.copy() for month in twelve_months}
+        self.crop_db = crop_db
+        self.crop_composition = crop_composition
+        self.rainfall_parameter = rainfall_parameter
+        self.et_parameter = et_parameter
         self.crop_water_factor_parameter = crop_water_factor_parameter
         self.area = area
-        self.yield_per_area = yield_per_area
-        self.revenue_per_yield = revenue_per_yield
         self.reference_et = reference_et
         self.application_efficiency = application_efficiency
         self.conveyance_efficiency = conveyance_efficiency
 
-    rainfall_parameter = parameter_property("_rainfall_parameter")
-    et_parameter = parameter_property("_et_parameter")
-    crop_water_factor_parameter = parameter_property("_crop_water_factor_parameter")
+    def _ave_crop_field(
+            self, crop_frac_dict: Dict[str, float], field: str) -> float:
+        """Calculate average field value (for all crops in a given month) 
+        based on their individual yield values and areas occupied in the 
+        irrigation scheme"""
+        crop_yields = [
+            self.crop_db[crop_name][field] for crop_name in crop_frac_dict]
+        crop_area_fractions = [frac for frac in crop_frac_dict.values()]
+        return sum(map(lambda y, f: y * f, crop_yields, crop_area_fractions))
+
+    def ave_crop_yield(self, crop_frac_dict: Dict[str, float]) -> float:
+        """Calculate fraction area weighted crop yield for a given month based
+        on the crop composition cultivated in this month"""
+        return self._ave_crop_field(crop_frac_dict, "Yield")
+
+    def ave_crop_value(self, crop_frac_dict: Dict[str, float]) -> float:
+        """Calculate fraction area weighted crop value for a given month based
+        on the crop composition cultivated in this month"""
+        return self._ave_crop_field(crop_frac_dict, "Price")
 
     def value(self, timestep, scenario_index):
-
+        """Calculate the irrigation demand (requirement) at each timestep"""
         effective_rainfall = self.rainfall_parameter.get_value(scenario_index)
-        et = self.et_parameter.get_value(scenario_index)
-        crop_water_factor = self.crop_water_factor_parameter.get_value(scenario_index)
-
+        evap = self.et_parameter.get_value(scenario_index)
+        crop_water_factor = \
+            self.crop_water_factor_parameter.get_value(scenario_index)
         # Calculate crop water requirement
-
-        if effective_rainfall > crop_water_factor * et:
+        if effective_rainfall > crop_water_factor * evap:
             # No crop water requirement if there is enough rainfall
             crop_water_requirement = 0.0
         else:
             # Irrigation required to meet shortfall in rainfall
-
-            crop_water_requirement = (crop_water_factor * et - effective_rainfall) * self.area
-
+            crop_water_requirement = (
+                crop_water_factor * evap - effective_rainfall) * self.area
         # Calculate overall efficiency
         efficiency = self.application_efficiency * self.conveyance_efficiency
-
-        # TODO error checking on division by zero
-        irrigation_water_requirement = crop_water_requirement / efficiency
+        try:
+            irrigation_water_requirement = crop_water_requirement / efficiency
+        except ZeroDivisionError as _:
+            irrigation_water_requirement = 0.0
         return irrigation_water_requirement
 
-    def crop_yield(self, curtailment_ratio):
-        return self.area * self.yield_per_area * curtailment_ratio
-
-    def crop_revenue(self, curtailment_ratio):
-        return self.revenue_per_yield * self.crop_yield(curtailment_ratio)
+    def ave_observed_crop_yield(
+            self, curtailment_ratio: float, month: int) -> float:
+        """ """
+        crop_frac_dict = self.crop_composition[str(month)]
+        yield_per_area: float = self.ave_crop_yield(crop_frac_dict)
+        return self.area * yield_per_area * curtailment_ratio
 
     @classmethod
     def load(cls, model, data):
-        rainfall_parameter = load_parameter(model, data.pop('rainfall_parameter'))
-        et_parameter = load_parameter(model, data.pop('et_parameter'))
-        cwf_parameter = load_parameter(model, data.pop('crop_water_factor_parameter'))
-        return cls(model, rainfall_parameter, et_parameter, cwf_parameter, **data)
+        rainfall_parameter = load_parameter(model, data.pop(
+            'rainfall_parameter'))
+        et_parameter = load_parameter(model, data.pop(
+            'et_parameter'))
+        cwf_parameter = load_parameter(model, data.pop(
+            'crop_water_factor_parameter'))
+        crop_db = load_json(data.pop("crop_db_url"))
+        return cls(
+            model, rainfall_parameter, et_parameter, cwf_parameter,
+            crop_db, **data)
 
 
 IrrigationWaterRequirementParameter.register()
