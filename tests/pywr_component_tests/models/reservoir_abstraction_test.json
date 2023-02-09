@@ -1,0 +1,204 @@
+{
+    "metadata":{
+        "title": "Irrigation test network",
+        "description": "Simple network to test irrigation abstraction from reservoirs",
+        "minimum_version": "1.0"
+    },
+    "timestepper":{
+        "start": "1981-01-01",
+        "end": "1991-12-01",
+        "timestep": 7
+    },
+
+    "nodes": [
+        {
+            "name": "Goczalkowice_Catchment",
+            "type": "catchment",
+            "flow": "__Goczalkowice_Catchment__:Inflows",
+            "comment": "Units []"
+        },
+        {
+            "name": "Goczalkowice_Reservoir",
+            "type": "storage",
+            "initial_volume": 2320,
+            "initial_volume_pc": 1.0,
+            "max_volume": "__Goczalkowice_Reservoir__:Capacity",
+            "comment": "Units [Hm3]"
+        },
+        {
+            "name": "Goczalkowice_rain",
+            "type": "input",
+            "max_flow": "__Goczalkowice_rain__:Rainfall",
+            "comment": "Units []"
+        },
+        {
+            "name": "Goczalkowice_evaporation",
+            "type": "output",
+            "cost": -10,
+            "max_flow": "__Goczalkowice_evaporation__:Evaporation",
+            "comment": "Units []"
+        },
+        {   "name": "Goczalkowice_Irrigation_abstraction",
+            "type": "link",
+            "max_flow": "Goczalkowice_Abstraction_Flow",
+            "comment": "Limit abstraction as a function of reservoir volume"
+        },
+        {
+            "name": "Goczalkowice_Irrigation_demand",
+            "type": "output",
+            "max_flow": "Goczalkowice_agro_water",
+            "cost": -9,
+            "comment": "Units []"
+        },
+        {
+            "name": "Goczalkowice_Irrigation_return",
+            "type": "input"
+        },
+        {
+            "name": "Goczalkowice_Irrigation_return_proportions",
+            "type": "aggregatednode",
+            "nodes": ["Goczalkowice_Irrigation_demand", "Goczalkowice_Irrigation_return"],
+            "factors": [1, 0.2]
+        },
+        {
+            "name": "Goczalkowice_Hydropower_discharge",
+            "type": "link",
+            "max_flow": "__Goczalkowice_Hydropower_discharge__:Control",
+            "cost": -7,
+            "comment": "units []"
+        },
+        {
+            "name": "Goczalkowice_Spill",
+            "type": "river",
+            "cost": 10,
+            "comment": "units []"
+        },
+        {
+            "name": "Goczalkowice_Recombined",
+            "type": "river",
+            "comment": "units []"
+        },
+        {
+            "name": "Outlet",
+            "type": "output"
+        }
+    ],
+    "edges":[
+        ["Goczalkowice_Catchment","Goczalkowice_Reservoir"],
+        ["Goczalkowice_Reservoir","Goczalkowice_Spill"],
+        ["Goczalkowice_rain","Goczalkowice_Reservoir"],
+        ["Goczalkowice_Reservoir","Goczalkowice_evaporation"],
+        ["Goczalkowice_Reservoir","Goczalkowice_Hydropower_discharge"],
+        ["Goczalkowice_Spill","Goczalkowice_Recombined"],
+        ["Goczalkowice_Hydropower_discharge","Goczalkowice_Recombined"],
+        ["Goczalkowice_Reservoir","Goczalkowice_Irrigation_abstraction"],
+        ["Goczalkowice_Irrigation_abstraction","Goczalkowice_Irrigation_demand"],
+        ["Goczalkowice_Irrigation_return","Goczalkowice_Recombined"],
+        ["Goczalkowice_Recombined","Outlet"]
+    ],
+    "parameters":
+    {
+        "__Goczalkowice_Catchment__:Inflows": {
+            "type": "dataframe",
+            "url": "../inputs/Inflows_trimmed.xlsx",
+            "index_col": "timestamp",
+            "column": "Goczalkowice",
+            "comment": "[]"
+        },
+        "__Goczalkowice_Reservoir__:Capacity":{
+            "type":"constant",
+            "value": 2320,
+            "is_variable": false,
+            "upper_bounds": 2320,
+            "lower_bounds": 0,
+            "comment": "units []"
+        },
+        "__Goczalkowice_Reservoir__:level": {
+            "type": "interpolatedvolume",
+            "node": "Goczalkowice_Reservoir",
+            "volumes": [  0.0, 355.0, 712.5, 852.5, 1010.0, 1280.0, 1490.0, 2140.0, 2320.0],
+            "values":  [209.0, 226.0, 229.5, 230.5,  231.5,  233.0,  234.0,  236.5,  237.4],
+            "kind": "cubic"
+        },
+        "__Goczalkowice_rain__:Rainfall":{
+            "type": "monthlyprofile",
+            "values": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.3, 4.3, 0.0, 0.0, 0.0]
+        },
+        "__Goczalkowice_evaporation__:Evaporation":{
+            "type": "monthlyprofile",
+            "values": [4.9, 6.3, 8.6, 8.8, 5.4, 2.2, 2.3, 0.0, 0.0, 1.5, 5.5, 5.1]
+        },
+        "__Goczalkowice_Irrigation_demand__:Demand":{
+            "type": "monthlyprofile",
+            "values": [1.20, 1.90, 2.97, 1.24, 0, 0, 0, 0, 0, 0.91, 1.53, 1.02]
+        },
+        "Goczalkowice_agro_water": {
+            "type": "aggregated",
+            "agg_func": "sum",
+            "parameters": ["__Goczalkowice_Irrigation_demand__:Demand"]
+        },
+        "__Goczalkowice_Hydropower_discharge__:Control":{
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Goczalkowice_Reservoir",
+            "control_curves": [0.41, 0.25, 0.25, 0.00, 0, 0],
+            "values":         [2.34, 7.94, 7.94, 0.00, 0.00, 0, 0, 0]
+        },
+        "Goczalkowice_Abstraction_Restriction": {
+            "storage_node": "Goczalkowice_Reservoir",
+            "control_curves": [
+                0.50,
+                0.30
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ],
+            "type": "ControlCurveInterpolatedParameter"
+        },
+        "Goczalkowice_Abstraction_Flow": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                "Goczalkowice_Abstraction_Restriction",
+                "Goczalkowice_agro_water"
+            ]
+        }
+    },
+    "recorders": {
+        "__Goczalkowice_HP__:energy": {
+            "type": "HydroPowerRecorder",
+            "node": "Goczalkowice_Hydropower_discharge",
+            "water_elevation_parameter": "__Goczalkowice_Reservoir__:level",
+            "turbine_elevation": 1,
+            "efficiency": 0.95,
+            "flow_unit_conversion": 1e6,
+            "energy_unit_conversion": 1.15741e-11
+        },
+        "Agro-deficit": {
+            "type": "NumpyArrayNodeDeficitRecorder",
+            "node": "Goczalkowice_Irrigation_demand",
+            "temporal_agg_func": {
+                "func": "percentile",
+                "args": [
+                    20
+                ]
+            },
+            "is_objective": null
+        },
+        "Reservoir-level": {
+            "type": "NumpyArrayStorageRecorder",
+            "proportional": true,
+            "node": "Goczalkowice_Reservoir"
+        },
+        "Agro-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Goczalkowice_Irrigation_demand"
+        },
+        "Agro-flow-return": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Goczalkowice_Irrigation_return"
+        }
+    }
+}

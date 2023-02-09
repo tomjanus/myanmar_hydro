@@ -1,0 +1,62 @@
+{
+    "metadata":{
+        "title": "Irrigation test network",
+        "description": "Simple network to test irrigation abstraction from reservoirs",
+        "minimum_version": "1.0"
+    },
+    "timestepper":{
+        "start": "1981-01-01",
+        "end": "1991-12-01",
+        "timestep": 7
+    },
+    "nodes": [
+        {
+            "name": "Catchment",
+            "type": "catchment",
+            "flow": 5,
+            "comment": "Units []"
+        },
+        {   "name": "Split",
+            "type": "riversplit",
+            "factors": [0.1, 0.4],
+            "slot_names": ["left", "right"]
+        },
+        {
+            "name": "Left_Leg",
+            "type": "river",
+            "comment": "Units []"
+        },
+        {
+            "name": "Right_Leg",
+            "type": "river",
+            "comment": "Units []"
+        },
+        {
+            "name": "OutletLeft",
+            "type": "output",
+            "cost": -1
+        },
+        {
+            "name": "OutletRight",
+            "type": "output",
+            "cost": -100
+        }
+    ],
+    "edges":[
+        ["Catchment","Split"],
+        ["Split","Left_Leg", "left", null],
+        ["Split","Right_Leg", "right", null],
+        ["Left_Leg","OutletLeft"],
+        ["Right_Leg","OutletRight"]
+    ],
+    "recorders": {
+        "Left-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Left_Leg"
+        },
+        "Right-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Right_Leg"
+        }
+    }
+}
