@@ -1,90 +1,108 @@
 {
     "Moe Byal_Irrigation": {
         "Basin": "Salween",
+        "abstraction": "Agricultural Reservoir",
         "Irrigations": [
             "Moe Byel"
         ]
     },
     "Ngwe Taung_Irrigation": {
         "Basin": "Salween",
+        "abstraction": "River",
         "Irrigations": [
             "Ngwe Taung"
         ]
     },
     "Sinthe_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "Agricultural Reservoir",
         "Irrigations": [
             "Sinthe"
         ]
     },
     "Yezin_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "Agricultural Reservoir",
         "Irrigations": [
             "Yezin"
         ]
     },
     "Paung Laung (Lower)_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Paung Laung (lower)"
         ]
     },
     "Ngalaik_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "Agricultural Reservoir",
         "Irrigations": [
             "Ngalaik"
         ]
     },
     "Chaungmange_Irrigation": {
         "Basin": "Sittaung",
+        "comment": "Reservoir needs to be modelled in more detail",
+        "abstraction": "Agricultural Reservoir",
         "Irrigations": [
             "Chaungmange"
         ]
     },
     "Madam_Irrigation": {
         "Basin": "Sittaung",
+        "comment": "Small reservoir",
+        "abstraction": "River",
         "Irrigations": [
             "Madam"
         ]
     },
     "Swa_Irrigation": {
         "Basin": "Sittaung",
+        "comment": "Reservoir exists but not information is given",
+        "abstraction": "River",
         "Irrigations": [
             "Swa"
         ]
     },
     "Pathi_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "River",
         "Irrigations": [
             "Pathi"
         ]
     },
     "Kabaung_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Kabaung"
         ]
     },
     "Phyu Chaung_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Phyu Chaung"
         ]
     },
     "KunChaung_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Kun Chaung (Sittaung)"
         ]
     },
     "Yenwe_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Yenwe"
         ]
     },
-    "Baingda_Kawlyia_Irrigation": {
+    "Baingda_Kawliya_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "River",
         "Irrigations": [
             "Baingda",
             "Kawliya"
@@ -92,84 +110,102 @@
     },
     "Ngamoeyeik_Irrigation": {
         "Basin": "Sittaung",
+        "abstraction": "Agricultural Reservoir",
         "Irrigations": [
             "Ngamoeyeik"
         ]
     },
     "South_Khayan_Yezagyo_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Yayzago"
         ]
     },
     "Thapanzeik_Kintat_Irrigation": {
         "Basin": "Irrawaddy",
+        "comment": "Abstraction directly below the hydroelectric reservoir",
+        "abstraction": "River",
         "Irrigations": [
             "Thapanzeik"
         ]
     },
     "Sedawgyi_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Sedawgyi"
         ]
     },
     "Male-Nattaung_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Male Nattaung"
         ]
     },
     "Myittha_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Myittha"
         ]
     },
     "North_Yamar_et_al_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Northyamar"
         ]
     },
     "Zawgyi2_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "HP Reservoir",
         "Irrigations": [
             "Zawgyi"
         ]
     },
     "Myogyi_Irrigation": {
         "Basin": "Irrawaddy",
+        "comment": "Abstraction directly below the hydroelectric reservoir",
+        "abstraction": "River",
         "Irrigations": [
             "Myogyi"
         ]
     },
     "Thinbone_et_al_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Meikhtila"
         ]
     },
     "Kinda_Irrigation": {
         "Basin": "Irrawaddy",
+        "comment": "Abstraction directly below the hydroelectric reservoir",
+        "abstraction": "River",
         "Irrigations": [
             "Kinda"
         ]
     },
     "Linzin_et_al_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Linzin"
         ]
     },
     "Mazali_Irrigation": {
         "Basin": "Irrawaddy",
+        "comment": "Abstraction directly below the hydroelectric reservoir",
+        "abstraction": "River",
         "Irrigations": [
             "Mazali"
         ]
     },
     "Eyema_et_al_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Eyema",
             "Man Chaung",
@@ -179,6 +215,7 @@
     },
     "Shwedaung_et_al_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Wegyi",
             "Taungnyo",
@@ -188,6 +225,7 @@
     },
     "Ma_Mya_et_al_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Ma Mya",
             "Kanyin",
@@ -196,6 +234,7 @@
     },
     "Delta_Central_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "KyweGaung",
             "Kyonkapyin",
@@ -224,6 +263,7 @@
     },
     "Delta_West_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Kyonekhaye",
             "Alangyi",
@@ -237,6 +277,7 @@
     },
     "Delta_East_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Mezali",
             "Panhlaing",
@@ -249,6 +290,7 @@
     },
     "North_Yangon_Irrigation": {
         "Basin": "Irrawaddy",
+        "abstraction": "River",
         "Irrigations": [
             "Bawbin",
             "Min Hla",

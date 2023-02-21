@@ -1,246 +1,317 @@
 Irrawaddy:
-- Delta_Central_Irrigation:
+-   name: Delta_Central_Irrigation
+    abstraction_source: River
     abstraction: Delta_Central_Irrigation_Abstraction
     max_flow: __Delta_Central_Irrigation__
+    return: Delta_Central_Irrigation_return
     merge: Delta_Central_Irrigation_Merge
     rivergauge: Delta_Central_Irrigation_Rivergauge
     split: Delta_Central_Irrigation_Split
     rain_et: Mone Chaung
-- Delta_East_Irrigation:
+-   name: Delta_East_Irrigation
+    abstraction_source: River
     abstraction: Delta_East_Irrigation_Abstraction
     max_flow: __Delta_East_Irrigation__
+    return: Delta_East_Irrigation_return
     merge: Delta_East_Irrigation_Merge
     rivergauge: null
     split: null
     rain_et: Mone Chaung
-- Delta_West_Irrigation:
+-   name: Delta_West_Irrigation
+    abstraction_source: River
     abstraction: Delta_West_Irrigation_Abstraction
     max_flow: __Delta_West_Irrigation__
+    return: Delta_West_Irrigation_return
     merge: Delta_West_Irrigation_Merge
     rivergauge: Delta_West_Irrigation_Rivergauge
     split: Delta_West_Irrigation_Split
     rain_et: Mone Chaung
-- Eyema_et_al_Irrigation:
+-   name: Eyema_et_al_Irrigation
+    abstraction_source: River
     abstraction: Eyema_et_al_Irrigation_Abstraction
     max_flow: __Eyema_et_al_Irrigation__
+    return: Eyema_et_al_Irrigation_return
     merge: Eyema_et_al_Irrigation_Merge
     rivergauge: Eyema_et_al_Irrigation_Rivergauge
     split: Eyema_et_al_Irrigation_Split
     rain_et: Mone Chaung
-- Kinda_Irrigation:
+-   name: Kinda_Irrigation
+    abstraction_source: River
     abstraction: Kinda_Irrigation_Abstraction
     max_flow: __Kinda_Irrigation__
+    return: Kinda_Irrigation_return
     merge: Kinda_Irrigation_Merge
     rivergauge: Kinda_Irrigation_Rivergauge
     split: Kinda_Irrigation_Split
     rain_et: Kinda
-- Linzin_et_al_Irrigation:
+-   name: Linzin_et_al_Irrigation
+    abstraction_source: River
     abstraction: Linzin_et_al_Irrigation_Abstraction
     max_flow: __Linzin_et_al_Irrigation__
+    return: Linzin_et_al_Irrigation_return
     merge: Linzin_et_al_Irrigation_Merge
     rivergauge: Linzin_et_al_Irrigation_Rivergauge
     split: Linzin_et_al_Irrigation_Split
     rain_et: Mone Chaung
-- Male-Nattaung_Irrigation:
+-   name: Male-Nattaung_Irrigation
+    abstraction_source: River
     abstraction: Male-Nattaung_Irrigation_Abstraction
     max_flow: __Male-Nattaung_Irrigation__
+    return: Male-Nattaung_Irrigation_return
     merge: Male-Nattaung_Irrigation_Merge
     rivergauge: Male-Nattaung_Irrigation_Rivergauge
     split: Male-Nattaung_Irrigation_Split
     rain_et: Sedawgyi
-- Mazali_Irrigation:
+-   name: Mazali_Irrigation
+    abstraction_source: River
     abstraction: Mazali_Irrigation_Abstraction
     max_flow: __Mazali_Irrigation__
+    return: Mazali_Irrigation_return
     merge: Mazali_Irrigation_Merge
     rivergauge: Mazali_Irrigation_Rivergauge
     split: Mazali_Irrigation_Split
     rain_et: Mone Chaung
-- Ma_Mya_et_al_Irrigation:
+-   name: Ma_Mya_et_al_Irrigation
+    abstraction_source: River
     abstraction: Ma_Mya_et_al_Irrigation_Abstraction
     max_flow: __Ma_Mya_et_al_Irrigation__
+    return: Ma_Mya_et_al_Irrigation_return
     merge: Ma_Mya_et_al_Irrigation_Merge
     rivergauge: Ma_Mya_et_al_Irrigation_Rivergauge
     split: Ma_Mya_et_al_Irrigation_Split
     rain_et: Mone Chaung
-- Myittha_Irrigation:
+-   name: Myittha_Irrigation
     abstraction: Myittha_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
     max_flow: __Myittha_Irrigation__
+    return: Myittha_Irrigation_return
     merge: null
     rivergauge: null
-    split: null
+    split: Myittha
     rain_et: Myittha
-- Myogyi_Irrigation:
+-   name: Myogyi_Irrigation
     abstraction: Myogyi_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __Myogyi_Irrigation__
+    return: Myogyi_Irrigation_return
     merge: Myogyi_Irrigation_Merge
     rivergauge: Myogyi_Irrigation_Rivergauge
     split: Myogyi_Irrigation_Split
     rain_et: Myogyi
-- North_Yamar_et_al_Irrigation:
+-   name: North_Yamar_et_al_Irrigation
     abstraction: North_Yamar_et_al_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __North_Yamar_et_al_Irrigation__
+    return: North_Yamar_et_al_Irrigation_return
     merge: North_Yamar_et_al_Irrigation_Merge
     rivergauge: North_Yamar_et_al_Irrigation_Rivergauge
     split: North_Yamar_et_al_Irrigation_Split
     rain_et: Myittha
-- North_Yangon_Irrigation:
+-   name: North_Yangon_Irrigation
     abstraction: North_Yangon_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __North_Yangon_Irrigation__
+    return: North_Yangon_Irrigation_return
     merge: North_Yangon_Irrigation_Merge
     rivergauge: North_Yangon_Irrigation_Rivergauge
     split: North_Yangon_Irrigation_Split
     rain_et: Mone Chaung
-- Sedawgyi_Irrigation:
+-   name: Sedawgyi_Irrigation
     abstraction: Sedawgyi_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
     max_flow: __Sedawgyi_Irrigation__
+    return: Sedawgyi_Irrigation_return
     merge: null
     rivergauge: null
-    split: null
+    split: Sedawgyi
     rain_et: Sedawgyi
-- Shwedaung_et_al_Irrigation:
+-   name: Shwedaung_et_al_Irrigation
     abstraction: Shwedaung_et_al_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __Shwedaung_et_al_Irrigation__
+    return: Shwedaung_et_al_Irrigation_return
     merge: Shwedaung_et_al_Irrigation_Merge
     rivergauge: Shwedaung_et_al_Irrigation_Rivergauge
     split: Shwedaung_et_al_Irrigation_Split
     rain_et: Mone Chaung
-- South_Khayan_Yezagyo_Irrigation:
+-   name: South_Khayan_Yezagyo_Irrigation
     abstraction: South_Khayan_Yezagyo_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __South_Khayan_Yezagyo_Irrigation__
+    return: South_Khayan_Yezagyo_Irrigation_return
     merge: South_Khayan_Yezagyo_Irrigation_Merge
     rivergauge: South_Khayan_Yezagyo_Irrigation_Rivergauge
     split: South_Khayan_Yezagyo_Irrigation_Split
     rain_et: Manipur
-- Thapanzeik_Kintat_Irrigation:
+-   name: Thapanzeik_Kintat_Irrigation
     abstraction: Thapanzeik_Kintat_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __Thapanzeik_Kintat_Irrigation__
+    return: Thapanzeik_Kintat_Irrigation_return
     merge: Thapanzeik_Kintat_Irrigation_Merge
     rivergauge: Thapanzeik_Kintat_Irrigation_Rivergauge
     split: Thapanzeik_Kintat_Irrigation_Split
     rain_et: Thapanzeik
-- Thinbone_et_al_Irrigation:
+-   name: Thinbone_et_al_Irrigation
     abstraction: Thinbone_et_al_Irrigation_Abstraction
+    abstraction_source: River
     max_flow: __Thinbone_et_al_Irrigation__
+    return: Thinbone_et_al_Irrigation_return
     merge: Thinbone_et_al_Irrigation_Merge
     rivergauge: Thinbone_et_al_Irrigation_Rivergauge
     split: Thinbone_et_al_Irrigation_Split
     rain_et: Myogyi
-- Zawgyi2_Irrigation:
+-   name: Zawgyi2_Irrigation
     abstraction: Zawgyi2_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
+    return: Zawgyi2_Irrigation_return
     max_flow: __Zawgyi2_Irrigation__
+    return: Zawgyi2_Irrigation_return
     merge: null
     rivergauge: null
-    split: null
+    split: Zawgyi2
     rain_et: Zawgyi2
 Salween:
-- Moe Byal_Irrigation:
+-   name: Moe Byal_Irrigation
     abstraction: Moe Byal_Irrigation_Abstraction
+    abstraction_source: Agricultural Reservoir
+    return: Moe Byal_Irrigation_return
     max_flow: __Moe Byal_Irrigation__
     merge: Moe Byal_Irrigation_Merge
     rivergauge: Moe Byal_Irrigation_Rivergauge
     split: Moe Byal_Irrigation_Split
     rain_et: Ywathit
-- Ngwe Taung_Irrigation:
+-   name: Ngwe Taung_Irrigation
     abstraction: Ngwe Taung_Irrigation_Abstraction
+    abstraction_source: River
+    return: Ngwe Taung_Irrigation_return
     max_flow: __Ngwe Taung_Irrigation__
     merge: Ngwe Taung_Irrigation_Merge
     rivergauge: Ngwe Taung_Irrigation_Rivergauge
     split: Ngwe Taung_Irrigation_Split
     rain_et: Ywathit
 Sittaung:
-- Baingda_Kawliya_Irrigation:
+-   name: Baingda_Kawliya_Irrigation
     abstraction: Baingda_Kawliya_Irrigation_Abstraction
+    abstraction_source: River
+    return: Baingda_Kawliya_Irrigation_return
     max_flow: __Baingda_Kawliya_Irrigation__
     merge: Baingda_Kawliya_Irrigation_Merge
     rivergauge: Baingda_Kawliya_Irrigation_Rivergauge
     split: Baingda_Kawliya_Irrigation_Split
     rain_et: Shwegyin
-- Chaungmange_Irrigation:
+-   name: Chaungmange_Irrigation
     abstraction: Chaungmange_Irrigation_Abstraction
+    abstraction_source: Agricultural Reservoir
+    return: Chaungmange_Irrigation_return
     max_flow: __Chaungmange_Irrigation__
     merge: Chaungmange_Irrigation_Merge
     rivergauge: Chaungmange_Irrigation_Rivergauge
     split: Chaungmange_Irrigation_Split
     rain_et: Paung Laung (Lower)
-- Kabaung_Irrigation:
+-   name: Kabaung_Irrigation
     abstraction: Kabaung_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
+    return: Kabaung_Irrigation_return
     max_flow: __Kabaung_Irrigation__
     merge: null
     rivergauge: null
-    split: null
+    split: Kabaung
     rain_et: Kabaung
-- KunChaung_Irrigation:
+-   name: KunChaung_Irrigation
     abstraction: KunChaung_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
+    return: KunChaung_Irrigation_return
     max_flow: __KunChaung_Irrigation__
     merge: null
     rivergauge: null
-    split: null
+    split: Kun Chaung
     rain_et: Kun Chaung
-- Madam_Irrigation:
+-   name: Madam_Irrigation
     abstraction: Madam_Irrigation_Abstraction
+    abstraction_source: River
+    return: Madam_Irrigation_return
     max_flow: __Madam_Irrigation__
     merge: Madam_Irrigation_Merge
     rivergauge: Madam_Irrigation_Rivergauge
     split: Madam_Irrigation_Split
     rain_et: Paung Laung (Lower)
-- Ngalaik_Irrigation:
+-   name: Ngalaik_Irrigation
     abstraction: Ngalaik_Irrigation_Abstraction
+    abstraction_source: Agricultural Reservoir
+    return: Ngalaik_Irrigation_return
     max_flow: __Ngalaik_Irrigation__
     merge: Ngalaik_Irrigation_Merge
     rivergauge: Ngalaik_Irrigation_Rivergauge
     split: Ngalaik_Irrigation_Split
     rain_et: Paung Laung (Lower)
-- Ngamoeyeik_Irrigation:
+-   name: Ngamoeyeik_Irrigation
     abstraction: Ngamoeyeik_Irrigation_Abstraction
+    abstraction_source: Agricultural Reservoir
+    return: Ngamoeyeik_Irrigation_return
     max_flow: __Ngamoeyeik_Irrigation__
     merge: Ngamoeyeik_Irrigation_Merge
     rivergauge: Ngamoeyeik_Irrigation_Rivergauge
     split: Ngamoeyeik_Irrigation_Split
     rain_et: Zaungtu
-- Pathi_Irrigation:
+-   name: Pathi_Irrigation
     abstraction: Pathi_Irrigation_Abstraction
+    abstraction_source: River
+    return: Pathi_Irrigation_return
     max_flow: __Pathi_Irrigation__
     merge: Pathi_Irrigation_Merge
     rivergauge: Pathi_Irrigation_Rivergauge
     split: Pathi_Irrigation_Split
     rain_et: Thauk Ye Khat 2
-- Paung Laung (Lower)_Irrigation:
+-   name: Paung Laung (Lower)_Irrigation
     abstraction: Paung Laung (Lower)_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
+    return: Paung Laung (Lower)_Irrigation_return
     max_flow: __Paung Laung (Lower)_Irrigation__
     merge: null
     rivergauge: null
-    split: null
+    split: Paung Laung (Lower)
     rain_et: Paung Laung (Lower)
-- Phyu Chaung_Irrigation:
+-   name: Phyu Chaung_Irrigation
     abstraction: Phyu Chaung_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
+    return: Phyu Chaung_Irrigation_return
     max_flow: __Phyu Chaung_Irrigation__
     merge: null
     rivergauge: null
-    split: null
+    split: Phyu Chaung
     rain_et: Phyu Chaung
-- Sinthe_Irrigation:
+-   name: Sinthe_Irrigation
     abstraction: Sinthe_Irrigation_Abstraction
+    abstraction_source: Agricultural Reservoir
+    return: Sinthe_Irrigation_return
     max_flow: __Sinthe_Irrigation__
     merge: Sinthe_Irrigation_Merge
     rivergauge: Sinthe_Irrigation_Rivergauge
     split: Sinthe_Irrigation_Split
     rain_et: Paung Laung (Lower)
-- Swa_Irrigation:
+-   name: Swa_Irrigation
     abstraction: Swa_Irrigation_Abstraction
+    abstraction_source: River
+    return: Swa_Irrigation_return
     max_flow: __Swa_Irrigation__
     merge: Swa_Irrigation_Merge
     rivergauge: Swa_Irrigation_Rivergauge
     split: Swa_Irrigation_Split
     rain_et: Kabaung
-- Yenwe_Irrigation:
+-   name: Yenwe_Irrigation
     abstraction: Yenwe_Irrigation_Abstraction
+    abstraction_source: HP Reservoir
+    return: Yenwe_Irrigation_return
     max_flow: __Yenwe_Irrigation__
     merge: null
     rivergauge: null
-    split: null
+    split: Yenwe
     rain_et: Shwegyin
-- Yezin_Irrigation:
+-   name: Yezin_Irrigation
     abstraction: Yezin_Irrigation_Abstraction
+    abstraction_source: Agricultural Reservoir
+    return: Yezin_Irrigation_return
     max_flow: __Yezin_Irrigation__
     merge: Yezin_Irrigation_Merge
     rivergauge: Yezin_Irrigation_Rivergauge

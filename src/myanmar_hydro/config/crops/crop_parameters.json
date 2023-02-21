@@ -5,6 +5,8 @@
         "Kc_mid": 1.11,
         "Kc_end": 1.0,
         "Yield": 3.905,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": 250.0
     },
     "MONSOON_RICE": {
@@ -13,6 +15,8 @@
         "Kc_mid": 1.05,
         "Kc_end": 1.0,
         "Yield": 3.905,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": 250.0
     },
     "SMALL_VEG": {
@@ -21,6 +25,8 @@
         "Kc_mid": 1.05,
         "Kc_end": 0.95,
         "Yield": 15.5,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "SESAME": {
@@ -29,6 +35,8 @@
         "Kc_mid": 1.1,
         "Kc_end": 0.25,
         "Yield": 0.56125,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "GREEN_GRAM": {
@@ -37,6 +45,8 @@
         "Kc_mid": 1.15,
         "Kc_end": 0.35,
         "Yield": 1.28,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "PULSES": {
@@ -45,6 +55,8 @@
         "Kc_mid": 1.15,
         "Kc_end": 0.35,
         "Yield": 1.29,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "CHICKPEA": {
@@ -53,6 +65,8 @@
         "Kc_mid": 1.0,
         "Kc_end": 0.35,
         "Yield": 1.48125,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "BLACK_GRAM": {
@@ -61,6 +75,8 @@
         "Kc_mid": 1.18,
         "Kc_end": 0.56,
         "Yield": 1.4125,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "GROUNDNUT": {
@@ -69,6 +85,8 @@
         "Kc_mid": 1.15,
         "Kc_end": 0.6,
         "Yield": 1.58625,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "BEAN": {
@@ -77,6 +95,8 @@
         "Kc_mid": 1.05,
         "Kc_end": 0.9,
         "Yield": 1.86625,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "WHEAT": {
@@ -85,6 +105,8 @@
         "Kc_mid": 1.15,
         "Kc_end": 0.4,
         "Yield": 1.87,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": 594.0
     },
     "SUNFLOWER": {
@@ -93,6 +115,8 @@
         "Kc_mid": 1.15,
         "Kc_end": 0.35,
         "Yield": 0.96,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "RAPESEED": {
@@ -101,6 +125,8 @@
         "Kc_mid": 1.025,
         "Kc_end": 0.2,
         "Yield": 0.6794,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "MAIZE": {
@@ -108,7 +134,9 @@
         "Kc_init": 0.3,
         "Kc_mid": 1.2,
         "Kc_end": 0.475,
-        "Yield": null,
+        "Yield": 3.87,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "SOYBEAN": {
@@ -116,7 +144,9 @@
         "Kc_init": 0.4,
         "Kc_mid": 1.15,
         "Kc_end": 0.5,
-        "Yield": null,
+        "Yield": 1.04,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     },
     "POTATO": {
@@ -124,7 +154,9 @@
         "Kc_init": 0.5,
         "Kc_mid": 1.15,
         "Kc_end": 0.75,
-        "Yield": null,
+        "Yield": 15.44,
+        "Calorific_value": null,
+        "Protein_frac": null,
         "Price": null
     }
 }
