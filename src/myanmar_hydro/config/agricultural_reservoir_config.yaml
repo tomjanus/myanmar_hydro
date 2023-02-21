@@ -1,0 +1,82 @@
+Salween:
+- Moe Byal:
+    split_node: "Moe Byal_Irrigation_Split"
+    abstraction_node: "Moe Byal_Irrigation_Abstraction"
+    rivergauge_node: "Moe Byal_Irrigation_Rivergauge"
+    reservoir: 
+      source: GranD
+      crest_level: 878
+      crest_length: 50
+      depth: 4.4
+      fsl: 879
+      area: 207
+      volume: 826.9
+      discharge: 120.2
+Sittaung:
+- Sinthe:
+    split_node: "Sinthe_Irrigation_Split"
+    abstraction_node: "Sinthe_Irrigation_Abstraction"
+    rivergauge_node: "Sinthe_Irrigation_Rivergauge"   
+    reservoir: 
+      source: SWBD
+      crest_level: 210
+      crest_length: 5
+      depth: 4.0
+      fsl: 211
+      area: 16.77
+      volume: 66.30
+      discharge: 14.7 
+- Ngalaik:
+    split_node: "Ngalaik_Irrigation_Split"
+    abstraction_node: "Ngalaik_Irrigation_Abstraction"
+    rivergauge_node: "Ngalaik_Irrigation_Rivergauge"
+    reservoir: 
+      source: SWBD
+      crest_level: 162
+      crest_length: 2 
+      depth: 8
+      fsl: 163
+      area: 6.10
+      volume: 48.69  
+      discharge: 5.95
+- Yezin:
+    split_node: "Yezin_Irrigation_Split"
+    abstraction_node: "Yezin_Irrigation_Abstraction"
+    rivergauge_node: "Yezin_Irrigation_Rivergauge"
+    reservoir: 
+      source: SWBD
+      crest_level: 127
+      crest_length: 1
+      depth: 4.1
+      fsl: 128
+      area: 4.67
+      volume: 19.3
+      discharge: 1.95
+- Chaungmange:
+    split_node: "Chaungmange_Irrigation_Split"
+    abstraction_node: "Chaungmange_Irrigation_Abstraction"
+    rivergauge_node: "Chaungmange_Irrigation_Rivergauge"
+    comment: "Assumptions to crest length, levels, etc"
+    reservoir: 
+      source: map
+      crest_level: 129
+      crest_length: 5
+      depth: 2
+      fsl: 130
+      area: 29.4
+      volume: 41
+      discharge:  
+- Ngamoeyeik:
+    split_node: "Ngamoeyeik_Irrigation_Split"
+    abstraction_node: "Ngamoeyeik_Irrigation_Abstraction"
+    rivergauge_node: "Ngamoeyeik_Irrigation_Rivergauge" 
+    reservoir: 
+      source: SWBD
+      crest_level: 28.5
+      crest_length: 7
+      depth: 8.6
+      fsl: 30
+      area: 26
+      volume: 222
+      discharge: 28.8
+Irrawaddy: []
