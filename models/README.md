@@ -9,6 +9,12 @@ Timestep of one week ("1W") was chosen as a result of a comparison study perform
 For the time-step of 1M the water releases led to occasional emptying and overfilling of smaller reservoir present in the catchment as their hydraulic residence time (HRT) was smaller or on a similar time-scale to the time-step. A weekly timestep led to a significantly better performance whilst a 1D timestep did not offer much improvement. Hence, a weekly timestep was chosen to provide a good balance between model accuracy and the speed of execution.
 
 ## Units
+Flows: Mm3/day
+Volumes: Mm3
+Areas: km2 == 10^6 * m2
+Evaporation/Rain: mm/d
+Height: m
+Power: MWh/day
 
 
 ## Modelling conventions

@@ -145,8 +145,7 @@ Abstraction from rivers is controlled as a function of flow in the river gauge p
 	}
 ```
 
-If the observed flow signal coming from the rolling mean flow recorder is below a set threshold, the abstraction volume is set to zero. Otherwise, the model tries to abstract the full amount of water required. The threshold is set as a proportion (usually greater than 1) of a minimum residual flow (MRF) at the location of the river split/river gauge.
-Abstraction restriction is implemented using the `RecorderThreshold` parameter.
+If the observed flow signal coming from the rolling mean flow recorder is below a set threshold, the abstraction volume is set to zero. Otherwise, the model tries to abstract the full amount of water required. The threshold is set as a proportion (usually greater than 1) of a minimum residual flow (MRF) at the location of the river split/river gauge. Abstraction restriction is implemented using the `RecorderThreshold` parameter.
 
 ```json
         "Abstraction_Restriction": {
