@@ -1398,8 +1398,8 @@
                 23.0
             ],
             "values": [
-                0.00,
-                0.00,
+                0.0,
+                0.0,
                 0.35
             ],
             "kind": "linear"
@@ -1519,7 +1519,7 @@
                 1.4
             ],
             "values": [
-                0.00,
+                0.0,
                 6.68
             ],
             "kind": "linear"
@@ -10422,350 +10422,698 @@
         {
             "name": "Buywa_rain",
             "type": "catchment",
-            "flow": "__Buywa__:rain"
+            "flow": "__Buywa__:rain",
+            "position": {
+                "geographic": [
+                    94.14601946649337,
+                    20.725342784627827
+                ]
+            }
         },
         {
             "name": "Buywa_evaporation",
             "type": "output",
             "cost": -100000,
             "min_flow": "__Buywa__:evaporation",
-            "max_flow": "__Buywa__:evaporation"
+            "max_flow": "__Buywa__:evaporation",
+            "position": {
+                "geographic": [
+                    94.21277040651096,
+                    20.676845387920714
+                ]
+            }
         },
         {
             "name": "Dum Ban_rain",
             "type": "catchment",
-            "flow": "__Dum Ban__:rain"
+            "flow": "__Dum Ban__:rain",
+            "position": {
+                "geographic": [
+                    97.93035603798782,
+                    25.567603239942233
+                ]
+            }
         },
         {
             "name": "Dum Ban_evaporation",
             "type": "output",
             "cost": -10000,
             "min_flow": "__Dum Ban__:evaporation",
-            "max_flow": "__Dum Ban__:evaporation"
+            "max_flow": "__Dum Ban__:evaporation",
+            "position": {
+                "geographic": [
+                    97.85592733681884,
+                    25.472338846685993
+                ]
+            }
         },
         {
             "name": "Khaunglanphu_rain",
             "type": "catchment",
-            "flow": "__Khaunglanphu__:rain"
+            "flow": "__Khaunglanphu__:rain",
+            "position": {
+                "geographic": [
+                    98.43720440232545,
+                    26.86523162823698
+                ]
+            }
         },
         {
             "name": "Khaunglanphu_evaporation",
             "type": "output",
             "cost": -500000,
             "min_flow": "__Khaunglanphu__:evaporation",
-            "max_flow": "__Khaunglanphu__:evaporation"
+            "max_flow": "__Khaunglanphu__:evaporation",
+            "position": {
+                "geographic": [
+                    98.38723692296361,
+                    26.907907887261228
+                ]
+            }
         },
         {
             "name": "Kinda_rain",
             "type": "catchment",
-            "flow": "__Kinda__:rain"
+            "flow": "__Kinda__:rain",
+            "position": {
+                "geographic": [
+                    96.35402242020871,
+                    21.218127019651202
+                ]
+            }
         },
         {
             "name": "Kinda_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Kinda__:evaporation",
-            "max_flow": "__Kinda__:evaporation"
+            "max_flow": "__Kinda__:evaporation",
+            "position": {
+                "geographic": [
+                    96.25842989409318,
+                    21.15604850733885
+                ]
+            }
         },
         {
             "name": "Kyee Ohn Kyee Wa_rain",
             "type": "catchment",
-            "flow": "__Kyee Ohn Kyee Wa__:rain"
+            "flow": "__Kyee Ohn Kyee Wa__:rain",
+            "position": {
+                "geographic": [
+                    94.44022134362172,
+                    20.39332157224192
+                ]
+            }
         },
         {
             "name": "Kyee Ohn Kyee Wa_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Kyee Ohn Kyee Wa__:evaporation",
-            "max_flow": "__Kyee Ohn Kyee Wa__:evaporation"
+            "max_flow": "__Kyee Ohn Kyee Wa__:evaporation",
+            "position": {
+                "geographic": [
+                    94.34877325004848,
+                    20.326880643155963
+                ]
+            }
         },
         {
             "name": "Laza_rain",
             "type": "catchment",
-            "flow": "__Laza__:rain"
+            "flow": "__Laza__:rain",
+            "position": {
+                "geographic": [
+                    97.8355054696254,
+                    26.50653491844906
+                ]
+            }
         },
         {
             "name": "Laza_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Laza__:evaporation",
-            "max_flow": "__Laza__:evaporation"
+            "max_flow": "__Laza__:evaporation",
+            "position": {
+                "geographic": [
+                    97.76588064315595,
+                    26.54592674995152
+                ]
+            }
         },
         {
             "name": "Mandalay_Domestic_Water_rain",
             "type": "catchment",
-            "flow": "__Mandalay_Domestic_Water__:rain"
+            "flow": "__Mandalay_Domestic_Water__:rain",
+            "position": {
+                "geographic": [
+                    96.15913442249905,
+                    21.961684937969757
+                ]
+            }
         },
         {
             "name": "Mandalay_Domestic_Water_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Mandalay_Domestic_Water__:evaporation",
-            "max_flow": "__Mandalay_Domestic_Water__:evaporation"
+            "max_flow": "__Mandalay_Domestic_Water__:evaporation",
+            "position": {
+                "geographic": [
+                    96.15551803003464,
+                    21.915734314910566
+                ]
+            }
         },
         {
             "name": "Manipur_rain",
             "type": "catchment",
-            "flow": "__Manipur__:rain"
+            "flow": "__Manipur__:rain",
+            "position": {
+                "geographic": [
+                    93.94686339656926,
+                    22.751386643525063
+                ]
+            }
         },
         {
             "name": "Manipur_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Manipur__:evaporation",
-            "max_flow": "__Manipur__:evaporation"
+            "max_flow": "__Manipur__:evaporation",
+            "position": {
+                "geographic": [
+                    93.98443357559837,
+                    22.85748155619974
+                ]
+            }
         },
         {
             "name": "Middle Yeywa_rain",
             "type": "catchment",
-            "flow": "__Middle Yeywa__:rain"
+            "flow": "__Middle Yeywa__:rain",
+            "position": {
+                "geographic": [
+                    96.92765746996587,
+                    21.991941034944183
+                ]
+            }
         },
         {
             "name": "Middle Yeywa_evaporation",
             "type": "output",
             "cost": -50000,
             "min_flow": "__Middle Yeywa__:evaporation",
-            "max_flow": "__Middle Yeywa__:evaporation"
+            "max_flow": "__Middle Yeywa__:evaporation",
+            "position": {
+                "geographic": [
+                    96.8851984645826,
+                    21.898773250846123
+                ]
+            }
         },
         {
             "name": "Mone Chaung_rain",
             "type": "catchment",
-            "flow": "__Mone Chaung__:rain"
+            "flow": "__Mone Chaung__:rain",
+            "position": {
+                "geographic": [
+                    94.27060693455583,
+                    20.549589817053842
+                ]
+            }
         },
         {
             "name": "Mone Chaung_evaporation",
             "type": "output",
             "cost": -10000,
             "min_flow": "__Mone Chaung__:evaporation",
-            "max_flow": "__Mone Chaung__:evaporation"
+            "max_flow": "__Mone Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    94.29931985395812,
+                    20.528343374345717
+                ]
+            }
         },
         {
             "name": "Myitsone_rain",
             "type": "catchment",
-            "flow": "__Myitsone__:rain"
+            "flow": "__Myitsone__:rain",
+            "position": {
+                "geographic": [
+                    97.48016951514715,
+                    25.7539763175535
+                ]
+            }
         },
         {
             "name": "Myitsone_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Myitsone__:evaporation",
-            "max_flow": "__Myitsone__:evaporation"
+            "max_flow": "__Myitsone__:evaporation",
+            "position": {
+                "geographic": [
+                    97.56296767355694,
+                    25.763409976098178
+                ]
+            }
         },
         {
             "name": "Myittha_rain",
             "type": "catchment",
-            "flow": "__Myittha__:rain"
+            "flow": "__Myittha__:rain",
+            "position": {
+                "geographic": [
+                    94.09880323994223,
+                    22.016256037987823
+                ]
+            }
         },
         {
             "name": "Myittha_evaporation",
             "type": "output",
             "cost": -10000,
             "min_flow": "__Myittha__:evaporation",
-            "max_flow": "__Myittha__:evaporation"
+            "max_flow": "__Myittha__:evaporation",
+            "position": {
+                "geographic": [
+                    93.98398196996536,
+                    22.020265685089434
+                ]
+            }
         },
         {
             "name": "Myogyi_rain",
             "type": "catchment",
-            "flow": "__Myogyi__:rain"
+            "flow": "__Myogyi__:rain",
+            "position": {
+                "geographic": [
+                    96.414472399442,
+                    21.524656165151583
+                ]
+            }
         },
         {
             "name": "Myogyi_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Myogyi__:evaporation",
-            "max_flow": "__Myogyi__:evaporation"
+            "max_flow": "__Myogyi__:evaporation",
+            "position": {
+                "geographic": [
+                    96.44487266318117,
+                    21.502161153314006
+                ]
+            }
         },
         {
             "name": "Nam Hsim_rain",
             "type": "catchment",
-            "flow": "__Nam Hsim__:rain"
+            "flow": "__Nam Hsim__:rain",
+            "position": {
+                "geographic": [
+                    97.180028334525,
+                    22.532552137666723
+                ]
+            }
         },
         {
             "name": "Nam Hsim_evaporation",
             "type": "output",
             "cost": -1000000,
             "min_flow": "__Nam Hsim__:evaporation",
-            "max_flow": "__Nam Hsim__:evaporation"
+            "max_flow": "__Nam Hsim__:evaporation",
+            "position": {
+                "geographic": [
+                    97.07876642440162,
+                    22.51741844380026
+                ]
+            }
         },
         {
             "name": "Nam Lang_rain",
             "type": "catchment",
-            "flow": "__Nam Lang__:rain"
+            "flow": "__Nam Lang__:rain",
+            "position": {
+                "geographic": [
+                    97.19267166547499,
+                    22.131152137666724
+                ]
+            }
         },
         {
             "name": "Nam Lang_evaporation",
             "type": "output",
             "cost": -1000000,
             "min_flow": "__Nam Lang__:evaporation",
-            "max_flow": "__Nam Lang__:evaporation"
+            "max_flow": "__Nam Lang__:evaporation",
+            "position": {
+                "geographic": [
+                    97.26813162823697,
+                    22.21950440232546
+                ]
+            }
         },
         {
             "name": "Nam Tu_rain",
             "type": "catchment",
-            "flow": "__Nam Tu__:rain"
+            "flow": "__Nam Tu__:rain",
+            "position": {
+                "geographic": [
+                    97.281585932081,
+                    22.77115174728108
+                ]
+            }
         },
         {
             "name": "Nam Tu_evaporation",
             "type": "output",
             "cost": -1000000,
             "min_flow": "__Nam Tu__:evaporation",
-            "max_flow": "__Nam Tu__:evaporation"
+            "max_flow": "__Nam Tu__:evaporation",
+            "position": {
+                "geographic": [
+                    97.38202674915388,
+                    22.709601535417402
+                ]
+            }
         },
         {
             "name": "Nam_Paw_rain",
             "type": "catchment",
-            "flow": "__Nam_Paw__:rain"
+            "flow": "__Nam_Paw__:rain",
+            "position": {
+                "geographic": [
+                    97.86197842775809,
+                    23.923478656378297
+                ]
+            }
         },
         {
             "name": "Nam_Paw_evaporation",
             "type": "output",
             "cost": -1000000,
             "min_flow": "__Nam_Paw__:evaporation",
-            "max_flow": "__Nam_Paw__:evaporation"
+            "max_flow": "__Nam_Paw__:evaporation",
+            "position": {
+                "geographic": [
+                    97.87708018460432,
+                    23.904829539790196
+                ]
+            }
         },
         {
             "name": "Renan_rain",
             "type": "catchment",
-            "flow": "__Renan__:rain"
+            "flow": "__Renan__:rain",
+            "position": {
+                "geographic": [
+                    98.10793264747232,
+                    27.462953874854996
+                ]
+            }
         },
         {
             "name": "Renan_evaporation",
             "type": "output",
             "cost": -1000000,
             "min_flow": "__Renan__:evaporation",
-            "max_flow": "__Renan__:evaporation"
+            "max_flow": "__Renan__:evaporation",
+            "position": {
+                "geographic": [
+                    98.02780410780296,
+                    27.520109006741855
+                ]
+            }
         },
         {
             "name": "Sedawgyi_rain",
             "type": "catchment",
-            "flow": "__Sedawgyi__:rain"
+            "flow": "__Sedawgyi__:rain",
+            "position": {
+                "geographic": [
+                    96.33861935684403,
+                    22.428126749951517
+                ]
+            }
         },
         {
             "name": "Sedawgyi_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Sedawgyi__:evaporation",
-            "max_flow": "__Sedawgyi__:evaporation"
+            "max_flow": "__Sedawgyi__:evaporation",
+            "position": {
+                "geographic": [
+                    96.3418453879207,
+                    22.304929593489042
+                ]
+            }
         },
         {
             "name": "Shweli3_rain",
             "type": "catchment",
-            "flow": "__Shweli3__:rain"
+            "flow": "__Shweli3__:rain",
+            "position": {
+                "geographic": [
+                    96.75077166547499,
+                    23.277252137666725
+                ]
+            }
         },
         {
             "name": "Shweli3_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Shweli3__:evaporation",
-            "max_flow": "__Shweli3__:evaporation"
+            "max_flow": "__Shweli3__:evaporation",
+            "position": {
+                "geographic": [
+                    96.81555149266114,
+                    23.243529894093175
+                ]
+            }
         },
         {
             "name": "Ta Rung Hka_rain",
             "type": "catchment",
-            "flow": "__Ta Rung Hka__:rain"
+            "flow": "__Ta Rung Hka__:rain",
+            "position": {
+                "geographic": [
+                    96.53089589219704,
+                    26.709209006741855
+                ]
+            }
         },
         {
             "name": "Ta Rung Hka_evaporation",
             "type": "output",
             "cost": -10000,
             "min_flow": "__Ta Rung Hka__:evaporation",
-            "max_flow": "__Ta Rung Hka__:evaporation"
+            "max_flow": "__Ta Rung Hka__:evaporation",
+            "position": {
+                "geographic": [
+                    96.51256433803312,
+                    26.66803566196689
+                ]
+            }
         },
         {
             "name": "Tamanthi_rain",
             "type": "catchment",
-            "flow": "__Tamanthi__:rain"
+            "flow": "__Tamanthi__:rain",
+            "position": {
+                "geographic": [
+                    95.23666058468432,
+                    25.294424922717425
+                ]
+            }
         },
         {
             "name": "Tamanthi_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Tamanthi__:evaporation",
-            "max_flow": "__Tamanthi__:evaporation"
+            "max_flow": "__Tamanthi__:evaporation",
+            "position": {
+                "geographic": [
+                    95.24589002390182,
+                    25.274632326443054
+                ]
+            }
         },
         {
             "name": "Tawog Hka_rain",
             "type": "catchment",
-            "flow": "__Tawog Hka__:rain"
+            "flow": "__Tawog Hka__:rain",
+            "position": {
+                "geographic": [
+                    96.59250788726123,
+                    26.318036922963607
+                ]
+            }
         },
         {
             "name": "Tawog Hka_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Tawog Hka__:evaporation",
-            "max_flow": "__Tawog Hka__:evaporation"
+            "max_flow": "__Tawog Hka__:evaporation",
+            "position": {
+                "geographic": [
+                    96.491685932081,
+                    26.357751747281082
+                ]
+            }
         },
         {
             "name": "Thapanzeik_rain",
             "type": "catchment",
-            "flow": "__Thapanzeik__:rain"
+            "flow": "__Thapanzeik__:rain",
+            "position": {
+                "geographic": [
+                    95.36698325052738,
+                    23.373369982129223
+                ]
+            }
         },
         {
             "name": "Thapanzeik_evaporation",
             "type": "output",
             "cost": -1000,
             "min_flow": "__Thapanzeik__:evaporation",
-            "max_flow": "__Thapanzeik__:evaporation"
+            "max_flow": "__Thapanzeik__:evaporation",
+            "position": {
+                "geographic": [
+                    95.26952703118783,
+                    23.397668546661798
+                ]
+            }
         },
         {
             "name": "Upper Buywa_rain",
             "type": "catchment",
-            "flow": "__Upper Buywa__:rain"
+            "flow": "__Upper Buywa__:rain",
+            "position": {
+                "geographic": [
+                    94.13933759533006,
+                    20.76492703386748
+                ]
+            }
         },
         {
             "name": "Upper Buywa_evaporation",
             "type": "output",
             "cost": -1000000,
             "min_flow": "__Upper Buywa__:evaporation",
-            "max_flow": "__Upper Buywa__:evaporation"
+            "max_flow": "__Upper Buywa__:evaporation",
+            "position": {
+                "geographic": [
+                    94.0347236824465,
+                    20.724769515147152
+                ]
+            }
         },
         {
             "name": "Upper Sedawgyi_rain",
             "type": "catchment",
-            "flow": "__Upper Sedawgyi__:rain"
+            "flow": "__Upper Sedawgyi__:rain",
+            "position": {
+                "geographic": [
+                    96.19023660343075,
+                    22.819913356474938
+                ]
+            }
         },
         {
             "name": "Upper Sedawgyi_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Upper Sedawgyi__:evaporation",
-            "max_flow": "__Upper Sedawgyi__:evaporation"
+            "max_flow": "__Upper Sedawgyi__:evaporation",
+            "position": {
+                "geographic": [
+                    96.20556339656926,
+                    22.695086643525062
+                ]
+            }
         },
         {
             "name": "Upper Yeywa_rain",
             "type": "catchment",
-            "flow": "__Upper Yeywa__:rain"
+            "flow": "__Upper Yeywa__:rain",
+            "position": {
+                "geographic": [
+                    97.05045149266115,
+                    22.192129894093174
+                ]
+            }
         },
         {
             "name": "Upper Yeywa_evaporation",
             "type": "output",
             "cost": -100000,
             "min_flow": "__Upper Yeywa__:evaporation",
-            "max_flow": "__Upper Yeywa__:evaporation"
+            "max_flow": "__Upper Yeywa__:evaporation",
+            "position": {
+                "geographic": [
+                    96.98189559767455,
+                    22.27383162823698
+                ]
+            }
         },
         {
             "name": "Yeywa_rain",
             "type": "catchment",
-            "flow": "__Yeywa__:rain"
+            "flow": "__Yeywa__:rain",
+            "position": {
+                "geographic": [
+                    96.52689789755009,
+                    21.708285832422884
+                ]
+            }
         },
         {
             "name": "Yeywa_evaporation",
             "type": "output",
             "cost": -10000,
             "min_flow": "__Yeywa__:evaporation",
-            "max_flow": "__Yeywa__:evaporation"
+            "max_flow": "__Yeywa__:evaporation",
+            "position": {
+                "geographic": [
+                    96.43765197013626,
+                    21.73053734126686
+                ]
+            }
         },
         {
             "name": "Zawgyi2_rain",
             "type": "catchment",
-            "flow": "__Zawgyi2__:rain"
+            "flow": "__Zawgyi2__:rain",
+            "position": {
+                "geographic": [
+                    96.84337865637829,
+                    21.62092157224192
+                ]
+            }
         },
         {
             "name": "Zawgyi2_evaporation",
             "type": "output",
             "cost": -10000,
             "min_flow": "__Zawgyi2__:evaporation",
-            "max_flow": "__Zawgyi2__:evaporation"
+            "max_flow": "__Zawgyi2__:evaporation",
+            "position": {
+                "geographic": [
+                    96.83593884668599,
+                    21.616272663181164
+                ]
+            }
         }
     ],
     "edges": [

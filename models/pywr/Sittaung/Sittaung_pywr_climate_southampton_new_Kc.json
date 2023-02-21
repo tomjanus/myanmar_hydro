@@ -10,17 +10,21 @@
         "timestep": 7
     },
     "scenarios": [
-            {
-                "name": "climate",
-                "size": 30,
-                "slice": [
-                    0,
-                    3
-                ],
-                "comment": "scenario_comninations: [0] or slice: [0,1]"
-            }
+        {
+            "name": "climate",
+            "size": 30,
+            "slice": [
+                0,
+                30
+            ],
+            "comment": "scenario_comninations: [0] or slice: [0,1]"
+        }
     ],
     "recorders": {
+        "output_Mekong_rec": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "output_Mekong"
+        },
         "__turbine_Bawgata__:energy": {
             "type": "HydroPowerRecorder",
             "node": "turbine_Bawgata",
@@ -365,385 +369,385 @@
     "parameters": {
         "__catchment2_Sittaung_1_output__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment2_Sittaung_1_output__:flow"
         },
         "__catchment_Chaungmange_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Chaungmange_Irrigation__:flow"
         },
         "__catchment_Lemro_2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Lemro_2__:flow"
         },
         "__catchment_Madam_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Madam_Irrigation__:flow"
         },
         "__catchment_NayPyiTaw_Potable__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_NayPyiTaw_Potable__:flow"
         },
         "__catchment_NayPyiTaw_Potable_L__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_NayPyiTaw_Potable_L__:flow"
         },
         "__catchment_NayPyiTaw_Potable_R__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_NayPyiTaw_Potable_R__:flow"
         },
         "__catchment_Ngalaik_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Ngalaik_Irrigation__:flow"
         },
         "__catchment_Ngamoeyeik_irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Ngamoeyeik_irrigation__:flow"
         },
         "__catchment_output_Rakhine_5__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_output_Rakhine_5__:flow"
         },
         "__catchment_Pathi_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Pathi_Irrigation__:flow"
         },
         "__catchment_Sinthe_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Sinthe_Irrigation__:flow"
         },
         "__catchment_Swa_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Swa_Irrigation__:flow"
         },
         "__catchment_Yezin_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Yezin_Irrigation__:flow"
         },
         "__catchment1_Sittaung_1_output__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment1_Sittaung_1_output__:flow"
         },
         "__catchment_Baingda_Kawliya_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Baingda_Kawliya_Irrigation__:flow"
         },
         "__catchment_Bawgata__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Bawgata__:flow"
         },
         "__catchment_Belin__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Belin__:flow"
         },
         "__catchment_Glohong Kra__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Glohong Kra__:flow"
         },
         "__catchment_He Kou__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_He Kou__:flow"
         },
         "__catchment_Kabaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Kabaung__:flow"
         },
         "__catchment_Keng Tong__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Keng Tong__:flow"
         },
         "__catchment_Keng Yang__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Keng Yang__:flow"
         },
         "__catchment_Kun Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Kun Chaung__:flow"
         },
         "__catchment_Kyein Ta Li__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Kyein Ta Li__:flow"
         },
         "__catchment_Lemro_1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Lemro_1__:flow"
         },
         "__catchment_Mekong_output__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Mekong_output__:flow"
         },
         "__catchment_Mi_Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Mi_Chaung__:flow"
         },
         "__catchment_Mong Hsat__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Mong Hsat__:flow"
         },
         "__catchment_Mongwa__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Mongwa__:flow"
         },
         "__catchment_Nam Hkok__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Nam Hkok__:flow"
         },
         "__catchment_Nam Lin__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Nam Lin__:flow"
         },
         "__catchment_Nancho__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Nancho__:flow"
         },
         "__catchment_output_Rakhine_1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_output_Rakhine_1__:flow"
         },
         "__catchment_output_Rakhine_2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_output_Rakhine_2__:flow"
         },
         "__catchment_output_Tanintharyi_1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_output_Tanintharyi_1__:flow"
         },
         "__catchment_output_Tanintharyi_2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_output_Tanintharyi_2__:flow"
         },
         "__catchment_Paung Laung (Lower)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Paung Laung (Lower)__:flow"
         },
         "__catchment_Paung Laung (Middle)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Paung Laung (Middle)__:flow"
         },
         "__catchment_Paung Laung (Upper)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Paung Laung (Upper)__:flow"
         },
         "__catchment_Phyu Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Phyu Chaung__:flow"
         },
         "__catchment_Saing_Din__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Saing_Din__:flow"
         },
         "__catchment_Sar Ra Wa Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Sar Ra Wa Chaung__:flow"
         },
         "__catchment_Shwegyin__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Shwegyin__:flow"
         },
         "__catchment_Sittaung_3_output__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Sittaung_3_output__:flow"
         },
         "__catchment_Suo Lwe__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Suo Lwe__:flow"
         },
         "__catchment_Taninthayi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Taninthayi__:flow"
         },
         "__catchment_Tha Gyet Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Tha Gyet Chaung__:flow"
         },
         "__catchment_Thahtay__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Thahtay__:flow"
         },
         "__catchment_Than Dwe__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Than Dwe__:flow"
         },
         "__catchment_Thauk Ye Khat 1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Thauk Ye Khat 1__:flow"
         },
         "__catchment_Thauk Ye Khat 2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Thauk Ye Khat 2__:flow"
         },
         "__catchment_Thein Kun Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Thein Kun Chaung__:flow"
         },
         "__catchment_Yenwe__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Yenwe__:flow"
         },
         "__catchment_Zaungtu__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Sittaung/climate_change/southampton/new_Kc/Sittaung_catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Zaungtu__:flow"
@@ -1186,7 +1190,7 @@
             "type": "interpolatedvolume",
             "node": "Glohong Kra",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1199,7 +1203,7 @@
             "type": "interpolatedvolume",
             "node": "Glohong Kra",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1212,7 +1216,7 @@
             "type": "interpolatedvolume",
             "node": "He Kou",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1225,7 +1229,7 @@
             "type": "interpolatedvolume",
             "node": "He Kou",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1280,7 +1284,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Tong",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1293,7 +1297,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Tong",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1306,7 +1310,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Yang",
             "volumes": [
-                8,
+                0,
                 8
             ],
             "values": [
@@ -1319,7 +1323,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Yang",
             "volumes": [
-                8,
+                0,
                 8
             ],
             "values": [
@@ -1374,7 +1378,7 @@
             "type": "interpolatedvolume",
             "node": "Kyein Ta Li",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1387,7 +1391,7 @@
             "type": "interpolatedvolume",
             "node": "Kyein Ta Li",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1442,7 +1446,7 @@
             "type": "interpolatedvolume",
             "node": "Lemro_2",
             "volumes": [
-                4,
+                0,
                 4
             ],
             "values": [
@@ -1455,7 +1459,7 @@
             "type": "interpolatedvolume",
             "node": "Lemro_2",
             "volumes": [
-                4,
+                0,
                 4
             ],
             "values": [
@@ -1468,7 +1472,7 @@
             "type": "interpolatedvolume",
             "node": "Mi_Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1481,7 +1485,7 @@
             "type": "interpolatedvolume",
             "node": "Mi_Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1494,7 +1498,7 @@
             "type": "interpolatedvolume",
             "node": "Mong Hsat",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1507,7 +1511,7 @@
             "type": "interpolatedvolume",
             "node": "Mong Hsat",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1520,7 +1524,7 @@
             "type": "interpolatedvolume",
             "node": "Mongwa",
             "volumes": [
-                22,
+                0,
                 22
             ],
             "values": [
@@ -1533,7 +1537,7 @@
             "type": "interpolatedvolume",
             "node": "Mongwa",
             "volumes": [
-                22,
+                0,
                 22
             ],
             "values": [
@@ -1546,7 +1550,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Hkok",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1559,7 +1563,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Hkok",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1572,7 +1576,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Lin",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1585,7 +1589,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Lin",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1598,7 +1602,7 @@
             "type": "interpolatedvolume",
             "node": "Nancho",
             "volumes": [
-                3,
+                0,
                 3
             ],
             "values": [
@@ -1611,7 +1615,7 @@
             "type": "interpolatedvolume",
             "node": "Nancho",
             "volumes": [
-                3,
+                0,
                 3
             ],
             "values": [
@@ -1794,7 +1798,7 @@
             "type": "interpolatedvolume",
             "node": "Saing_Din",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1807,7 +1811,7 @@
             "type": "interpolatedvolume",
             "node": "Saing_Din",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1820,7 +1824,7 @@
             "type": "interpolatedvolume",
             "node": "Sar Ra Wa Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1833,7 +1837,7 @@
             "type": "interpolatedvolume",
             "node": "Sar Ra Wa Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1968,7 +1972,7 @@
             "type": "interpolatedvolume",
             "node": "Tha Gyet Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1981,7 +1985,7 @@
             "type": "interpolatedvolume",
             "node": "Tha Gyet Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -2036,7 +2040,7 @@
             "type": "interpolatedvolume",
             "node": "Than Dwe",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -2049,7 +2053,7 @@
             "type": "interpolatedvolume",
             "node": "Than Dwe",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -2062,7 +2066,7 @@
             "type": "interpolatedvolume",
             "node": "Thauk Ye Khat 1",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -2075,7 +2079,7 @@
             "type": "interpolatedvolume",
             "node": "Thauk Ye Khat 1",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -2130,7 +2134,7 @@
             "type": "interpolatedvolume",
             "node": "Thein Kun Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -2143,7 +2147,7 @@
             "type": "interpolatedvolume",
             "node": "Thein Kun Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -2156,7 +2160,7 @@
             "type": "interpolatedvolume",
             "node": "Yenwe",
             "volumes": [
-                149,
+                0,
                 149
             ],
             "values": [
@@ -2169,7 +2173,7 @@
             "type": "interpolatedvolume",
             "node": "Yenwe",
             "volumes": [
-                149,
+                0,
                 149
             ],
             "values": [
@@ -4357,7 +4361,7 @@
             "type": "storage",
             "cost": -100,
             "initial_volume": 50,
-            "min_volume": 50,
+            "min_volume": 49.99,
             "max_volume": 50,
             "position": {
                 "geographic": [
@@ -4371,7 +4375,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 12,
-            "min_volume": 12,
+            "min_volume": 11.99,
             "max_volume": 12,
             "position": {
                 "geographic": [
@@ -4386,7 +4390,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 1468.0,
-            "min_volume": 1083.78,
+            "min_volume": 1083.72,
             "max_volume": 1468,
             "position": {
                 "geographic": [
@@ -4435,7 +4439,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 12,
-            "min_volume": 12,
+            "min_volume": 11.99,
             "max_volume": 12,
             "position": {
                 "geographic": [
@@ -4449,7 +4453,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 8,
-            "min_volume": 8,
+            "min_volume": 7.99,
             "max_volume": 8,
             "position": {
                 "geographic": [
@@ -4512,7 +4516,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 5,
-            "min_volume": 5,
+            "min_volume": 4.99,
             "max_volume": 5,
             "position": {
                 "geographic": [
@@ -4542,7 +4546,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 4,
-            "min_volume": 4,
+            "min_volume": 3.99,
             "max_volume": 4,
             "position": {
                 "geographic": [
@@ -5451,7 +5455,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 50,
-            "min_volume": 50,
+            "min_volume": 49.99,
             "max_volume": 50,
             "position": {
                 "geographic": [
@@ -5466,7 +5470,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 5,
-            "min_volume": 5,
+            "min_volume": 4.99,
             "max_volume": 5,
             "position": {
                 "geographic": [
@@ -5481,7 +5485,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 22,
-            "min_volume": 22,
+            "min_volume": 21.99,
             "max_volume": 22,
             "position": {
                 "geographic": [
@@ -5496,7 +5500,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 5,
-            "min_volume": 5,
+            "min_volume": 4.99,
             "max_volume": 5,
             "position": {
                 "geographic": [
@@ -5511,7 +5515,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 12,
-            "min_volume": 12,
+            "min_volume": 11.99,
             "max_volume": 12,
             "position": {
                 "geographic": [
@@ -5526,7 +5530,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 3,
-            "min_volume": 3,
+            "min_volume": 2.99,
             "max_volume": 3,
             "position": {
                 "geographic": [
@@ -5951,7 +5955,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 428.9,
-            "min_volume": 215.2,
+            "min_volume": 215.19,
             "max_volume": 428.9,
             "position": {
                 "geographic": [
@@ -6030,7 +6034,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 50,
-            "min_volume": 50,
+            "min_volume": 49.99,
             "max_volume": 50,
             "position": {
                 "geographic": [
@@ -6045,7 +6049,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 50,
-            "min_volume": 50,
+            "min_volume": 49.99,
             "max_volume": 50,
             "position": {
                 "geographic": [
@@ -6602,8 +6606,8 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 27086.0,
-            "min_volume": 18471,
-            "max_volume": 27086,
+            "min_volume": 18471.0,
+            "max_volume": 27086.0,
             "position": {
                 "geographic": [
                     98.9404,
@@ -6617,7 +6621,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 50,
-            "min_volume": 50,
+            "min_volume": 49.99,
             "max_volume": 50,
             "position": {
                 "geographic": [
@@ -6646,7 +6650,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 5,
-            "min_volume": 5,
+            "min_volume": 4.99,
             "max_volume": 5,
             "position": {
                 "geographic": [
@@ -6661,7 +6665,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 5,
-            "min_volume": 5,
+            "min_volume": 4.99,
             "max_volume": 5,
             "position": {
                 "geographic": [
@@ -6691,7 +6695,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 50,
-            "min_volume": 50,
+            "min_volume": 49.99,
             "max_volume": 50,
             "position": {
                 "geographic": [
@@ -7114,7 +7118,7 @@
             "type": "storage",
             "cost": -100.0,
             "initial_volume": 149,
-            "min_volume": 149,
+            "min_volume": 148.99,
             "max_volume": 149,
             "position": {
                 "geographic": [
@@ -7239,170 +7243,338 @@
         {
             "name": "Bawgata_rain",
             "type": "catchment",
-            "flow": "__Bawgata__:rain"
+            "flow": "__Bawgata__:rain",
+            "position": {
+                "geographic": [
+                    96.80443566196689,
+                    18.21053566196689
+                ]
+            }
         },
         {
             "name": "Bawgata_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Bawgata__:evaporation",
-            "max_flow": "__Bawgata__:evaporation"
+            "max_flow": "__Bawgata__:evaporation",
+            "position": {
+                "geographic": [
+                    96.85219099325815,
+                    18.192204107802976
+                ]
+            }
         },
         {
             "name": "Belin_rain",
             "type": "catchment",
-            "flow": "__Belin__:rain"
+            "flow": "__Belin__:rain",
+            "position": {
+                "geographic": [
+                    97.30242889232656,
+                    17.571113568542856
+                ]
+            }
         },
         {
             "name": "Belin_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Belin__:evaporation",
-            "max_flow": "__Belin__:evaporation"
+            "max_flow": "__Belin__:evaporation",
+            "position": {
+                "geographic": [
+                    97.22662608252739,
+                    17.51399205420952
+                ]
+            }
         },
         {
             "name": "Kabaung_rain",
             "type": "catchment",
-            "flow": "__Kabaung__:rain"
+            "flow": "__Kabaung__:rain",
+            "position": {
+                "geographic": [
+                    96.28270794579048,
+                    18.91007391747261
+                ]
+            }
         },
         {
             "name": "Kabaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Kabaung__:evaporation",
-            "max_flow": "__Kabaung__:evaporation"
+            "max_flow": "__Kabaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.18335662565428,
+                    18.846780146041873
+                ]
+            }
         },
         {
             "name": "Kun Chaung_rain",
             "type": "catchment",
-            "flow": "__Kun Chaung__:rain"
+            "flow": "__Kun Chaung__:rain",
+            "position": {
+                "geographic": [
+                    96.41972157224191,
+                    18.390278656378296
+                ]
+            }
         },
         {
             "name": "Kun Chaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Kun Chaung__:evaporation",
-            "max_flow": "__Kun Chaung__:evaporation"
+            "max_flow": "__Kun Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.30867842775808,
+                    18.4493213436217
+                ]
+            }
         },
         {
             "name": "Lemro_1_rain",
             "type": "catchment",
-            "flow": "__Lemro_1__:rain"
+            "flow": "__Lemro_1__:rain",
+            "position": {
+                "geographic": [
+                    93.34651356854285,
+                    20.794671107673437
+                ]
+            }
         },
         {
             "name": "Lemro_1_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Lemro_1__:evaporation",
-            "max_flow": "__Lemro_1__:evaporation"
+            "max_flow": "__Lemro_1__:evaporation",
+            "position": {
+                "geographic": [
+                    93.32137865637829,
+                    20.80187842775808
+                ]
+            }
         },
         {
             "name": "Paung Laung (Lower)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Lower)__:rain"
+            "flow": "__Paung Laung (Lower)__:rain",
+            "position": {
+                "geographic": [
+                    96.29973679276287,
+                    19.73296840142251
+                ]
+            }
         },
         {
             "name": "Paung Laung (Lower)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Lower)__:evaporation",
-            "max_flow": "__Paung Laung (Lower)__:evaporation"
+            "max_flow": "__Paung Laung (Lower)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.2815729803488,
+                    19.818422420208705
+                ]
+            }
         },
         {
             "name": "Paung Laung (Middle)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Middle)__:rain"
+            "flow": "__Paung Laung (Middle)__:rain",
+            "position": {
+                "geographic": [
+                    96.45045437068633,
+                    19.886176442016055
+                ]
+            }
         },
         {
             "name": "Paung Laung (Middle)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Middle)__:evaporation",
-            "max_flow": "__Paung Laung (Middle)__:evaporation"
+            "max_flow": "__Paung Laung (Middle)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.56803442249905,
+                    19.842215062030245
+                ]
+            }
         },
         {
             "name": "Paung Laung (Upper)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Upper)__:rain"
+            "flow": "__Paung Laung (Upper)__:rain",
+            "position": {
+                "geographic": [
+                    96.54692733681884,
+                    19.793961153314008
+                ]
+            }
         },
         {
             "name": "Paung Laung (Upper)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Upper)__:evaporation",
-            "max_flow": "__Paung Laung (Upper)__:evaporation"
+            "max_flow": "__Paung Laung (Upper)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.56173232644306,
+                    19.80850997609818
+                ]
+            }
         },
         {
             "name": "Phyu Chaung_rain",
             "type": "catchment",
-            "flow": "__Phyu Chaung__:rain"
+            "flow": "__Phyu Chaung__:rain",
+            "position": {
+                "geographic": [
+                    96.29174383484842,
+                    18.526072399442004
+                ]
+            }
         },
         {
             "name": "Phyu Chaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Phyu Chaung__:evaporation",
-            "max_flow": "__Phyu Chaung__:evaporation"
+            "max_flow": "__Phyu Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.36641254954662,
+                    18.56661420367207
+                ]
+            }
         },
         {
             "name": "Shwegyin_rain",
             "type": "catchment",
-            "flow": "__Shwegyin__:rain"
+            "flow": "__Shwegyin__:rain",
+            "position": {
+                "geographic": [
+                    96.9833704602098,
+                    17.929580184604315
+                ]
+            }
         },
         {
             "name": "Shwegyin_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Shwegyin__:evaporation",
-            "max_flow": "__Shwegyin__:evaporation"
+            "max_flow": "__Shwegyin__:evaporation",
+            "position": {
+                "geographic": [
+                    96.99712674995152,
+                    17.980919356844037
+                ]
+            }
         },
         {
             "name": "Suo Lwe_rain",
             "type": "catchment",
-            "flow": "__Suo Lwe__:rain"
+            "flow": "__Suo Lwe__:rain",
+            "position": {
+                "geographic": [
+                    100.12678014604188,
+                    21.397043374345717
+                ]
+            }
         },
         {
             "name": "Suo Lwe_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Suo Lwe__:evaporation",
-            "max_flow": "__Suo Lwe__:evaporation"
+            "max_flow": "__Suo Lwe__:evaporation",
+            "position": {
+                "geographic": [
+                    100.23444562931368,
+                    21.384776442016054
+                ]
+            }
         },
         {
             "name": "Taninthayi_rain",
             "type": "catchment",
-            "flow": "__Taninthayi__:rain"
+            "flow": "__Taninthayi__:rain",
+            "position": {
+                "geographic": [
+                    98.87775721537217,
+                    12.771519466493368
+                ]
+            }
         },
         {
             "name": "Taninthayi_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Taninthayi__:evaporation",
-            "max_flow": "__Taninthayi__:evaporation"
+            "max_flow": "__Taninthayi__:evaporation",
+            "position": {
+                "geographic": [
+                    98.95878493796975,
+                    12.837134422499044
+                ]
+            }
         },
         {
             "name": "Thauk Ye Khat 2_rain",
             "type": "catchment",
-            "flow": "__Thauk Ye Khat 2__:rain"
+            "flow": "__Thauk Ye Khat 2__:rain",
+            "position": {
+                "geographic": [
+                    96.64992134362171,
+                    18.96962157224192
+                ]
+            }
         },
         {
             "name": "Thauk Ye Khat 2_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Thauk Ye Khat 2__:evaporation",
-            "max_flow": "__Thauk Ye Khat 2__:evaporation"
+            "max_flow": "__Thauk Ye Khat 2__:evaporation",
+            "position": {
+                "geographic": [
+                    96.5775145314588,
+                    18.868110965421668
+                ]
+            }
         },
         {
             "name": "Zaungtu_rain",
             "type": "catchment",
-            "flow": "__Zaungtu__:rain"
+            "flow": "__Zaungtu__:rain",
+            "position": {
+                "geographic": [
+                    96.26244278462782,
+                    17.75001946649337
+                ]
+            }
         },
         {
             "name": "Zaungtu_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Zaungtu__:evaporation",
-            "max_flow": "__Zaungtu__:evaporation"
+            "max_flow": "__Zaungtu__:evaporation",
+            "position": {
+                "geographic": [
+                    96.15306951514715,
+                    17.7134236824465
+                ]
+            }
         }
     ],
     "edges": [

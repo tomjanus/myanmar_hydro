@@ -10,6 +10,10 @@
         "timestep": 7
     },
     "recorders": {
+        "output_Mekong_rec": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "output_Mekong"
+        },
         "__turbine_Bawgata__:energy": {
             "type": "HydroPowerRecorder",
             "node": "turbine_Bawgata",
@@ -1100,7 +1104,7 @@
             "node": "Belin",
             "volumes": [
                 0.0,
-                0.0,
+                220.0,
                 2592.75,
                 4965.5,
                 7338.25,
@@ -1108,7 +1112,7 @@
             ],
             "values": [
                 0,
-                310,
+                0,
                 310,
                 310,
                 310,
@@ -1120,7 +1124,7 @@
             "type": "interpolatedvolume",
             "node": "Glohong Kra",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1133,7 +1137,7 @@
             "type": "interpolatedvolume",
             "node": "Glohong Kra",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1146,7 +1150,7 @@
             "type": "interpolatedvolume",
             "node": "He Kou",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1159,7 +1163,7 @@
             "type": "interpolatedvolume",
             "node": "He Kou",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1214,7 +1218,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Tong",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1227,7 +1231,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Tong",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1240,7 +1244,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Yang",
             "volumes": [
-                8,
+                0,
                 8
             ],
             "values": [
@@ -1253,7 +1257,7 @@
             "type": "interpolatedvolume",
             "node": "Keng Yang",
             "volumes": [
-                8,
+                0,
                 8
             ],
             "values": [
@@ -1308,7 +1312,7 @@
             "type": "interpolatedvolume",
             "node": "Kyein Ta Li",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1321,7 +1325,7 @@
             "type": "interpolatedvolume",
             "node": "Kyein Ta Li",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1376,7 +1380,7 @@
             "type": "interpolatedvolume",
             "node": "Lemro_2",
             "volumes": [
-                4,
+                0,
                 4
             ],
             "values": [
@@ -1389,7 +1393,7 @@
             "type": "interpolatedvolume",
             "node": "Lemro_2",
             "volumes": [
-                4,
+                0,
                 4
             ],
             "values": [
@@ -1402,7 +1406,7 @@
             "type": "interpolatedvolume",
             "node": "Mi_Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1415,7 +1419,7 @@
             "type": "interpolatedvolume",
             "node": "Mi_Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1428,7 +1432,7 @@
             "type": "interpolatedvolume",
             "node": "Mong Hsat",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1441,7 +1445,7 @@
             "type": "interpolatedvolume",
             "node": "Mong Hsat",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1454,7 +1458,7 @@
             "type": "interpolatedvolume",
             "node": "Mongwa",
             "volumes": [
-                22,
+                0,
                 22
             ],
             "values": [
@@ -1467,7 +1471,7 @@
             "type": "interpolatedvolume",
             "node": "Mongwa",
             "volumes": [
-                22,
+                0,
                 22
             ],
             "values": [
@@ -1480,7 +1484,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Hkok",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1493,7 +1497,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Hkok",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1506,7 +1510,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Lin",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1519,7 +1523,7 @@
             "type": "interpolatedvolume",
             "node": "Nam Lin",
             "volumes": [
-                12,
+                0,
                 12
             ],
             "values": [
@@ -1532,7 +1536,7 @@
             "type": "interpolatedvolume",
             "node": "Nancho",
             "volumes": [
-                3,
+                0,
                 3
             ],
             "values": [
@@ -1545,7 +1549,7 @@
             "type": "interpolatedvolume",
             "node": "Nancho",
             "volumes": [
-                3,
+                0,
                 3
             ],
             "values": [
@@ -1728,7 +1732,7 @@
             "type": "interpolatedvolume",
             "node": "Saing_Din",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1741,7 +1745,7 @@
             "type": "interpolatedvolume",
             "node": "Saing_Din",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1754,7 +1758,7 @@
             "type": "interpolatedvolume",
             "node": "Sar Ra Wa Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1767,7 +1771,7 @@
             "type": "interpolatedvolume",
             "node": "Sar Ra Wa Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1902,7 +1906,7 @@
             "type": "interpolatedvolume",
             "node": "Tha Gyet Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1915,7 +1919,7 @@
             "type": "interpolatedvolume",
             "node": "Tha Gyet Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -1970,7 +1974,7 @@
             "type": "interpolatedvolume",
             "node": "Than Dwe",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1983,7 +1987,7 @@
             "type": "interpolatedvolume",
             "node": "Than Dwe",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -1996,7 +2000,7 @@
             "type": "interpolatedvolume",
             "node": "Thauk Ye Khat 1",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -2009,7 +2013,7 @@
             "type": "interpolatedvolume",
             "node": "Thauk Ye Khat 1",
             "volumes": [
-                5,
+                0,
                 5
             ],
             "values": [
@@ -2064,7 +2068,7 @@
             "type": "interpolatedvolume",
             "node": "Thein Kun Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -2077,7 +2081,7 @@
             "type": "interpolatedvolume",
             "node": "Thein Kun Chaung",
             "volumes": [
-                50,
+                0,
                 50
             ],
             "values": [
@@ -2090,7 +2094,7 @@
             "type": "interpolatedvolume",
             "node": "Yenwe",
             "volumes": [
-                149,
+                0,
                 149
             ],
             "values": [
@@ -2103,7 +2107,7 @@
             "type": "interpolatedvolume",
             "node": "Yenwe",
             "volumes": [
-                149,
+                0,
                 149
             ],
             "values": [
@@ -7145,170 +7149,338 @@
         {
             "name": "Bawgata_rain",
             "type": "catchment",
-            "flow": "__Bawgata__:rain"
+            "flow": "__Bawgata__:rain",
+            "position": {
+                "geographic": [
+                    96.83798064315596,
+                    18.316926749951516
+                ]
+            }
         },
         {
             "name": "Bawgata_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Bawgata__:evaporation",
-            "max_flow": "__Bawgata__:evaporation"
+            "max_flow": "__Bawgata__:evaporation",
+            "position": {
+                "geographic": [
+                    96.79868014604187,
+                    18.292843374345715
+                ]
+            }
         },
         {
             "name": "Belin_rain",
             "type": "catchment",
-            "flow": "__Belin__:rain"
+            "flow": "__Belin__:rain",
+            "position": {
+                "geographic": [
+                    97.278414067919,
+                    17.52594825271892
+                ]
+            }
         },
         {
             "name": "Belin_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Belin__:evaporation",
-            "max_flow": "__Belin__:evaporation"
+            "max_flow": "__Belin__:evaporation",
+            "position": {
+                "geographic": [
+                    97.25703264747233,
+                    17.635946125145004
+                ]
+            }
         },
         {
             "name": "Kabaung_rain",
             "type": "catchment",
-            "flow": "__Kabaung__:rain"
+            "flow": "__Kabaung__:rain",
+            "position": {
+                "geographic": [
+                    96.20281506203024,
+                    18.836865577500955
+                ]
+            }
         },
         {
             "name": "Kabaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Kabaung__:evaporation",
-            "max_flow": "__Kabaung__:evaporation"
+            "max_flow": "__Kabaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.1723314533382,
+                    18.85742703118783
+                ]
+            }
         },
         {
             "name": "Kun Chaung_rain",
             "type": "catchment",
-            "flow": "__Kun Chaung__:rain"
+            "flow": "__Kun Chaung__:rain",
+            "position": {
+                "geographic": [
+                    96.31029954589123,
+                    18.387413339778334
+                ]
+            }
         },
         {
             "name": "Kun Chaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Kun Chaung__:evaporation",
-            "max_flow": "__Kun Chaung__:evaporation"
+            "max_flow": "__Kun Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.32813232644305,
+                    18.36829002390182
+                ]
+            }
         },
         {
             "name": "Lemro_1_rain",
             "type": "catchment",
-            "flow": "__Lemro_1__:rain"
+            "flow": "__Lemro_1__:rain",
+            "position": {
+                "geographic": [
+                    93.34214850733885,
+                    20.795129894093172
+                ]
+            }
         },
         {
             "name": "Lemro_1_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Lemro_1__:evaporation",
-            "max_flow": "__Lemro_1__:evaporation"
+            "max_flow": "__Lemro_1__:evaporation",
+            "position": {
+                "geographic": [
+                    93.28802750735545,
+                    20.85630255655869
+                ]
+            }
         },
         {
             "name": "Paung Laung (Lower)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Lower)__:rain"
+            "flow": "__Paung Laung (Lower)__:rain",
+            "position": {
+                "geographic": [
+                    96.37936433803311,
+                    19.82956433803311
+                ]
+            }
         },
         {
             "name": "Paung Laung (Lower)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Lower)__:evaporation",
-            "max_flow": "__Paung Laung (Lower)__:evaporation"
+            "max_flow": "__Paung Laung (Lower)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.33160900674186,
+                    19.722304107802977
+                ]
+            }
         },
         {
             "name": "Paung Laung (Middle)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Middle)__:rain"
+            "flow": "__Paung Laung (Middle)__:rain",
+            "position": {
+                "geographic": [
+                    96.53934103494419,
+                    19.915057469965877
+                ]
+            }
         },
         {
             "name": "Paung Laung (Middle)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Middle)__:evaporation",
-            "max_flow": "__Paung Laung (Middle)__:evaporation"
+            "max_flow": "__Paung Laung (Middle)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.4658236824465,
+                    19.813869515147154
+                ]
+            }
         },
         {
             "name": "Paung Laung (Upper)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Upper)__:rain"
+            "flow": "__Paung Laung (Upper)__:rain",
+            "position": {
+                "geographic": [
+                    96.54334253003414,
+                    19.788441034944185
+                ]
+            }
         },
         {
             "name": "Paung Laung (Upper)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Upper)__:evaporation",
-            "max_flow": "__Paung Laung (Upper)__:evaporation"
+            "max_flow": "__Paung Laung (Upper)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.57323001787078,
+                    19.699116749472626
+                ]
+            }
         },
         {
             "name": "Phyu Chaung_rain",
             "type": "catchment",
-            "flow": "__Phyu Chaung__:rain"
+            "flow": "__Phyu Chaung__:rain",
+            "position": {
+                "geographic": [
+                    96.3381260825274,
+                    18.567107945790482
+                ]
+            }
         },
         {
             "name": "Phyu Chaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Phyu Chaung__:evaporation",
-            "max_flow": "__Phyu Chaung__:evaporation"
+            "max_flow": "__Phyu Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.330727600558,
+                    18.446143834848417
+                ]
+            }
         },
         {
             "name": "Shwegyin_rain",
             "type": "catchment",
-            "flow": "__Shwegyin__:rain"
+            "flow": "__Shwegyin__:rain",
+            "position": {
+                "geographic": [
+                    96.87775437068632,
+                    17.995576442016052
+                ]
+            }
         },
         {
             "name": "Shwegyin_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Shwegyin__:evaporation",
-            "max_flow": "__Shwegyin__:evaporation"
+            "max_flow": "__Shwegyin__:evaporation",
+            "position": {
+                "geographic": [
+                    96.89913232644305,
+                    18.021509976098177
+                ]
+            }
         },
         {
             "name": "Suo Lwe_rain",
             "type": "catchment",
-            "flow": "__Suo Lwe__:rain"
+            "flow": "__Suo Lwe__:rain",
+            "position": {
+                "geographic": [
+                    100.23987249264455,
+                    21.36029744344131
+                ]
+            }
         },
         {
             "name": "Suo Lwe_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Suo Lwe__:evaporation",
-            "max_flow": "__Suo Lwe__:evaporation"
+            "max_flow": "__Suo Lwe__:evaporation",
+            "position": {
+                "geographic": [
+                    100.1759025565587,
+                    21.42207249264455
+                ]
+            }
         },
         {
             "name": "Taninthayi_rain",
             "type": "catchment",
-            "flow": "__Taninthayi__:rain"
+            "flow": "__Taninthayi__:rain",
+            "position": {
+                "geographic": [
+                    98.92412492271743,
+                    12.837739415315687
+                ]
+            }
         },
         {
             "name": "Taninthayi_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Taninthayi__:evaporation",
-            "max_flow": "__Taninthayi__:evaporation"
+            "max_flow": "__Taninthayi__:evaporation",
+            "position": {
+                "geographic": [
+                    98.90255662565428,
+                    12.827219853958125
+                ]
+            }
         },
         {
             "name": "Thauk Ye Khat 2_rain",
             "type": "catchment",
-            "flow": "__Thauk Ye Khat 2__:rain"
+            "flow": "__Thauk Ye Khat 2__:rain",
+            "position": {
+                "geographic": [
+                    96.62588053350663,
+                    18.851457215372175
+                ]
+            }
         },
         {
             "name": "Thauk Ye Khat 2_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Thauk Ye Khat 2__:evaporation",
-            "max_flow": "__Thauk Ye Khat 2__:evaporation"
+            "max_flow": "__Thauk Ye Khat 2__:evaporation",
+            "position": {
+                "geographic": [
+                    96.66995174728109,
+                    18.875385932081
+                ]
+            }
         },
         {
             "name": "Zaungtu_rain",
             "type": "catchment",
-            "flow": "__Zaungtu__:rain"
+            "flow": "__Zaungtu__:rain",
+            "position": {
+                "geographic": [
+                    96.20418643145715,
+                    17.69277110767344
+                ]
+            }
         },
         {
             "name": "Zaungtu_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Zaungtu__:evaporation",
-            "max_flow": "__Zaungtu__:evaporation"
+            "max_flow": "__Zaungtu__:evaporation",
+            "position": {
+                "geographic": [
+                    96.25532157224191,
+                    17.785021343621704
+                ]
+            }
         }
     ],
     "edges": [

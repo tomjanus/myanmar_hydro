@@ -7145,170 +7145,338 @@
         {
             "name": "Bawgata_rain",
             "type": "catchment",
-            "flow": "__Bawgata__:rain"
+            "flow": "__Bawgata__:rain",
+            "position": {
+                "geographic": [
+                    96.88674337434571,
+                    18.204780146041873
+                ]
+            }
         },
         {
             "name": "Bawgata_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Bawgata__:evaporation",
-            "max_flow": "__Bawgata__:evaporation"
+            "max_flow": "__Bawgata__:evaporation",
+            "position": {
+                "geographic": [
+                    96.79059676005777,
+                    18.231443962012175
+                ]
+            }
         },
         {
             "name": "Belin_rain",
             "type": "catchment",
-            "flow": "__Belin__:rain"
+            "flow": "__Belin__:rain",
+            "position": {
+                "geographic": [
+                    97.23094850733885,
+                    17.637770105906828
+                ]
+            }
         },
         {
             "name": "Belin_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Belin__:evaporation",
-            "max_flow": "__Belin__:evaporation"
+            "max_flow": "__Belin__:evaporation",
+            "position": {
+                "geographic": [
+                    97.28856854666179,
+                    17.535927031187832
+                ]
+            }
         },
         {
             "name": "Kabaung_rain",
             "type": "catchment",
-            "flow": "__Kabaung__:rain"
+            "flow": "__Kabaung__:rain",
+            "position": {
+                "geographic": [
+                    96.16969002390182,
+                    18.860932326443052
+                ]
+            }
         },
         {
             "name": "Kabaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Kabaung__:evaporation",
-            "max_flow": "__Kabaung__:evaporation"
+            "max_flow": "__Kabaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.24876568508942,
+                    18.95351803003463
+                ]
+            }
         },
         {
             "name": "Kun Chaung_rain",
             "type": "catchment",
-            "flow": "__Kun Chaung__:rain"
+            "flow": "__Kun Chaung__:rain",
+            "position": {
+                "geographic": [
+                    96.41810045410877,
+                    18.452186660221663
+                ]
+            }
         },
         {
             "name": "Kun Chaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Kun Chaung__:evaporation",
-            "max_flow": "__Kun Chaung__:evaporation"
+            "max_flow": "__Kun Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.41865746996586,
+                    18.388358965055815
+                ]
+            }
         },
         {
             "name": "Lemro_1_rain",
             "type": "catchment",
-            "flow": "__Lemro_1__:rain"
+            "flow": "__Lemro_1__:rain",
+            "position": {
+                "geographic": [
+                    93.28810410780297,
+                    20.854109006741854
+                ]
+            }
         },
         {
             "name": "Lemro_1_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Lemro_1__:evaporation",
-            "max_flow": "__Lemro_1__:evaporation"
+            "max_flow": "__Lemro_1__:evaporation",
+            "position": {
+                "geographic": [
+                    93.39835770056898,
+                    20.816145650288124
+                ]
+            }
         },
         {
             "name": "Paung Laung (Lower)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Lower)__:rain"
+            "flow": "__Paung Laung (Lower)__:rain",
+            "position": {
+                "geographic": [
+                    96.28216265873314,
+                    19.819348029863747
+                ]
+            }
         },
         {
             "name": "Paung Laung (Lower)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Lower)__:evaporation",
-            "max_flow": "__Paung Laung (Lower)__:evaporation"
+            "max_flow": "__Paung Laung (Lower)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.38822701965121,
+                    19.751777579791295
+                ]
+            }
         },
         {
             "name": "Paung Laung (Middle)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Middle)__:rain"
+            "flow": "__Paung Laung (Middle)__:rain",
+            "position": {
+                "geographic": [
+                    96.5673561651516,
+                    19.881072399442004
+                ]
+            }
         },
         {
             "name": "Paung Laung (Middle)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Middle)__:evaporation",
-            "max_flow": "__Paung Laung (Middle)__:evaporation"
+            "max_flow": "__Paung Laung (Middle)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.48742760055801,
+                    19.801143834848418
+                ]
+            }
         },
         {
             "name": "Paung Laung (Upper)_rain",
             "type": "catchment",
-            "flow": "__Paung Laung (Upper)__:rain"
+            "flow": "__Paung Laung (Upper)__:rain",
+            "position": {
+                "geographic": [
+                    96.62236998212923,
+                    19.699116749472626
+                ]
+            }
         },
         {
             "name": "Paung Laung (Upper)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Paung Laung (Upper)__:evaporation",
-            "max_flow": "__Paung Laung (Upper)__:evaporation"
+            "max_flow": "__Paung Laung (Upper)__:evaporation",
+            "position": {
+                "geographic": [
+                    96.61194538792071,
+                    19.695729593489045
+                ]
+            }
         },
         {
             "name": "Phyu Chaung_rain",
             "type": "catchment",
-            "flow": "__Phyu Chaung__:rain"
+            "flow": "__Phyu Chaung__:rain",
+            "position": {
+                "geographic": [
+                    96.39793048485285,
+                    18.547676317553503
+                ]
+            }
         },
         {
             "name": "Phyu Chaung_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Phyu Chaung__:evaporation",
-            "max_flow": "__Phyu Chaung__:evaporation"
+            "max_flow": "__Phyu Chaung__:evaporation",
+            "position": {
+                "geographic": [
+                    96.34681356854286,
+                    18.44287110767344
+                ]
+            }
         },
         {
             "name": "Shwegyin_rain",
             "type": "catchment",
-            "flow": "__Shwegyin__:rain"
+            "flow": "__Shwegyin__:rain",
+            "position": {
+                "geographic": [
+                    96.96944802986374,
+                    17.91726265873314
+                ]
+            }
         },
         {
             "name": "Shwegyin_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Shwegyin__:evaporation",
-            "max_flow": "__Shwegyin__:evaporation"
+            "max_flow": "__Shwegyin__:evaporation",
+            "position": {
+                "geographic": [
+                    96.991228334525,
+                    17.998547862333275
+                ]
+            }
         },
         {
             "name": "Suo Lwe_rain",
             "type": "catchment",
-            "flow": "__Suo Lwe__:rain"
+            "flow": "__Suo Lwe__:rain",
+            "position": {
+                "geographic": [
+                    100.12678014604188,
+                    21.321356625654285
+                ]
+            }
         },
         {
             "name": "Suo Lwe_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Suo Lwe__:evaporation",
-            "max_flow": "__Suo Lwe__:evaporation"
+            "max_flow": "__Suo Lwe__:evaporation",
+            "position": {
+                "geographic": [
+                    100.1341145314588,
+                    21.405189034578335
+                ]
+            }
         },
         {
             "name": "Taninthayi_rain",
             "type": "catchment",
-            "flow": "__Taninthayi__:rain"
+            "flow": "__Taninthayi__:rain",
+            "position": {
+                "geographic": [
+                    98.98785770056898,
+                    12.735745650288123
+                ]
+            }
         },
         {
             "name": "Taninthayi_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Taninthayi__:evaporation",
-            "max_flow": "__Taninthayi__:evaporation"
+            "max_flow": "__Taninthayi__:evaporation",
+            "position": {
+                "geographic": [
+                    98.99739050960481,
+                    12.803575111070877
+                ]
+            }
         },
         {
             "name": "Thauk Ye Khat 2_rain",
             "type": "catchment",
-            "flow": "__Thauk Ye Khat 2__:rain"
+            "flow": "__Thauk Ye Khat 2__:rain",
+            "position": {
+                "geographic": [
+                    96.67127266318117,
+                    18.951061153314008
+                ]
+            }
         },
         {
             "name": "Thauk Ye Khat 2_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Thauk Ye Khat 2__:evaporation",
-            "max_flow": "__Thauk Ye Khat 2__:evaporation"
+            "max_flow": "__Thauk Ye Khat 2__:evaporation",
+            "position": {
+                "geographic": [
+                    96.67190997609818,
+                    18.878032326443055
+                ]
+            }
         },
         {
             "name": "Zaungtu_rain",
             "type": "catchment",
-            "flow": "__Zaungtu__:rain"
+            "flow": "__Zaungtu__:rain",
+            "position": {
+                "geographic": [
+                    96.15024825271891,
+                    17.716785932081
+                ]
+            }
         },
         {
             "name": "Zaungtu_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Zaungtu__:evaporation",
-            "max_flow": "__Zaungtu__:evaporation"
+            "max_flow": "__Zaungtu__:evaporation",
+            "position": {
+                "geographic": [
+                    96.24105434971187,
+                    17.80295770056899
+                ]
+            }
         }
     ],
     "edges": [

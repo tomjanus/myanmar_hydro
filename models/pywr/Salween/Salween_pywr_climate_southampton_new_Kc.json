@@ -10,17 +10,21 @@
         "timestep": 7
     },
     "scenarios": [
-            {
-                "name": "climate",
-                "size": 30,
-                "slice": [
-                    0,
-                    3
-                ],
-                "comment": "scenario_comninations: [0] or slice: [0,1]"
-            }
+        {
+            "name": "climate",
+            "size": 30,
+            "slice": [
+                0,
+                30
+            ],
+            "comment": "scenario_comninations: [0] or slice: [0,1]"
+        }
     ],
     "recorders": {
+        "outflow_Salween_rec": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "outflow_Salween"
+        },
         "__Baluchaung (Upper)_Turbine__:energy": {
             "type": "HydroPowerRecorder",
             "node": "Baluchaung (Upper)_Turbine",
@@ -235,175 +239,175 @@
     "parameters": {
         "__catchment_Moe Byal_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Moe Byal_Irrigation__:flow"
         },
         "__catchment_Ngwe Taung_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Ngwe Taung_Irrigation__:flow"
         },
         "__catchment_Myet Taw Chaung_Downstream__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__Myet Taw Chaung_Downstream__:flow"
         },
         "__catchment_Baluchaung (Upper)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Baluchaung (Upper)__:flow"
         },
         "__catchment_Baluchaung1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Baluchaung1__:flow"
         },
         "__catchment_Baluchaung2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Baluchaung2__:flow"
         },
         "__catchment_Bawlekhe_Station__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Bawlekhe_Station__:flow"
         },
         "__catchment_Hawkham (Upper)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Hawkham (Upper)__:flow"
         },
         "__catchment_Hpaan_Station__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Hpaan_Station__:flow"
         },
         "__catchment_Hpak Nam__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Hpak Nam__:flow"
         },
         "__catchment_Hpi Hseng__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Hpi Hseng__:flow"
         },
         "__catchment_Hutgyi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Hutgyi__:flow"
         },
         "__catchment_Keng Tawng__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Keng Tawng__:flow"
         },
         "__catchment_Keng Tawng (Upper)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Keng Tawng (Upper)__:flow"
         },
         "__catchment_KunLong__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_KunLong__:flow"
         },
         "__catchment_KunLong_Station__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_KunLong_Station__:flow"
         },
         "__catchment_Lam Pha__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Lam Pha__:flow"
         },
         "__catchment_Mantong__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Mantong__:flow"
         },
         "__catchment_MongTon__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_MongTon__:flow"
         },
         "__catchment_Myet Taw Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Myet Taw Chaung__:flow"
         },
         "__catchment_Nam Hka__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Nam Hka__:flow"
         },
         "__catchment_Nam Pawn (Lower)__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Nam Pawn (Lower)__:flow"
         },
         "__catchment_Naopha__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Naopha__:flow"
         },
         "__catchment_Yunzalin__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Yunzalin__:flow"
         },
         "__catchment_Ywathit__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex.h5",
+            "url": "../../../model_inputs/Salween/climate_change/southampton/new_Kc/catchment_flows_multiindex_update.h5",
             "index_col": "timestamp",
             "scenario": "climate",
             "key": "__catchment_Ywathit__:flow"
@@ -3498,74 +3502,146 @@
         {
             "name": "Keng Tawng_rain",
             "type": "catchment",
-            "flow": "__Keng Tawng__:rain"
+            "flow": "__Keng Tawng__:rain",
+            "position": {
+                "geographic": [
+                    98.253985932081,
+                    20.648151747281084
+                ]
+            }
         },
         {
             "name": "Keng Tawng_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Keng Tawng__:evaporation",
-            "max_flow": "__Keng Tawng__:evaporation"
+            "max_flow": "__Keng Tawng__:evaporation",
+            "position": {
+                "geographic": [
+                    98.23005721537217,
+                    20.59311946649337
+                ]
+            }
         },
         {
             "name": "Keng Tawng (Upper)_rain",
             "type": "catchment",
-            "flow": "__Keng Tawng (Upper)__:rain"
+            "flow": "__Keng Tawng (Upper)__:rain",
+            "position": {
+                "geographic": [
+                    98.22337296881217,
+                    20.696431453338203
+                ]
+            }
         },
         {
             "name": "Keng Tawng (Upper)_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Keng Tawng (Upper)__:evaporation",
-            "max_flow": "__Keng Tawng (Upper)__:evaporation"
+            "max_flow": "__Keng Tawng (Upper)__:evaporation",
+            "position": {
+                "geographic": [
+                    98.18928053350663,
+                    20.682657215372174
+                ]
+            }
         },
         {
             "name": "ManTong_rain",
             "type": "catchment",
-            "flow": "__ManTong__:rain"
+            "flow": "__ManTong__:rain",
+            "position": {
+                "geographic": [
+                    98.49801018294616,
+                    22.996206934555833
+                ]
+            }
         },
         {
             "name": "ManTong_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__ManTong__:evaporation",
-            "max_flow": "__ManTong__:evaporation"
+            "max_flow": "__ManTong__:evaporation",
+            "position": {
+                "geographic": [
+                    98.61454562931368,
+                    23.00027644201605
+                ]
+            }
         },
         {
             "name": "Mong Ton_rain",
             "type": "catchment",
-            "flow": "__Mong Ton__:rain"
+            "flow": "__Mong Ton__:rain",
+            "position": {
+                "geographic": [
+                    98.709246125145,
+                    20.43866735252767
+                ]
+            }
         },
         {
             "name": "Mong Ton_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Mong Ton__:evaporation",
-            "max_flow": "__Mong Ton__:evaporation"
+            "max_flow": "__Mong Ton__:evaporation",
+            "position": {
+                "geographic": [
+                    98.63146735252766,
+                    20.516446125145002
+                ]
+            }
         },
         {
             "name": "Nam Hka_rain",
             "type": "catchment",
-            "flow": "__Nam Hka__:rain"
+            "flow": "__Nam Hka__:rain",
+            "position": {
+                "geographic": [
+                    98.9618984645826,
+                    21.67217325084612
+                ]
+            }
         },
         {
             "name": "Nam Hka_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Nam Hka__:evaporation",
-            "max_flow": "__Nam Hka__:evaporation"
+            "max_flow": "__Nam Hka__:evaporation",
+            "position": {
+                "geographic": [
+                    98.96297391747261,
+                    21.79540794579048
+                ]
+            }
         },
         {
             "name": "Ywathit_rain",
             "type": "catchment",
-            "flow": "__Ywathit__:rain"
+            "flow": "__Ywathit__:rain",
+            "position": {
+                "geographic": [
+                    97.4784145314588,
+                    19.084910965421667
+                ]
+            }
         },
         {
             "name": "Ywathit_evaporation",
             "type": "output",
             "cost": -10,
             "min_flow": "__Ywathit__:evaporation",
-            "max_flow": "__Ywathit__:evaporation"
+            "max_flow": "__Ywathit__:evaporation",
+            "position": {
+                "geographic": [
+                    97.48705197013625,
+                    19.18363734126686
+                ]
+            }
         }
     ],
     "edges": [
