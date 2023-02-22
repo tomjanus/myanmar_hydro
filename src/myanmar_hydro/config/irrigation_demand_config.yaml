@@ -85,7 +85,7 @@ Irrawaddy:
     abstraction_source: HP Reservoir
     max_flow: __Myittha_Irrigation__
     return: Myittha_Irrigation_return
-    merge: null
+    merge: Myittha_recombined
     rivergauge: null
     split: Myittha
     rain_et: Myittha
@@ -121,7 +121,7 @@ Irrawaddy:
     abstraction_source: HP Reservoir
     max_flow: __Sedawgyi_Irrigation__
     return: Sedawgyi_Irrigation_return
-    merge: null
+    merge: link_172
     rivergauge: null
     split: Sedawgyi
     rain_et: Sedawgyi
@@ -167,7 +167,7 @@ Irrawaddy:
     return: Zawgyi2_Irrigation_return
     max_flow: __Zawgyi2_Irrigation__
     return: Zawgyi2_Irrigation_return
-    merge: null
+    merge: link_16:22:51
     rivergauge: null
     split: Zawgyi2
     rain_et: Zawgyi2
@@ -214,7 +214,7 @@ Sittaung:
     abstraction_source: HP Reservoir
     return: Kabaung_Irrigation_return
     max_flow: __Kabaung_Irrigation__
-    merge: null
+    merge: link_62
     rivergauge: null
     split: Kabaung
     rain_et: Kabaung
@@ -223,7 +223,7 @@ Sittaung:
     abstraction_source: HP Reservoir
     return: KunChaung_Irrigation_return
     max_flow: __KunChaung_Irrigation__
-    merge: null
+    merge: link_12:26:22
     rivergauge: null
     split: Kun Chaung
     rain_et: Kun Chaung
@@ -268,7 +268,7 @@ Sittaung:
     abstraction_source: HP Reservoir
     return: Paung Laung (Lower)_Irrigation_return
     max_flow: __Paung Laung (Lower)_Irrigation__
-    merge: null
+    merge: link_15:35:15
     rivergauge: null
     split: Paung Laung (Lower)
     rain_et: Paung Laung (Lower)
@@ -277,7 +277,7 @@ Sittaung:
     abstraction_source: HP Reservoir
     return: Phyu Chaung_Irrigation_return
     max_flow: __Phyu Chaung_Irrigation__
-    merge: null
+    merge: link_141
     rivergauge: null
     split: Phyu Chaung
     rain_et: Phyu Chaung
@@ -304,7 +304,7 @@ Sittaung:
     abstraction_source: HP Reservoir
     return: Yenwe_Irrigation_return
     max_flow: __Yenwe_Irrigation__
-    merge: null
+    merge: link_12:30:19
     rivergauge: null
     split: Yenwe
     rain_et: Shwegyin
