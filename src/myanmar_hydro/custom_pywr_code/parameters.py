@@ -313,7 +313,7 @@ class IrrigationWaterRequirementParameter(Parameter):
         efficiency = self.application_efficiency * self.conveyance_efficiency
         try:
             irrigation_water_requirement = crop_water_requirement / efficiency
-        except ZeroDivisionError as _:
+        except ZeroDivisionError:
             irrigation_water_requirement = 0.0
         return irrigation_water_requirement
 
@@ -339,3 +339,73 @@ class IrrigationWaterRequirementParameter(Parameter):
 
 
 IrrigationWaterRequirementParameter.register()
+
+
+class OgeeSpillwayParameter(Parameter):
+    """Calculate the discharge of a reservoir equipped with Ogee spillway
+    given the reservoir water level and overflow parameters.
+    
+    Note: We assume that the approach velocity (dynamic) head is equal to zero.
+    This valid for sufficiently deep reservoir in which the height of the 
+    spillway above reservoir floor (h) >= 1.33 Hd where Hd is the level of water
+    above the spillway. Under this assumption and assuming that the upstream
+    face of the spillway is vertical and there's no downstream submergence, 
+    C = 2.2.
+    
+    For simplicity, we assume that the effective length of the Ogee spillway
+    equals the net clear length of the spillway crest.
+    If we keep all units SI and C is in [m^0.5/s], then the discharge is 
+    calculated in m3/s. A conversion factor of 0.0864 converts m3/s to Mm3/d.
+    """
+    # Remove parameters from the parameter tree to avoid recursion in
+    # in parameter execution
+    water_elev_parameter = parameter_property("_water_elev_parameter")
+    crest_level = parameter_property("_crest_level")
+    
+    def __init__(
+            self, model, des_head: float, crest_length: float,
+            crest_level, water_elev_parameter,
+            unit_conversion: float = 0.0864, 
+            dis_coeff: float = 2.2, *args, **kwargs) -> None:
+        super().__init__(model, *args, **kwargs)
+        self._water_elev_parameter = None
+        self._crest_level = None
+        # Assign attribute values
+        self.dis_coeff = dis_coeff
+        self.des_head = des_head
+        self.crest_length = crest_length
+        self.crest_level = crest_level
+        self.water_elev_parameter = water_elev_parameter
+        self.unit_conversion = unit_conversion
+        
+    @classmethod
+    def load(cls, model, data):
+        dis_coeff = data.pop("dis_coeff", 2.2)
+        crest_length = data.pop("crest_length", None)
+        crest_level = load_parameter(
+            model, data.pop("crest_level"))
+        des_head = data.pop("des_head")
+        unit_conversion = data.pop("unit_conversion", 0.0864)
+        water_elev_parameter = load_parameter(
+            model, data.pop("water_elev_parameter"))
+
+        return cls(
+            model, des_head, crest_length, crest_level, 
+            water_elev_parameter, unit_conversion, dis_coeff)
+        
+    def _discharge_coeff(self, head: float) -> float:
+        """Reduce discharge coefficient if head below the discharge head"""
+        return max(
+            1.7, self.dis_coeff * (head/self.des_head)**(0.12))
+        
+    def value(self, ts, scenario_index) -> float:
+        """Calculate discharge at each time-step"""
+        head = max(self.water_elev_parameter.get_value(scenario_index) -
+                   self.crest_level.get_value(scenario_index), 0.0)
+        dis_coeff = self._discharge_coeff(head)
+        q_dis = dis_coeff * self.crest_length * head**(1.5) * \
+            self.unit_conversion
+        return q_dis
+
+
+OgeeSpillwayParameter.register()
