@@ -46,12 +46,15 @@ class Crop:
     Kc_mid: float
     Kc_end: float
     Yield: float
+    Calorific_value: float
+    Protein_frac: float
     Price: float
-
+    
     def as_dict(self) -> Dict:
         """ Convert the Crop object to its dictionary representation, e.g.
             {"crop_name": "summer rice", "Kc_init": 1.1,
                      "Kc_mid": 1.11, "Kc_end": 1.0, "Yield": 3.905,
+                     "Calorific_value: 34.5, "Protein_frac": 0.135,
                      "Price": 250.0}}
         """
         return {key: str(val) for key, val in asdict(self).items()}
@@ -278,14 +281,16 @@ class PywrIrrigations:
         # Save file to json
         save_to_json(file, output)
 
-
     def create_crop_composision_file(self, file: pathlib.Path) -> None:
         """Calculates crop composition for all irrigations in the irrigations
         attribute and saves the results to a json file."""
         output: Dict[str, Dict] = {}
         for irrigation in self.irrigations:
-            output[irrigation.name] = \
-                irrigation.calculate_crop_composition()[1]
+            irrigation_area, crop_composition = \
+                irrigation.calculate_crop_composition()
+            output[irrigation.name] = {}
+            output[irrigation.name]['area'] = irrigation_area
+            output[irrigation.name]['composition'] = crop_composition
         # Save file to json
         save_to_json(file, output)
 
