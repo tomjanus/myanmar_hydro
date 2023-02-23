@@ -6,6 +6,7 @@
 - Abstractions from reservoirs: `test_reservoir_abstraction.py`
 - Abstractions from river streams: `test_river_abstraction.py`
 - Abstractions from agricultural reservoir equipped with Ogee overflow: `test_agri_reservoir_abstraction.py`
+- Abstractions from agricultural reservoir with water release governed by a flow-volume relationship (curve), similarly to HP reservoirs: `test_agri_reservoir_abstraction_control_curve.py`
 
 To run all tests execute:
 ```bash
@@ -192,4 +193,16 @@ The parameter in the above example calculates the flow from Ogee spillway with c
     "values":  [209.0, 226.0, 229.5, 230.5,  231.5,  233.0,  234.0,  236.5,  237.4],
     "kind": "cubic"
     }
+```
+
+### Abstractions from irrigation reservoirs equipped operated using flow-volume release rules
+
+It may be difficult to adjust the Ogee overflow parameters such that the operation of the reservoir under varying conditions, e.g. climate change perturbed inputs, is adaptive and maximizes the availability of water for irrigation whilst satisfying the environmental flow constraints. In such cases, the water release from reservoirs can be modelled using a volume-flow release curve, similiarly to what is often applied in the operation of hydroelectric reservoirs. The water abstraction configuration is the same like in case of reservoirs equipped with overflows, but the overflow discharge is modelled with Pywr's `ControlCurveInterpolatedParameter` parameter instead, e.g.
+```json
+"__Reservoir3_discharge__":{
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Reservoir3",
+            "control_curves": [0.41, 0.25, 0.25, 0.00, 0, 0],
+            "values":         [2.34, 7.94, 7.94, 0.00, 0.00, 0, 0, 0]
+        },
 ```

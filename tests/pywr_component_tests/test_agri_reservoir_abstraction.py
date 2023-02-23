@@ -16,10 +16,10 @@ def test_agri_reservoir_abstraction_model(save: bool = False):
         #output_df.to_hdf(pathlib.Path(
         #    "outputs/reservoir_abstraction_test_outputs.h5"), key="timestep")
         output_df.to_csv(pathlib.Path(
-            "outputs/agri_reservoir_abstraction_test.json_output.csv"))
+            "outputs/agri_reservoir_abstraction_test.csv"))
 
 
 if __name__ == "__main__":
-    print('Running test model with agricultural reservoir abstraction')
+    print('Running test model with agricultural reservoir abstraction with outflow via a weir')
     test_agri_reservoir_abstraction_model(save=True)
     print('Model run finished')
