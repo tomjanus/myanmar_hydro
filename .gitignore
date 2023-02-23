@@ -136,3 +136,11 @@ model_inputs/Sittaung
 # Linear program debug/error reports
 *.lp
 *.mps
+
+under_development/
+.vscode/
+/outputs/
+/models/pywr/temp/
+/bin_data/
+
+tests/pywr_component_tests/outputs/*.csv
