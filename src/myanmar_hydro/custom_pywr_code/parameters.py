@@ -1,5 +1,6 @@
 """ """
 from typing import Dict
+import os
 import numpy as np
 import json
 from pywr.parameters import (
@@ -332,7 +333,10 @@ class IrrigationWaterRequirementParameter(Parameter):
             'et_parameter'))
         cwf_parameter = load_parameter(model, data.pop(
             'crop_water_factor_parameter'))
-        crop_db = load_json(data.pop("crop_db_url"))
+        crop_db_url = data.pop("crop_db_url")
+        if not os.path.isabs(crop_db_url) and model.path is not None:
+            crop_db_url = os.path.join(model.path, crop_db_url)
+        crop_db = load_json(crop_db_url)
         return cls(
             model, rainfall_parameter, et_parameter, cwf_parameter,
             crop_db, **data)
