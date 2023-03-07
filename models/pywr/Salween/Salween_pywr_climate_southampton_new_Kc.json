@@ -234,6 +234,18 @@
             "efficiency": 0.85,
             "energy_unit_conversion": 1.15741e-11,
             "flow_unit_conversion": 1000000
+        },
+        "__Moe Byal_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Moe Byal_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Ngwe Taung_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Ngwe Taung_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
         }
     },
     "parameters": {
@@ -413,54 +425,178 @@
             "key": "__catchment_Ywathit__:flow"
         },
         "__Moe Byal_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Moe Byal_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Moe Byal_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 7251.0099,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "2": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "3": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "4": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "5": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "6": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "7": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "8": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "9": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "10": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "11": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "12": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Ywathit__:rain",
+            "et_parameter": "__Ywathit__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.941,
+                    0.958,
+                    1.0548,
+                    1.0491,
+                    0.941,
+                    0.892,
+                    1.0187,
+                    0.9867,
+                    0.796,
+                    0.958,
+                    1.0548,
+                    1.0491
+                ]
+            }
         },
         "__Ngwe Taung_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Ngwe Taung_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Ngwe Taung_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 2545.9677,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "2": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "3": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "4": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "5": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "6": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "7": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "8": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "9": {
+                    "MONSOON_RICE": 0.68,
+                    "SESAME": 0.16,
+                    "MAIZE": 0.16
+                },
+                "10": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "11": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                },
+                "12": {
+                    "SUMMER_RICE": 0.72,
+                    "SMALL_VEG": 0.18,
+                    "SOYBEAN": 0.1
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Ywathit__:rain",
+            "et_parameter": "__Ywathit__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.941,
+                    0.958,
+                    1.0548,
+                    1.0491,
+                    0.941,
+                    0.892,
+                    1.0187,
+                    0.9867,
+                    0.796,
+                    0.958,
+                    1.0548,
+                    1.0491
+                ]
+            }
         },
         "__Baluchaung (Upper)__:level": {
             "type": "interpolatedvolume",
@@ -1838,6 +1974,68 @@
                 0
             ],
             "type": "ControlCurveInterpolatedParameter"
+        },
+        "Moe Byal_Irrigation_Reservoir_Overflow:Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Moe Byal_Irrigation_Reservoir",
+            "control_curves": [
+                0.3,
+                0.1
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Moe Byal_Irrigation_Reservoir_Overflow:MaxFlow": {
+            "type": "constant",
+            "value": 120.2
+        },
+        "Moe Byal_Irrigation_Reservoir_Overflow:Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Moe Byal_Irrigation_Reservoir_Overflow:Restriction",
+                "Moe Byal_Irrigation_Reservoir_Overflow:MaxFlow"
+            ]
+        },
+        "Moe Byal_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Moe Byal_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.0,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Moe Byal_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Moe Byal_Irrigation_Abstraction_Restriction",
+                "__Moe Byal_Irrigation__"
+            ]
+        },
+        "Ngwe Taung_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Ngwe Taung_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.271686269,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Ngwe Taung_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Ngwe Taung_Irrigation_Abstraction_Restriction",
+                "__Ngwe Taung_Irrigation__"
+            ]
         }
     },
     "nodes": [
@@ -2929,7 +3127,8 @@
                     97.1943,
                     19.8163
                 ]
-            }
+            },
+            "max_flow": "Moe Byal_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Moe Byal_Irrigation_Merge",
@@ -2942,34 +3141,12 @@
             }
         },
         {
-            "name": "Moe Byal_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.9858,
-                    19.716
-                ]
-            },
-            "flow": "__Moe Byal_Irrigation_return__",
-            "comment": "Irrigation return"
-        },
-        {
             "name": "Moe Byal_Irrigation_Rivergauge",
             "type": "rivergauge",
             "position": {
                 "geographic": [
                     97.11,
                     19.7336
-                ]
-            }
-        },
-        {
-            "name": "Moe Byal_Irrigation_Split",
-            "type": "link",
-            "position": {
-                "geographic": [
-                    97.0868,
-                    19.7929
                 ]
             }
         },
@@ -3171,7 +3348,8 @@
                     97.1865,
                     19.6048
                 ]
-            }
+            },
+            "max_flow": "Ngwe Taung_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Ngwe Taung_Irrigation_Merge",
@@ -3182,18 +3360,6 @@
                     19.6713
                 ]
             }
-        },
-        {
-            "name": "Ngwe Taung_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    97.2718,
-                    19.7448
-                ]
-            },
-            "flow": "__Ngwe Taung_Irrigation_return__",
-            "comment": "Irrigation return"
         },
         {
             "name": "Ngwe Taung_Irrigation_Rivergauge",
@@ -3642,6 +3808,88 @@
                     19.18363734126686
                 ]
             }
+        },
+        {
+            "name": "Moe Byal_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.9858,
+                    19.716
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Moe Byal_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Moe Byal_Irrigation",
+                "Moe Byal_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    97.2718,
+                    19.7448
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Ngwe Taung_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Ngwe Taung_Irrigation",
+                "Ngwe Taung_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Moe Byal_Irrigation_Reservoir",
+            "type": "storage",
+            "initial_volume": 826.9,
+            "min_volume": 0,
+            "max_volume": 826.9,
+            "position": {
+                "geographic": [
+                    97.0868,
+                    19.7929
+                ]
+            }
+        },
+        {
+            "name": "Moe Byal_Irrigation_Reservoir_Overflow",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.11236898922188,
+                    19.76871510202273
+                ]
+            },
+            "cost": 1,
+            "max_flow": "Moe Byal_Irrigation_Reservoir_Overflow:Flow"
+        },
+        {
+            "name": "Moe Byal_Irrigation_Reservoir_Spill",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    97.08443101077812,
+                    19.75778489797727
+                ]
+            },
+            "cost": 10
         }
     ],
     "edges": [
@@ -3663,7 +3911,7 @@
         ],
         [
             "link_70",
-            "Moe Byal_Irrigation_Split"
+            "Moe Byal_Irrigation_Reservoir"
         ],
         [
             "Baluchaung Confluence",
@@ -3727,7 +3975,7 @@
         ],
         [
             "catchment_Moe Byal_Irrigation",
-            "Moe Byal_Irrigation_Split"
+            "Moe Byal_Irrigation_Reservoir"
         ],
         [
             "catchment_Ngwe Taung_Irrigation",
@@ -3962,12 +4210,8 @@
             "Mong Ton"
         ],
         [
-            "Moe Byal_Irrigation_Split",
+            "Moe Byal_Irrigation_Reservoir",
             "Moe Byal_Irrigation_Abstraction"
-        ],
-        [
-            "Moe Byal_Irrigation_Split",
-            "Moe Byal_Irrigation_Rivergauge"
         ],
         [
             "link_19",
@@ -4376,6 +4620,22 @@
         [
             "Ywathit",
             "Ywathit_evaporation"
+        ],
+        [
+            "Moe Byal_Irrigation_Reservoir",
+            "Moe Byal_Irrigation_Reservoir_Spill"
+        ],
+        [
+            "Moe Byal_Irrigation_Reservoir",
+            "Moe Byal_Irrigation_Reservoir_Overflow"
+        ],
+        [
+            "Moe Byal_Irrigation_Reservoir_Spill",
+            "Moe Byal_Irrigation_Rivergauge"
+        ],
+        [
+            "Moe Byal_Irrigation_Reservoir_Overflow",
+            "Moe Byal_Irrigation_Rivergauge"
         ]
     ]
 }

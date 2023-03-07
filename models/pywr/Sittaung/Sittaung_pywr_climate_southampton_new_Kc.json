@@ -364,6 +364,60 @@
             "efficiency": 0.85,
             "energy_unit_conversion": 1.15741e-11,
             "flow_unit_conversion": 1000000.0
+        },
+        "__Baingda_Kawliya_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Baingda_Kawliya_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Chaungmange_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Chaungmange_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Madam_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Madam_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Ngalaik_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Ngalaik_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Ngamoeyeik_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Ngamoeyeik_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Pathi_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Pathi_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Sinthe_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Sinthe_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Swa_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Swa_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
+        },
+        "__Yezin_Irrigation_Rivergauge__:rolling_mean": {
+            "type": "RollingMeanFlowNodeRecorder",
+            "node": "Yezin_Irrigation_Rivergauge",
+            "timesteps": 3,
+            "is_constraint": false
         }
     },
     "parameters": {
@@ -753,354 +807,1062 @@
             "key": "__catchment_Zaungtu__:flow"
         },
         "__Baingda_Kawliya_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Baingda_Kawliya_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Baingda_Kawliya_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 12725.7915,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Shwegyin__:rain",
+            "et_parameter": "__Shwegyin__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Chaungmange_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Chaungmange_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Chaungmange_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 2921.5293,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "2": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "3": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "4": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "5": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "6": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "7": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "8": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "9": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "10": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "11": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "12": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Paung Laung (Lower)__:rain",
+            "et_parameter": "__Paung Laung (Lower)__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.8285,
+                    0.938,
+                    1.046,
+                    1.0095,
+                    0.8285,
+                    0.755,
+                    0.9667,
+                    0.9292,
+                    0.6425,
+                    0.938,
+                    1.046,
+                    1.0095
+                ]
+            }
         },
         "__Kabaung_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Kabaung_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Kabaung_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 54000.0,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Kabaung__:rain",
+            "et_parameter": "__Kabaung__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__KunChaung_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__KunChaung_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__KunChaung_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 14164.5,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Kun Chaung__:rain",
+            "et_parameter": "__Kun Chaung__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Madam_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Madam_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Madam_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 3237.6,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "2": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "3": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "4": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "5": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "6": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "7": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "8": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "9": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "10": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "11": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "12": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Paung Laung (Lower)__:rain",
+            "et_parameter": "__Paung Laung (Lower)__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.8285,
+                    0.938,
+                    1.046,
+                    1.0095,
+                    0.8285,
+                    0.755,
+                    0.9667,
+                    0.9292,
+                    0.6425,
+                    0.938,
+                    1.046,
+                    1.0095
+                ]
+            }
         },
         "__Ngalaik_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Ngalaik_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Ngalaik_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 7197.1848,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "2": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "3": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "4": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "5": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "6": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "7": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "8": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "9": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "10": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "11": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "12": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Paung Laung (Lower)__:rain",
+            "et_parameter": "__Paung Laung (Lower)__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.9025,
+                    0.98,
+                    1.0599,
+                    1.034,
+                    0.9025,
+                    0.745,
+                    0.964,
+                    0.9248,
+                    0.6275,
+                    0.98,
+                    1.0599,
+                    1.034
+                ]
+            }
         },
         "__Ngamoeyeik_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Ngamoeyeik_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Ngamoeyeik_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 14310.0,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "SUMMER_RICE": 0.72,
+                    "BEAN": 0.28
+                },
+                "7": {
+                    "SUMMER_RICE": 0.72,
+                    "BEAN": 0.28
+                },
+                "8": {
+                    "SUMMER_RICE": 0.72,
+                    "BEAN": 0.28
+                },
+                "9": {
+                    "SUMMER_RICE": 0.72,
+                    "BEAN": 0.28
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Zaungtu__:rain",
+            "et_parameter": "__Zaungtu__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.932,
+                    1.0395,
+                    1.0528,
+                    0.972,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Pathi_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Pathi_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Pathi_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 611.5017,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Thauk Ye Khat 2__:rain",
+            "et_parameter": "__Thauk Ye Khat 2__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Paung Laung (Lower)_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Paung Laung (Lower)_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Paung Laung (Lower)_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 14164.5,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "2": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "3": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "4": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "5": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "6": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "7": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "8": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "9": {
+                    "SESAME": 0.45,
+                    "MONSOON_RICE": 0.35,
+                    "BEAN": 0.2
+                },
+                "10": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "11": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                },
+                "12": {
+                    "SUMMER_RICE": 0.65,
+                    "SESAME": 0.22,
+                    "SMALL_VEG": 0.13
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Paung Laung (Lower)__:rain",
+            "et_parameter": "__Paung Laung (Lower)__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.8285,
+                    0.938,
+                    1.046,
+                    1.0095,
+                    0.8285,
+                    0.755,
+                    0.9667,
+                    0.9292,
+                    0.6425,
+                    0.938,
+                    1.046,
+                    1.0095
+                ]
+            }
         },
         "__Phyu Chaung_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Phyu Chaung_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Phyu Chaung_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 59000.0,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Phyu Chaung__:rain",
+            "et_parameter": "__Phyu Chaung__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Sinthe_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Sinthe_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Sinthe_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 4718.3973,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "2": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "3": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "4": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "5": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "6": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "7": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "8": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "9": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "10": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "11": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "12": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Paung Laung (Lower)__:rain",
+            "et_parameter": "__Paung Laung (Lower)__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.9025,
+                    0.98,
+                    1.0599,
+                    1.034,
+                    0.9025,
+                    0.745,
+                    0.964,
+                    0.9248,
+                    0.6275,
+                    0.98,
+                    1.0599,
+                    1.034
+                ]
+            }
         },
         "__Swa_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Swa_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Swa_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 9358.2828,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Kabaung__:rain",
+            "et_parameter": "__Kabaung__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Yenwe_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Yenwe_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Yenwe_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 47956.95,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 1.0
+                },
+                "2": {
+                    "SUMMER_RICE": 1.0
+                },
+                "3": {
+                    "SUMMER_RICE": 1.0
+                },
+                "4": {
+                    "SUMMER_RICE": 1.0
+                },
+                "5": {
+                    "SUMMER_RICE": 1.0
+                },
+                "6": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "7": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "8": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "9": {
+                    "MONSOON_RICE": 0.6,
+                    "BEAN": 0.4
+                },
+                "10": {
+                    "SUMMER_RICE": 1.0
+                },
+                "11": {
+                    "SUMMER_RICE": 1.0
+                },
+                "12": {
+                    "SUMMER_RICE": 1.0
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Shwegyin__:rain",
+            "et_parameter": "__Shwegyin__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    1.0,
+                    1.1,
+                    1.1067,
+                    1.0733,
+                    1.0,
+                    0.86,
+                    0.9867,
+                    1.02,
+                    0.96,
+                    1.1,
+                    1.1067,
+                    1.0733
+                ]
+            }
         },
         "__Yezin_Irrigation__": {
-            "type": "monthlyprofile",
-            "values": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-            ]
-        },
-        "__Yezin_Irrigation_return__": {
-            "type": "aggregated",
-            "agg_func": "product",
-            "parameters": [
-                0.2,
-                "__Yezin_Irrigation__"
-            ]
+            "type": "IrrigationWaterRequirement",
+            "area": 3618.4227,
+            "reference_et": 1.0,
+            "crop_composition": {
+                "1": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "2": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "3": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "4": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "5": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "6": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "7": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "8": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "9": {
+                    "SESAME": 0.47,
+                    "MONSOON_RICE": 0.33,
+                    "BEAN": 0.2
+                },
+                "10": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "11": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                },
+                "12": {
+                    "SUMMER_RICE": 0.73,
+                    "SMALL_VEG": 0.15,
+                    "SESAME": 0.12
+                }
+            },
+            "crop_db_url": "../../../model_inputs/crop_parameters.json",
+            "rainfall_parameter": "__Paung Laung (Lower)__:rain",
+            "et_parameter": "__Paung Laung (Lower)__:evaporation",
+            "crop_water_factor_parameter": {
+                "type": "monthlyprofile",
+                "values": [
+                    0.9025,
+                    0.98,
+                    1.0599,
+                    1.034,
+                    0.9025,
+                    0.745,
+                    0.964,
+                    0.9248,
+                    0.6275,
+                    0.98,
+                    1.0599,
+                    1.034
+                ]
+            }
         },
         "__Bawgata__:level": {
             "type": "interpolatedvolume",
@@ -3416,6 +4178,408 @@
                 0.0
             ],
             "type": "ControlCurveInterpolatedParameter"
+        },
+        "Baingda_Kawliya_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Baingda_Kawliya_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 7.635635655,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Baingda_Kawliya_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Baingda_Kawliya_Irrigation_Abstraction_Restriction",
+                "__Baingda_Kawliya_Irrigation__"
+            ]
+        },
+        "Chaungmange_Irrigation_Reservoir_Overflow:Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Chaungmange_Irrigation_Reservoir",
+            "control_curves": [
+                0.3,
+                0.1
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Chaungmange_Irrigation_Reservoir_Overflow:MaxFlow": {
+            "type": "constant",
+            "value": 10.0
+        },
+        "Chaungmange_Irrigation_Reservoir_Overflow:Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Chaungmange_Irrigation_Reservoir_Overflow:Restriction",
+                "Chaungmange_Irrigation_Reservoir_Overflow:MaxFlow"
+            ]
+        },
+        "Chaungmange_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Chaungmange_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.867715248,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Chaungmange_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Chaungmange_Irrigation_Abstraction_Restriction",
+                "__Chaungmange_Irrigation__"
+            ]
+        },
+        "Kabaung_Irrigation_Abstraction_Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Kabaung",
+            "control_curves": [
+                0.5,
+                0.3
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Kabaung_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Kabaung_Irrigation_Abstraction_Restriction",
+                "__Kabaung_Irrigation__"
+            ]
+        },
+        "KunChaung_Irrigation_Abstraction_Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Kun Chaung",
+            "control_curves": [
+                0.5,
+                0.3
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "KunChaung_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "KunChaung_Irrigation_Abstraction_Restriction",
+                "__KunChaung_Irrigation__"
+            ]
+        },
+        "Madam_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Madam_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.064668502,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Madam_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Madam_Irrigation_Abstraction_Restriction",
+                "__Madam_Irrigation__"
+            ]
+        },
+        "Ngalaik_Irrigation_Reservoir_Overflow:Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Ngalaik_Irrigation_Reservoir",
+            "control_curves": [
+                0.3,
+                0.1
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Ngalaik_Irrigation_Reservoir_Overflow:MaxFlow": {
+            "type": "constant",
+            "value": 5.95
+        },
+        "Ngalaik_Irrigation_Reservoir_Overflow:Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Ngalaik_Irrigation_Reservoir_Overflow:Restriction",
+                "Ngalaik_Irrigation_Reservoir_Overflow:MaxFlow"
+            ]
+        },
+        "Ngalaik_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Ngalaik_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.0,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Ngalaik_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Ngalaik_Irrigation_Abstraction_Restriction",
+                "__Ngalaik_Irrigation__"
+            ]
+        },
+        "Ngamoeyeik_Irrigation_Reservoir_Overflow:Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Ngamoeyeik_Irrigation_Reservoir",
+            "control_curves": [
+                0.3,
+                0.1
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Ngamoeyeik_Irrigation_Reservoir_Overflow:MaxFlow": {
+            "type": "constant",
+            "value": 28.8
+        },
+        "Ngamoeyeik_Irrigation_Reservoir_Overflow:Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Ngamoeyeik_Irrigation_Reservoir_Overflow:Restriction",
+                "Ngamoeyeik_Irrigation_Reservoir_Overflow:MaxFlow"
+            ]
+        },
+        "Ngamoeyeik_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Ngamoeyeik_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 2.950947318,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Ngamoeyeik_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Ngamoeyeik_Irrigation_Abstraction_Restriction",
+                "__Ngamoeyeik_Irrigation__"
+            ]
+        },
+        "Pathi_Irrigation_Abstration_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Pathi_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 1.835937039,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Pathi_Irrigation_Abstration_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Pathi_Irrigation_Abstration_Restriction",
+                "__Pathi_Irrigation__"
+            ]
+        },
+        "Paung Laung (Lower)_Irrigation_Abstraction_Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Paung Laung (Lower)",
+            "control_curves": [
+                0.5,
+                0.3
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Paung Laung (Lower)_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Paung Laung (Lower)_Irrigation_Abstraction_Restriction",
+                "__Paung Laung (Lower)_Irrigation__"
+            ]
+        },
+        "Phyu Chaung_Irrigation_Abstraction_Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Phyu Chaung",
+            "control_curves": [
+                0.5,
+                0.3
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Phyu Chaung_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Phyu Chaung_Irrigation_Abstraction_Restriction",
+                "__Phyu Chaung_Irrigation__"
+            ]
+        },
+        "Sinthe_Irrigation_Reservoir_Overflow:Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Sinthe_Irrigation_Reservoir",
+            "control_curves": [
+                0.3,
+                0.1
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Sinthe_Irrigation_Reservoir_Overflow:MaxFlow": {
+            "type": "constant",
+            "value": 14.7
+        },
+        "Sinthe_Irrigation_Reservoir_Overflow:Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Sinthe_Irrigation_Reservoir_Overflow:Restriction",
+                "Sinthe_Irrigation_Reservoir_Overflow:MaxFlow"
+            ]
+        },
+        "Sinthe_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Sinthe_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.0021383954,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Sinthe_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Sinthe_Irrigation_Abstraction_Restriction",
+                "__Sinthe_Irrigation__"
+            ]
+        },
+        "Swa_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Swa_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.0443656966,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Swa_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Swa_Irrigation_Abstraction_Restriction",
+                "__Swa_Irrigation__"
+            ]
+        },
+        "Yenwe_Irrigation_Abstraction_Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Yenwe",
+            "control_curves": [
+                0.5,
+                0.3
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Yenwe_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Yenwe_Irrigation_Abstraction_Restriction",
+                "__Yenwe_Irrigation__"
+            ]
+        },
+        "Yezin_Irrigation_Reservoir_Overflow:Restriction": {
+            "type": "ControlCurveInterpolatedParameter",
+            "storage_node": "Yezin_Irrigation_Reservoir",
+            "control_curves": [
+                0.3,
+                0.1
+            ],
+            "values": [
+                1.0,
+                1.0,
+                0.7,
+                0.0
+            ]
+        },
+        "Yezin_Irrigation_Reservoir_Overflow:MaxFlow": {
+            "type": "constant",
+            "value": 1.95
+        },
+        "Yezin_Irrigation_Reservoir_Overflow:Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Yezin_Irrigation_Reservoir_Overflow:Restriction",
+                "Yezin_Irrigation_Reservoir_Overflow:MaxFlow"
+            ]
+        },
+        "Yezin_Irrigation_Abstraction_Restriction": {
+            "type": "RecorderThreshold",
+            "recorder": "__Yezin_Irrigation_Rivergauge__:rolling_mean",
+            "threshold": 0.0024844285,
+            "predicate": "GT",
+            "values": [
+                0,
+                1
+            ]
+        },
+        "Yezin_Irrigation_Abstraction_Flow": {
+            "type": "aggregatedparameter",
+            "agg_func": "product",
+            "parameters": [
+                "Yezin_Irrigation_Abstraction_Restriction",
+                "__Yezin_Irrigation__"
+            ]
         }
     },
     "nodes": [
@@ -3439,7 +4603,8 @@
                     96.8146,
                     17.6587
                 ]
-            }
+            },
+            "max_flow": "Baingda_Kawliya_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Baingda_Kawliya_Irrigation_Merge",
@@ -3450,18 +4615,6 @@
                     17.5219
                 ]
             }
-        },
-        {
-            "name": "Baingda_Kawliya_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.9402,
-                    17.6158
-                ]
-            },
-            "flow": "__Baingda_Kawliya_Irrigation_return__",
-            "comment": "Irrigation return"
         },
         {
             "name": "Baingda_Kawliya_Irrigation_Rivergauge",
@@ -4137,7 +5290,8 @@
                     95.9156,
                     19.6554
                 ]
-            }
+            },
+            "max_flow": "Chaungmange_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Chaungmange_Irrigation_Merge",
@@ -4150,34 +5304,12 @@
             }
         },
         {
-            "name": "Chaungmange_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.053,
-                    19.6521
-                ]
-            },
-            "flow": "__Chaungmange_Irrigation_return__",
-            "comment": "Irrigation return"
-        },
-        {
             "name": "Chaungmange_Irrigation_Rivergauge",
             "type": "rivergauge",
             "position": {
                 "geographic": [
                     95.9967,
                     19.6296
-                ]
-            }
-        },
-        {
-            "name": "Chaungmange_Irrigation_Split",
-            "type": "link",
-            "position": {
-                "geographic": [
-                    95.9426,
-                    19.6646
                 ]
             }
         },
@@ -4400,14 +5532,15 @@
             }
         },
         {
-            "name": "Kabaung_Abstraction",
+            "name": "Kabaung_Irrigation_Abstraction",
             "type": "link",
             "position": {
                 "geographic": [
                     96.1928,
                     18.923
                 ]
-            }
+            },
+            "max_flow": "Kabaung_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Kabaung_Irrigation",
@@ -4420,18 +5553,6 @@
                     18.9567
                 ]
             }
-        },
-        {
-            "name": "Kabaung_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.2932,
-                    18.9533
-                ]
-            },
-            "flow": "__Kabaung_Irrigation_return__",
-            "comment": "Irrigation return"
         },
         {
             "name": "Keng Tong",
@@ -4496,19 +5617,8 @@
                     96.3411,
                     18.3896
                 ]
-            }
-        },
-        {
-            "name": "KunChaung_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.4808,
-                    18.4123
-                ]
             },
-            "flow": "__KunChaung_Irrigation_return__",
-            "comment": "Irrigation return"
+            "max_flow": "KunChaung_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Kyein Ta Li",
@@ -5405,7 +6515,8 @@
                     95.8877,
                     19.4741
                 ]
-            }
+            },
+            "max_flow": "Madam_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Madam_Irrigation_Merge",
@@ -5416,18 +6527,6 @@
                     19.5849
                 ]
             }
-        },
-        {
-            "name": "Madam_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    95.8774,
-                    19.576
-                ]
-            },
-            "flow": "__Madam_Irrigation_return__",
-            "comment": "Irrigation return"
         },
         {
             "name": "Madam_Irrigation_Rivergauge",
@@ -5600,7 +6699,8 @@
                     95.9837,
                     19.8363
                 ]
-            }
+            },
+            "max_flow": "Ngalaik_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Ngalaik_Irrigation_Merge",
@@ -5613,34 +6713,12 @@
             }
         },
         {
-            "name": "Ngalaik_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.0721,
-                    19.8929
-                ]
-            },
-            "flow": "__Ngalaik_Irrigation_return__",
-            "comment": "Irrigation return"
-        },
-        {
             "name": "Ngalaik_Irrigation_Rivergauge",
             "type": "rivergauge",
             "position": {
                 "geographic": [
                     96.0357,
                     19.8448
-                ]
-            }
-        },
-        {
-            "name": "Ngalaik_Irrigation_Split",
-            "type": "link",
-            "position": {
-                "geographic": [
-                    96.0045,
-                    19.856
                 ]
             }
         },
@@ -5663,7 +6741,8 @@
                     96.1262,
                     17.4025
                 ]
-            }
+            },
+            "max_flow": "Ngamoeyeik_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Ngamoeyeik_Irrigation_Merge",
@@ -5676,34 +6755,12 @@
             }
         },
         {
-            "name": "Ngamoeyeik_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.1546,
-                    17.1547
-                ]
-            },
-            "flow": "__Ngamoeyeik_Irrigation_return__",
-            "comment": "Irrigation return"
-        },
-        {
             "name": "Ngamoeyeik_Irrigation_Rivergauge",
             "type": "rivergauge",
             "position": {
                 "geographic": [
                     96.1938,
                     17.2481
-                ]
-            }
-        },
-        {
-            "name": "Ngamoeyeik_Irrigation_Split",
-            "type": "link",
-            "position": {
-                "geographic": [
-                    96.1544,
-                    17.343
                 ]
             }
         },
@@ -5858,7 +6915,8 @@
                     96.5094,
                     18.9818
                 ]
-            }
+            },
+            "max_flow": "Pathi_Irrigation_Abstration_Flow"
         },
         {
             "name": "Pathi_Irrigation_Merge",
@@ -5869,18 +6927,6 @@
                     18.9339
                 ]
             }
-        },
-        {
-            "name": "Pathi_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.5031,
-                    18.9474
-                ]
-            },
-            "flow": "__Pathi_Irrigation_return__",
-            "comment": "Irrigation return"
         },
         {
             "name": "Pathi_Irrigation_Rivergauge",
@@ -5936,19 +6982,8 @@
                     96.3306,
                     19.8012
                 ]
-            }
-        },
-        {
-            "name": "Paung Laung (Lower)_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.3,
-                    19.74
-                ]
             },
-            "flow": "__Paung Laung (Lower)_Irrigation_return__",
-            "comment": "Irrigation return"
+            "max_flow": "Paung Laung (Lower)_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Paung Laung (Middle)",
@@ -6014,19 +7049,8 @@
                     96.3147,
                     18.494
                 ]
-            }
-        },
-        {
-            "name": "Phyu Chaung_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.3969,
-                    18.5723
-                ]
             },
-            "flow": "__Phyu Chaung_Irrigation_return__",
-            "comment": "Irrigation return"
+            "max_flow": "Phyu Chaung_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Saing_Din",
@@ -6093,7 +7117,8 @@
                     96.0926,
                     20.1196
                 ]
-            }
+            },
+            "max_flow": "Sinthe_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Sinthe_Irrigation_Merge",
@@ -6106,34 +7131,12 @@
             }
         },
         {
-            "name": "Sinthe_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.2745,
-                    20.1865
-                ]
-            },
-            "flow": "__Sinthe_Irrigation_return__",
-            "comment": "Irrigation return"
-        },
-        {
             "name": "Sinthe_Irrigation_Rivergauge",
             "type": "rivergauge",
             "position": {
                 "geographic": [
                     96.188,
                     20.1325
-                ]
-            }
-        },
-        {
-            "name": "Sinthe_Irrigation_Split",
-            "type": "link",
-            "position": {
-                "geographic": [
-                    96.1382,
-                    20.1723
                 ]
             }
         },
@@ -6546,7 +7549,8 @@
                     96.224,
                     19.1623
                 ]
-            }
+            },
+            "max_flow": "Swa_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Swa_Irrigation_Merge",
@@ -6567,18 +7571,6 @@
                     19.2832
                 ]
             }
-        },
-        {
-            "name": "Swa_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.2035,
-                    19.3215
-                ]
-            },
-            "flow": "__Swa_Irrigation_return__",
-            "comment": "Irrigation return"
         },
         {
             "name": "Swa_Irrigation_Rivergauge",
@@ -7147,19 +8139,8 @@
                     96.4783,
                     18.1269
                 ]
-            }
-        },
-        {
-            "name": "Yenwe_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.7012,
-                    17.8367
-                ]
             },
-            "flow": "__Yenwe_Irrigation_return__",
-            "comment": "Irrigation return"
+            "max_flow": "Yenwe_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Yezin_Irrigation",
@@ -7181,7 +8162,8 @@
                     96.2922,
                     19.8539
                 ]
-            }
+            },
+            "max_flow": "Yezin_Irrigation_Abstraction_Flow"
         },
         {
             "name": "Yezin_Irrigation_Merge",
@@ -7194,34 +8176,12 @@
             }
         },
         {
-            "name": "Yezin_Irrigation_return",
-            "type": "catchment",
-            "position": {
-                "geographic": [
-                    96.2904,
-                    19.8057
-                ]
-            },
-            "flow": "__Yezin_Irrigation_return__",
-            "comment": "Irrigation return"
-        },
-        {
             "name": "Yezin_Irrigation_Rivergauge",
             "type": "rivergauge",
             "position": {
                 "geographic": [
                     96.2668,
                     19.8154
-                ]
-            }
-        },
-        {
-            "name": "Yezin_Irrigation_Split",
-            "type": "link",
-            "position": {
-                "geographic": [
-                    96.2735,
-                    19.845
                 ]
             }
         },
@@ -7575,6 +8535,508 @@
                     17.7134236824465
                 ]
             }
+        },
+        {
+            "name": "Baingda_Kawliya_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.9402,
+                    17.6158
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Baingda_Kawliya_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Baingda_Kawliya_Irrigation",
+                "Baingda_Kawliya_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Chaungmange_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.053,
+                    19.6521
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Chaungmange_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Chaungmange_Irrigation",
+                "Chaungmange_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Kabaung_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.2932,
+                    18.9533
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Kabaung_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Kabaung_Irrigation",
+                "Kabaung_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "KunChaung_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.4808,
+                    18.4123
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "KunChaung_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "KunChaung_Irrigation",
+                "KunChaung_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Madam_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    95.8774,
+                    19.576
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Madam_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Madam_Irrigation",
+                "Madam_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Ngalaik_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.0721,
+                    19.8929
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Ngalaik_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Ngalaik_Irrigation",
+                "Ngalaik_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Ngamoeyeik_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.1546,
+                    17.1547
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Ngamoeyeik_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Ngamoeyeik_Irrigation",
+                "Ngamoeyeik_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Pathi_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.5031,
+                    18.9474
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Pathi_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Pathi_Irrigation",
+                "Pathi_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Paung Laung (Lower)_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.3,
+                    19.74
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Paung Laung (Lower)_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Paung Laung (Lower)_Irrigation",
+                "Paung Laung (Lower)_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Phyu Chaung_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.3969,
+                    18.5723
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Phyu Chaung_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Phyu Chaung_Irrigation",
+                "Phyu Chaung_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Sinthe_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.2745,
+                    20.1865
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Sinthe_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Sinthe_Irrigation",
+                "Sinthe_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Swa_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.2035,
+                    19.3215
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Swa_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Swa_Irrigation",
+                "Swa_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Yenwe_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.7012,
+                    17.8367
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Yenwe_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Yenwe_Irrigation",
+                "Yenwe_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Yezin_Irrigation_return",
+            "type": "input",
+            "position": {
+                "geographic": [
+                    96.2904,
+                    19.8057
+                ]
+            },
+            "comment": "Irrigation return"
+        },
+        {
+            "name": "Yezin_Irrigation_return__agg",
+            "type": "aggregatednode",
+            "nodes": [
+                "Yezin_Irrigation",
+                "Yezin_Irrigation_return"
+            ],
+            "factors": [
+                1,
+                0.2
+            ]
+        },
+        {
+            "name": "Sinthe_Irrigation_Reservoir",
+            "type": "storage",
+            "initial_volume": 66.3,
+            "min_volume": 0,
+            "max_volume": 66.3,
+            "position": {
+                "geographic": [
+                    96.1382,
+                    20.1723
+                ]
+            }
+        },
+        {
+            "name": "Sinthe_Irrigation_Reservoir_Overflow",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.17246468572003,
+                    20.1641176218306
+                ]
+            },
+            "cost": 1,
+            "max_flow": "Sinthe_Irrigation_Reservoir_Overflow:Flow"
+        },
+        {
+            "name": "Sinthe_Irrigation_Reservoir_Spill",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.15373531427997,
+                    20.1406823781694
+                ]
+            },
+            "cost": 10
+        },
+        {
+            "name": "Ngalaik_Irrigation_Reservoir",
+            "type": "storage",
+            "initial_volume": 48.69,
+            "min_volume": 0,
+            "max_volume": 48.69,
+            "position": {
+                "geographic": [
+                    96.0045,
+                    19.856
+                ]
+            }
+        },
+        {
+            "name": "Ngalaik_Irrigation_Reservoir_Overflow",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.0251679713041,
+                    19.864517920061427
+                ]
+            },
+            "cost": 1,
+            "max_flow": "Ngalaik_Irrigation_Reservoir_Overflow:Flow"
+        },
+        {
+            "name": "Ngalaik_Irrigation_Reservoir_Spill",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.0150320286959,
+                    19.836282079938574
+                ]
+            },
+            "cost": 10
+        },
+        {
+            "name": "Yezin_Irrigation_Reservoir",
+            "type": "storage",
+            "initial_volume": 19.3,
+            "min_volume": 0,
+            "max_volume": 19.3,
+            "position": {
+                "geographic": [
+                    96.2735,
+                    19.845
+                ]
+            }
+        },
+        {
+            "name": "Yezin_Irrigation_Reservoir_Overflow",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.28477990030568,
+                    19.826888502295674
+                ]
+            },
+            "cost": 1,
+            "max_flow": "Yezin_Irrigation_Reservoir_Overflow:Flow"
+        },
+        {
+            "name": "Yezin_Irrigation_Reservoir_Spill",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.25552009969432,
+                    19.833511497704322
+                ]
+            },
+            "cost": 10
+        },
+        {
+            "name": "Chaungmange_Irrigation_Reservoir",
+            "type": "storage",
+            "initial_volume": 41,
+            "min_volume": 0,
+            "max_volume": 41,
+            "position": {
+                "geographic": [
+                    95.9426,
+                    19.6646
+                ]
+            }
+        },
+        {
+            "name": "Chaungmange_Irrigation_Reservoir_Overflow",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    95.97779780390336,
+                    19.65969417689063
+                ]
+            },
+            "cost": 1,
+            "max_flow": "Chaungmange_Irrigation_Reservoir_Overflow:Flow"
+        },
+        {
+            "name": "Chaungmange_Irrigation_Reservoir_Spill",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    95.96150219609665,
+                    19.634505823109375
+                ]
+            },
+            "cost": 10
+        },
+        {
+            "name": "Ngamoeyeik_Irrigation_Reservoir",
+            "type": "storage",
+            "initial_volume": 222,
+            "min_volume": 0,
+            "max_volume": 222,
+            "position": {
+                "geographic": [
+                    96.1544,
+                    17.343
+                ]
+            }
+        },
+        {
+            "name": "Ngamoeyeik_Irrigation_Reservoir_Overflow",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.1879534848136,
+                    17.30130160486466
+                ]
+            },
+            "cost": 1,
+            "max_flow": "Ngamoeyeik_Irrigation_Reservoir_Overflow:Flow"
+        },
+        {
+            "name": "Ngamoeyeik_Irrigation_Reservoir_Spill",
+            "type": "link",
+            "position": {
+                "geographic": [
+                    96.16024651518639,
+                    17.28979839513534
+                ]
+            },
+            "cost": 10
         }
     ],
     "edges": [
@@ -7648,7 +9110,7 @@
         ],
         [
             "catchment_Chaungmange_Irrigation",
-            "Chaungmange_Irrigation_Split"
+            "Chaungmange_Irrigation_Reservoir"
         ],
         [
             "catchment_Glohong Kra",
@@ -7724,11 +9186,11 @@
         ],
         [
             "catchment_Ngalaik_Irrigation",
-            "Ngalaik_Irrigation_Split"
+            "Ngalaik_Irrigation_Reservoir"
         ],
         [
             "catchment_Ngamoeyeik_irrigation",
-            "Ngamoeyeik_Irrigation_Split"
+            "Ngamoeyeik_Irrigation_Reservoir"
         ],
         [
             "catchment_output_Rakhine_1",
@@ -7780,7 +9242,7 @@
         ],
         [
             "catchment_Sinthe_Irrigation",
-            "Sinthe_Irrigation_Split"
+            "Sinthe_Irrigation_Reservoir"
         ],
         [
             "catchment_Suo Lwe",
@@ -7824,7 +9286,7 @@
         ],
         [
             "catchment_Yezin_Irrigation",
-            "Yezin_Irrigation_Split"
+            "Yezin_Irrigation_Reservoir"
         ],
         [
             "catchment_Zaungtu",
@@ -7839,12 +9301,8 @@
             "Chaungmange_Irrigation_Merge"
         ],
         [
-            "Chaungmange_Irrigation_Split",
+            "Chaungmange_Irrigation_Reservoir",
             "Chaungmange_Irrigation_Abstraction"
-        ],
-        [
-            "Chaungmange_Irrigation_Split",
-            "Chaungmange_Irrigation_Rivergauge"
         ],
         [
             "ControlSpill_Bawgata",
@@ -7924,7 +9382,7 @@
         ],
         [
             "Kabaung",
-            "Kabaung_Abstraction"
+            "Kabaung_Irrigation_Abstraction"
         ],
         [
             "Kabaung",
@@ -7935,7 +9393,7 @@
             "Spill_Kabaung"
         ],
         [
-            "Kabaung_Abstraction",
+            "Kabaung_Irrigation_Abstraction",
             "Kabaung_Irrigation"
         ],
         [
@@ -8507,12 +9965,8 @@
             "Ngalaik_Irrigation_Merge"
         ],
         [
-            "Ngalaik_Irrigation_Split",
+            "Ngalaik_Irrigation_Reservoir",
             "Ngalaik_Irrigation_Abstraction"
-        ],
-        [
-            "Ngalaik_Irrigation_Split",
-            "Ngalaik_Irrigation_Rivergauge"
         ],
         [
             "Ngamoeyeik_Irrigation_Abstraction",
@@ -8527,12 +9981,8 @@
             "Ngamoeyeik_Irrigation_Merge"
         ],
         [
-            "Ngamoeyeik_Irrigation_Split",
+            "Ngamoeyeik_Irrigation_Reservoir",
             "Ngamoeyeik_Irrigation_Abstraction"
-        ],
-        [
-            "Ngamoeyeik_Irrigation_Split",
-            "Ngamoeyeik_Irrigation_Rivergauge"
         ],
         [
             "Pathi_Irrigation_Abstration",
@@ -8679,12 +10129,8 @@
             "Sinthe_Irrigation_Merge"
         ],
         [
-            "Sinthe_Irrigation_Split",
+            "Sinthe_Irrigation_Reservoir",
             "Sinthe_Irrigation_Abstraction"
-        ],
-        [
-            "Sinthe_Irrigation_Split",
-            "Sinthe_Irrigation_Rivergauge"
         ],
         [
             "Spill_Bawgata",
@@ -9067,12 +10513,8 @@
             "Yezin_Irrigation_Merge"
         ],
         [
-            "Yezin_Irrigation_Split",
+            "Yezin_Irrigation_Reservoir",
             "Yezin_Irrigation_Abstraction"
-        ],
-        [
-            "Yezin_Irrigation_Split",
-            "Yezin_Irrigation_Rivergauge"
         ],
         [
             "Zaungtu",
@@ -9193,6 +10635,86 @@
         [
             "Zaungtu",
             "Zaungtu_evaporation"
+        ],
+        [
+            "Sinthe_Irrigation_Reservoir",
+            "Sinthe_Irrigation_Reservoir_Spill"
+        ],
+        [
+            "Sinthe_Irrigation_Reservoir",
+            "Sinthe_Irrigation_Reservoir_Overflow"
+        ],
+        [
+            "Sinthe_Irrigation_Reservoir_Spill",
+            "Sinthe_Irrigation_Rivergauge"
+        ],
+        [
+            "Sinthe_Irrigation_Reservoir_Overflow",
+            "Sinthe_Irrigation_Rivergauge"
+        ],
+        [
+            "Ngalaik_Irrigation_Reservoir",
+            "Ngalaik_Irrigation_Reservoir_Spill"
+        ],
+        [
+            "Ngalaik_Irrigation_Reservoir",
+            "Ngalaik_Irrigation_Reservoir_Overflow"
+        ],
+        [
+            "Ngalaik_Irrigation_Reservoir_Spill",
+            "Ngalaik_Irrigation_Rivergauge"
+        ],
+        [
+            "Ngalaik_Irrigation_Reservoir_Overflow",
+            "Ngalaik_Irrigation_Rivergauge"
+        ],
+        [
+            "Yezin_Irrigation_Reservoir",
+            "Yezin_Irrigation_Reservoir_Spill"
+        ],
+        [
+            "Yezin_Irrigation_Reservoir",
+            "Yezin_Irrigation_Reservoir_Overflow"
+        ],
+        [
+            "Yezin_Irrigation_Reservoir_Spill",
+            "Yezin_Irrigation_Rivergauge"
+        ],
+        [
+            "Yezin_Irrigation_Reservoir_Overflow",
+            "Yezin_Irrigation_Rivergauge"
+        ],
+        [
+            "Chaungmange_Irrigation_Reservoir",
+            "Chaungmange_Irrigation_Reservoir_Spill"
+        ],
+        [
+            "Chaungmange_Irrigation_Reservoir",
+            "Chaungmange_Irrigation_Reservoir_Overflow"
+        ],
+        [
+            "Chaungmange_Irrigation_Reservoir_Spill",
+            "Chaungmange_Irrigation_Rivergauge"
+        ],
+        [
+            "Chaungmange_Irrigation_Reservoir_Overflow",
+            "Chaungmange_Irrigation_Rivergauge"
+        ],
+        [
+            "Ngamoeyeik_Irrigation_Reservoir",
+            "Ngamoeyeik_Irrigation_Reservoir_Spill"
+        ],
+        [
+            "Ngamoeyeik_Irrigation_Reservoir",
+            "Ngamoeyeik_Irrigation_Reservoir_Overflow"
+        ],
+        [
+            "Ngamoeyeik_Irrigation_Reservoir_Spill",
+            "Ngamoeyeik_Irrigation_Rivergauge"
+        ],
+        [
+            "Ngamoeyeik_Irrigation_Reservoir_Overflow",
+            "Ngamoeyeik_Irrigation_Rivergauge"
         ]
     ]
 }
