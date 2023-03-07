@@ -35,7 +35,7 @@ if __name__ == '__main__':
         url='https://github.com/tomjanus/myanmar_hydro',
         packages=find_packages('src'),
         package_dir={'': 'src'},
-	package_data={'myanmar_hydro': ['json/*.json'],},
+        package_data={'myanmar_hydro': ['json/*.json'], },
         py_modules=[splitext(basename(path))[0] for path in glob('src/*.py')],
         include_package_data=True,
         zip_safe=False
