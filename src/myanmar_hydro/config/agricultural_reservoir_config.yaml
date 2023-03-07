@@ -1,6 +1,7 @@
 Salween:
 - Moe Byal:
     split_node: "Moe Byal_Irrigation_Split"
+    reservoir_node: "Moe Byal_Irrigation_Reservoir"
     abstraction_node: "Moe Byal_Irrigation_Abstraction"
     rivergauge_node: "Moe Byal_Irrigation_Rivergauge"
     reservoir: 
@@ -15,6 +16,7 @@ Salween:
 Sittaung:
 - Sinthe:
     split_node: "Sinthe_Irrigation_Split"
+    reservoir_node: "Sinthe_Irrigation_Reservoir"
     abstraction_node: "Sinthe_Irrigation_Abstraction"
     rivergauge_node: "Sinthe_Irrigation_Rivergauge"   
     reservoir: 
@@ -28,6 +30,7 @@ Sittaung:
       discharge: 14.7 
 - Ngalaik:
     split_node: "Ngalaik_Irrigation_Split"
+    reservoir_node: "Ngalaik_Irrigation_Reservoir"
     abstraction_node: "Ngalaik_Irrigation_Abstraction"
     rivergauge_node: "Ngalaik_Irrigation_Rivergauge"
     reservoir: 
@@ -41,6 +44,7 @@ Sittaung:
       discharge: 5.95
 - Yezin:
     split_node: "Yezin_Irrigation_Split"
+    reservoir_node: "Yezin_Irrigation_Reservoir"
     abstraction_node: "Yezin_Irrigation_Abstraction"
     rivergauge_node: "Yezin_Irrigation_Rivergauge"
     reservoir: 
@@ -54,6 +58,7 @@ Sittaung:
       discharge: 1.95
 - Chaungmange:
     split_node: "Chaungmange_Irrigation_Split"
+    reservoir_node: "Chaungmange_Irrigation_Reservoir"
     abstraction_node: "Chaungmange_Irrigation_Abstraction"
     rivergauge_node: "Chaungmange_Irrigation_Rivergauge"
     comment: "Assumptions to crest length, levels, etc"
@@ -68,6 +73,7 @@ Sittaung:
       discharge:  
 - Ngamoeyeik:
     split_node: "Ngamoeyeik_Irrigation_Split"
+    reservoir_node: "Ngamoeyeik_Irrigation_Reservoir"
     abstraction_node: "Ngamoeyeik_Irrigation_Abstraction"
     rivergauge_node: "Ngamoeyeik_Irrigation_Rivergauge" 
     reservoir: 
