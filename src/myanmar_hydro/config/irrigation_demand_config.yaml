@@ -19,7 +19,7 @@ Irrawaddy:
     rain_et: Mone Chaung
 -   name: Delta_West_Irrigation
     abstraction_source: River
-    abstraction: Delta_West_Irrigation_Abstraction
+    abstraction: Delta_East_Irrigation_Abstraction
     max_flow: __Delta_West_Irrigation__
     return: Delta_West_Irrigation_return
     merge: Delta_West_Irrigation_Merge
@@ -89,6 +89,7 @@ Irrawaddy:
     rivergauge: null
     split: Myittha
     rain_et: Myittha
+    reservoir: Myittha
 -   name: Myogyi_Irrigation
     abstraction: Myogyi_Irrigation_Abstraction
     abstraction_source: River
@@ -125,6 +126,7 @@ Irrawaddy:
     rivergauge: null
     split: Sedawgyi
     rain_et: Sedawgyi
+    reservoir: Sedawgyi
 -   name: Shwedaung_et_al_Irrigation
     abstraction: Shwedaung_et_al_Irrigation_Abstraction
     abstraction_source: River
@@ -171,6 +173,7 @@ Irrawaddy:
     rivergauge: null
     split: Zawgyi2
     rain_et: Zawgyi2
+    reservoir: Zawgyi2
 Salween:
 -   name: Moe Byal_Irrigation
     abstraction: Moe Byal_Irrigation_Abstraction
@@ -181,6 +184,8 @@ Salween:
     rivergauge: Moe Byal_Irrigation_Rivergauge
     split: Moe Byal_Irrigation_Split
     rain_et: Ywathit
+    reservoir: Moe Byal_Irrigation_Reservoir
+    max_overflow: 120.2
 -   name: Ngwe Taung_Irrigation
     abstraction: Ngwe Taung_Irrigation_Abstraction
     abstraction_source: River
@@ -209,6 +214,8 @@ Sittaung:
     rivergauge: Chaungmange_Irrigation_Rivergauge
     split: Chaungmange_Irrigation_Split
     rain_et: Paung Laung (Lower)
+    reservoir: Chaungmange_Irrigation_Reservoir
+    max_overflow: 10.0
 -   name: Kabaung_Irrigation
     abstraction: Kabaung_Irrigation_Abstraction
     abstraction_source: HP Reservoir
@@ -218,6 +225,7 @@ Sittaung:
     rivergauge: null
     split: Kabaung
     rain_et: Kabaung
+    reservoir: Kabaung
 -   name: KunChaung_Irrigation
     abstraction: KunChaung_Irrigation_Abstraction
     abstraction_source: HP Reservoir
@@ -227,6 +235,7 @@ Sittaung:
     rivergauge: null
     split: Kun Chaung
     rain_et: Kun Chaung
+    reservoir: Kun Chaung
 -   name: Madam_Irrigation
     abstraction: Madam_Irrigation_Abstraction
     abstraction_source: River
@@ -245,6 +254,8 @@ Sittaung:
     rivergauge: Ngalaik_Irrigation_Rivergauge
     split: Ngalaik_Irrigation_Split
     rain_et: Paung Laung (Lower)
+    reservoir: Ngalaik_Irrigation_Reservoir
+    max_overflow: 5.95
 -   name: Ngamoeyeik_Irrigation
     abstraction: Ngamoeyeik_Irrigation_Abstraction
     abstraction_source: Agricultural Reservoir
@@ -254,8 +265,10 @@ Sittaung:
     rivergauge: Ngamoeyeik_Irrigation_Rivergauge
     split: Ngamoeyeik_Irrigation_Split
     rain_et: Zaungtu
+    reservoir: Ngamoeyeik_Irrigation_Reservoir
+    max_overflow: 28.8
 -   name: Pathi_Irrigation
-    abstraction: Pathi_Irrigation_Abstraction
+    abstraction: Pathi_Irrigation_Abstration
     abstraction_source: River
     return: Pathi_Irrigation_return
     max_flow: __Pathi_Irrigation__
@@ -272,6 +285,7 @@ Sittaung:
     rivergauge: null
     split: Paung Laung (Lower)
     rain_et: Paung Laung (Lower)
+    reservoir: Paung Laung (Lower)
 -   name: Phyu Chaung_Irrigation
     abstraction: Phyu Chaung_Irrigation_Abstraction
     abstraction_source: HP Reservoir
@@ -281,6 +295,7 @@ Sittaung:
     rivergauge: null
     split: Phyu Chaung
     rain_et: Phyu Chaung
+    reservoir: Phyu Chaung
 -   name: Sinthe_Irrigation
     abstraction: Sinthe_Irrigation_Abstraction
     abstraction_source: Agricultural Reservoir
@@ -290,6 +305,8 @@ Sittaung:
     rivergauge: Sinthe_Irrigation_Rivergauge
     split: Sinthe_Irrigation_Split
     rain_et: Paung Laung (Lower)
+    reservoir: Sinthe_Irrigation_Reservoir
+    max_overflow: 14.7
 -   name: Swa_Irrigation
     abstraction: Swa_Irrigation_Abstraction
     abstraction_source: River
@@ -308,6 +325,7 @@ Sittaung:
     rivergauge: null
     split: Yenwe
     rain_et: Shwegyin
+    reservoir: Yenwe
 -   name: Yezin_Irrigation
     abstraction: Yezin_Irrigation_Abstraction
     abstraction_source: Agricultural Reservoir
@@ -317,3 +335,5 @@ Sittaung:
     rivergauge: Yezin_Irrigation_Rivergauge
     split: Yezin_Irrigation_Split
     rain_et: Paung Laung (Lower)
+    reservoir: Yezin_Irrigation_Reservoir
+    max_overflow: 1.95
