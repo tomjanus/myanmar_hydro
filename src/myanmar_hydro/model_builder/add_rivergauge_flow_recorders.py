@@ -1,4 +1,5 @@
-""" """
+"""Script used once to find rivergauge flows for setting up MEF conditions
+for irrigation abstractions from rivers."""
 from typing import List
 import pathlib
 from myanmar_hydro.model_builder.create_recorders import create_numpy_array_recorder

@@ -28,7 +28,7 @@ model_files_per_basin: Dict[str, List[str]] = {
 
 class TransformationFun(Protocol):
     """ """
-    def __call__(self, input_model: Dict, **kwargs) -> Dict:
+    def __call__(self, input_model: Dict, *args, **kwargs) -> Dict:
         ...
 
 
@@ -54,6 +54,7 @@ class Transformation:
 
     def save_output(self) -> None:
         """ """
+        pathlib.Path(self.output_file.parent).mkdir(parents=True, exist_ok=True)
         save_to_json(self.output_file, self.output_model)
         
 
