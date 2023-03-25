@@ -8,7 +8,7 @@ from myanmar_hydro.utils import get_package_file, load_yaml
 
 
 APP_CONFIG = load_yaml(
-    file_path=get_package_file("./config/app_config.yaml"))
+    file_path=get_package_file("./config/main_config.yaml"))
 # Set global logging settings from logging configuration
 try:
     logging.getLogger('test').setLevel(APP_CONFIG['logging']['level'])
@@ -63,3 +63,7 @@ def create_logger(
         handler.setFormatter(formatter)
         log.addHandler(handler)
     return log
+
+
+if __name__ == "__main__":
+    """ """
