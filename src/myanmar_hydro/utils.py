@@ -1,19 +1,16 @@
 """Package-wide utility functions."""
 import sys
-from typing import Callable, Optional, Dict
+import hashlib
+from typing import Callable, Optional, Dict, Union, Tuple
 import pathlib
 from packaging import version
-import requests
 import yaml
 import toml
 import json
 import myanmar_hydro
 
-#  Data URL
-IRRAWADDY = "https://www.dropbox.com/sh/ap1x9rdmox39np1/AAAVTe_aNUYeYNcj5kWek81la?dl=0"
-SALWEEN = "https://www.dropbox.com/sh/a3ni6w8xthd7xxj/AABlpfwW_AoZf_5cg0NUz-KWa?dl=0"
-SITTAUNG = "https://www.dropbox.com/sh/ai43x8a8nbe69rh/AAAZrVsHqxkEjQ4UseOOzoCAa?dl=0"
-README = "https://www.dropbox.com/s/zxue43pavpuq8ge/README.md?dl=0"
+
+SplitPath = Tuple[pathlib.Path, Optional[pathlib.Path]]
 
 
 def add_version(fun: Callable) -> Callable:
@@ -59,7 +56,7 @@ def load_json(file_path: pathlib.Path) -> dict:
 
 
 def save_to_yaml(data: dict, file_path: pathlib.Path) -> None:
-    """ """
+    """Save contents of a dictionary into yaml file"""
     with open(file_path, encoding='utf-8', mode='w') as outfile:
         yaml.dump(data, outfile, default_flow_style=False)
 
@@ -74,7 +71,7 @@ def get_package_file(*folders: str) -> pathlib.PosixPath:
     """Imports package data using importlib functionality.
 
     Args:
-        *folers: comma-separated strings representing path to the packaged data
+        *folders: comma-separated strings representing path to the packaged data
             file.
     Returns:
         A os-indepenent posix path of the data file.
@@ -94,6 +91,11 @@ def get_package_file(*folders: str) -> pathlib.PosixPath:
     return pkg
 
 
+def get_file_type(file_path: pathlib.Path) -> str:
+    """Infers file type from file extension"""
+    return file_path.suffix.replace(".", "").lower()
+
+
 def read_config(
         file_path: pathlib.Path,
         config_type: Optional[str] = None) -> dict:
@@ -110,10 +112,40 @@ def read_config(
         'toml': load_toml,
         'json': load_json}
     if config_type is None:
-        "Infer config type from file extension"
-        config_type = file_path.suffix.replace(".", "")
+        # Infer config type from file extension
+        config_type = get_file_type(file_path)
     try:
         call_function = load_functions[config_type]
         return call_function(file_path=file_path)
     except KeyError:
         return {}
+
+
+def md5(file_name: Union[str, pathlib.Path], chunk_size: int = 4) -> str:
+    """ Generate MD5 checksum of a file
+    Args:
+        file_name: path to the file for which MD5 sum needs to be calculated
+        chunk_size: size of the file chunk to be read (in KB)
+    """
+    hash_md5 = hashlib.md5()
+    with open(file_name, "rb") as f_handle:
+        for chunk in iter(lambda: f_handle.read(chunk_size * 1024), b""):
+            hash_md5.update(chunk)
+    return hash_md5.hexdigest()
+
+
+def split_path(input_path: Union[str, pathlib.Path]) -> SplitPath:
+    """Split path into the parent directory tree and the file name."""
+    if isinstance(input_path, str):
+        input_path = pathlib.Path(input_path)
+    if not input_path.suffix:
+        # Provided input path is a path of directories (assuming each file 
+        # needs an extension - not True in Unix but we make this assumption here
+        return (input_path, None)
+    return (input_path.parent, input_path.name)
+
+
+def is_directory(input_path: pathlib.Path) -> bool:
+    """Check if the path is a directory by checking if split_path returns file
+    """
+    return (split_path(input_path)[1] is None)
