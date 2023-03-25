@@ -1,82 +1,217 @@
-import os.path
-import shutil
-import hashlib
+"""Fetching binary and large-volume data from Google Drive."""
+from typing import Union, Protocol, Optional, Any
+import sys
+from dataclasses import dataclass
+import pathlib
 import logging
+import gdown
+from myanmar_hydro.app_logger import create_logger
+from myanmar_hydro.utils import get_package_file, split_path, is_directory, md5
 
-# Support both Python 2 and 3 urllib2 importing
-try:
-    from urllib.request import urlopen, Request
-except ImportError:
-    from urllib2 import urlopen, Request
+# Create a logger
+logger = create_logger(logger_name=__name__)
 
 
-def validate_file(file_path, hash):
+def file_valid(
+        file_path: Union[str, pathlib.Path], 
+        valid_hash: str, 
+        chunk_size: int = 4) -> bool:
     """
     Validates a file against an MD5 hash value
-
-    :param file_path: path to the file for hash validation
-    :type file_path:  string
-    :param hash:      expected hash value of the file
-    :type hash:       string -- MD5 hash value
+    Args:
+        file_path: path to the file for hash validation
+        hash: str MD5 sum to validate the file against
     """
-    m = hashlib.md5()
-    with open(file_path, 'rb') as f:
-        while True:
-            chunk = f.read(1000 * 1000)  # 1MB
-            if not chunk:
-                break
-            m.update(chunk)
-    return m.hexdigest() == hash
+    return md5(file_path, chunk_size) == valid_hash
 
 
-def download_with_resume(url, file_path, hash=None, timeout=10):
-    """
-    Performs a HTTP(S) download that can be restarted if prematurely terminated.
-    The HTTP server must support byte ranges.
-
-    :param file_path: the path to the file to write to disk
-    :type file_path:  string
-    :param hash: hash value for file validation
-    :type hash:  string (MD5 hash value)
-    :param timout: timeout for http request
-    :type timeout: int
-    """
-    # don't download if the file exists
-    if os.path.exists(file_path):
-        return
-    block_size = 1000 * 1000  # 1MB
-    tmp_file_path = file_path + '.part'
-    first_byte = os.path.getsize(
-        tmp_file_path) if os.path.exists(tmp_file_path) else 0
-    logging.debug('Starting download at %.1fMB' % (first_byte / 1e6))
-    file_size = -1
+def create_directory_tree(path: pathlib.Path, verbose: bool = True) -> None:
+    """For a given path, checks if the directory structure is present. If it is
+    not, create the directory path from the first directory (counting from top)
+    that is absent"""
+    if verbose:
+        logger.info("Creating folder structure in %s", path.as_posix())
     try:
-        file_size = int(urlopen(url).info().get('Content-Length', -1))
-        logging.debug('File size is %s' % file_size)
-        while first_byte < file_size:
-            last_byte = first_byte + block_size \
-                if first_byte + block_size < file_size \
-                else file_size - 1
-            logging.debug('Downloading byte range %d - %d' %
-                          (first_byte, last_byte))
-            # create the request and set the byte range in the header
-            req = Request(url)
-            req.headers['Range'] = 'bytes=%s-%s' % (first_byte, last_byte)
-            data_chunk = urlopen(req, timeout=timeout).read()
-            # read the data from the URL and write it to the file
-            with open(tmp_file_path, 'ab') as f:
-                f.write(data_chunk)
-            first_byte = last_byte + 1
-    except IOError as e:
-        logging.debug('IO Error - %s' % e)
-    finally:
-        # rename the temp download file to the correct name if fully downloaded
-        if file_size == os.path.getsize(tmp_file_path):
-            # if there's a hash value, validate the file
-            if hash and not validate_file(tmp_file_path, hash):
-                raise Exception(
-                    'Error validating the file against its MD5 hash')
-            shutil.move(tmp_file_path, file_path)
-        elif file_size == -1:
-            raise Exception(
-                'Error getting Content-Length from server: %s' % url)
+        path.mkdir(parents=True, exist_ok=False)
+    except FileExistsError:
+        if verbose:
+            logger.info("Folder structure already exists.")
+
+
+class URL_Downloader(Protocol):
+    """ """
+    def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
+        """Download data from url to output destination (path) """
+
+
+@dataclass
+class GDriveDirDownloader:
+    """URL downloader using gdown's `download_folder' functionality. 
+    Automatically overwrites whatever is already available.
+    Does not check checksums during download."""
+    quiet: bool = False
+    remaining_ok: bool = False
+    
+    def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
+        """Download directory from Google Drive using a URL (shared link)"""
+        if isinstance(output_path, pathlib.Path):
+            output_path = output_path.as_posix()
+        if not is_directory(output_path):
+            logger.info("Downloader expects the path that is a directory not a file.")
+            return
+        gdown.download_folder(
+            url=url, output=output_path, quiet=self.quiet, 
+            remaining_ok=self.remaining_ok)
+
+
+@dataclass
+class GDriveFileDownloader:
+    """ """
+    quiet: bool = False
+    fuzzy: bool = True
+    resume: bool = False
+    
+    def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
+        """Download file from Google Drive using a URL to output destination 
+        (path) """
+        if isinstance(output_path, pathlib.Path):
+            output_path = output_path.as_posix()
+        if is_directory(output_path):
+            logger.info(
+                "Downloader expects the path to a file, not to a directory.")
+            return
+        dir_tree, _ = split_path(output_path)
+        create_directory_tree(dir_tree, verbose=False)
+        gdown.download(
+            url, output=output_path, quiet=self.quiet, fuzzy=self.fuzzy,
+            resume=self.resume)
+
+
+@dataclass
+class GDriveCachedFileDownloader:
+    """ """
+    quiet: bool = False
+    md5: Optional[Any] = None
+    extract: bool = False
+    
+    def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
+        """Download cached file from Google Drive using a URL to output 
+        destination (path) """
+        if isinstance(output_path, pathlib.Path):
+            output_path = output_path.as_posix()
+        if self.extract:
+            postprocess = gdown.extractall
+        else:
+            postprocess = None
+        if is_directory(output_path):
+            logger.info(
+                "Downloader expects path pointing to a file not to a directory.")
+            return
+        gdown.cached_download(
+            url=url, path=output_path, md5=self.md5, quiet=self.quiet,
+            postprocess=postprocess)
+
+
+def download_from_url(
+        url: str, output_path: pathlib.Path, downloader: URL_Downloader, 
+        update: bool = True, relative_path: bool = False,
+        checksum: Optional[Any] = None,
+        verbose: bool = False,
+        post_checksum_check: bool = False) -> None:
+    """Download data from a URL
+    Args:
+        url: url pointing to date, e.g. share link from Google Drive
+        output: directory/file relative to packeg root directory
+        update: updates old data when checksum does not match
+        relative_path: if True the path provided will be relative to the package
+            root folder
+        verbose: print more detailed output
+        checksum: If given validate the file against the md5 sum
+        post_checksum_check: Check the checksum once again, if given
+    """
+    # Create a separate function logger
+    local_logger = create_logger(logger_name="Download_URL")
+    if verbose:
+        local_logger.setLevel(logging.DEBUG)
+    else:
+        local_logger.setLevel(logging.INFO)
+    if relative_path:
+        output_path = get_package_file(output_path)
+    else:
+        output_path = pathlib.Path(output_path)
+    is_destination_dir: bool = is_directory(output_path)
+    destination_exists: bool = pathlib.Path.exists(output_path)
+    local_logger.info("Downloading from url %s", url)
+    if destination_exists and not is_destination_dir:
+        if checksum is not None:
+            if file_valid(output_path, checksum):
+                local_logger.debug(
+                    "Data from url %s already exists and file is valid", url)
+                return
+            if not update:
+                local_logger.debug(
+                    "Data from url %s alread exists and is outdated", url)
+                local_logger.debug(
+                    "To ovewrite, run the function with output flag set to true")
+                return
+            local_logger.debug(
+                "Data from url %s alread exists but file is outdated", url)
+            local_logger.debug("Updating the file with the new version")
+            downloader(url, output_path)    
+        else:
+            if not update:
+                local_logger.debug(
+                    "Data from url %s alread exists", url)
+                local_logger.debug(
+                    "To overwrite, run the function with output flag set to true")
+                return                  
+            local_logger.debug(
+                "Data from url %s alread exists, ovewriting", url)
+            downloader(url, output_path)
+    else:
+        local_logger.info("Downloading from url %s", url)
+        downloader(url, output_path)
+        
+    if post_checksum_check and checksum and not is_destination_dir:
+        # Check the checksum of the downloaded file (does not work for folders)
+        if file_valid(output_path, checksum):
+            local_logger.info("File matches checksum, OK.")
+        else:
+            local_logger.warning("Downloaded file does not match the checksum.")
+
+
+if __name__ == "__main__":
+    sys.exit("Finish earlier")
+    # TODO: Put some of the code below into tests
+    """Run quick download tests"""
+    print("Downloading a folder but output path points to a file")
+    url_folder = "https://drive.google.com/drive/folders/1Y7xTR-LkL0vlcKgIv9XdPJoAmQN0OjHY?usp=share_link"
+    download_from_url(
+        url_folder, output_path = pathlib.Path("./xxx/test.json"),
+        downloader=GDriveDirDownloader(), relative_path=False)
+    print("Downloading a folder to a location twice")
+    folder_output_path = pathlib.Path("./folder_1/folder_2/folder_3")
+    for iter in range(0,1):
+        print("Download iteration %d", iter)
+        download_from_url(
+            url_folder, output_path=folder_output_path,
+            downloader=GDriveDirDownloader(), relative_path=False)    
+    # Try to downloading one of the files to the same location
+    # When file exists
+    salween_input_file_url = "https://drive.google.com/file/d/1oBvuJYihhRvebFWPhyKL5MyfNJFMjWmf/view?usp=share_link"
+    output_path_file = pathlib.Path("./folder_1/folder_2/folder_3/test_salween/salween_input.txt")
+    print("Trying to update with up to date checksum but update set to False")
+    download_from_url(
+        salween_input_file_url, output_path_file, downloader=GDriveFileDownloader(), 
+        relative_path=False, verbose=True, update=False, checksum="some_wrong_checksum")
+    print("Trying to update with up to date checksum and update set to True")
+    download_from_url(
+        salween_input_file_url, output_path_file, downloader=GDriveFileDownloader(), 
+        relative_path=False, verbose=True, update=True, 
+        checksum="some_wrong_checksum",
+        post_checksum_check=True)
+    print("Trying to update with update flag set to true but file has correct checksum")
+    download_from_url(
+        salween_input_file_url, output_path_file, downloader=GDriveFileDownloader(), 
+        relative_path=False, verbose=True, update=True, 
+        checksum="d41d8cd98f00b204e9800998ecf8427e")
