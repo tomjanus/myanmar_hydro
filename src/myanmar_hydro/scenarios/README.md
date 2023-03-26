@@ -6,6 +6,7 @@
 - Combines data from water resources models with the geospatial data
 
 ## UML diagram of classes in `dam_scenario.py`
+
 ```mermaid
 classDiagram
     class DamType {
@@ -31,7 +32,31 @@ classDiagram
         +to_pywr(ifc_name: str) str
         +to_ifc(pywr_name: str) str
     }
-    IFCPywrNameMap: str _ifc_pywr_map_file$
+    class AllDamsDataSources {
+        ifc_data: GeoDataFrame
+        pywr_data: Dict[ModelBasin, XXXX]
+        +available_reservoirs(basin: ModelBasin) List~str~
+        +get_ifc_data(name_ifc: str) IFCDamData
+        +get_dam_by_ifc_name(name: str, basin: ModelBasin) Dam
+        +get_dam_by_pywr_name(name: str, basin: ModelBasin) Dam
+    }
+    class Scenario {
+        +name: str
+        +portfolio: Dict [ModelBasin, Dict[str, DamStatus]]
+        from_file(name: str, file_name: str)$ Scenario
+        +turn_on(dam_name: str, basin: ModelBasin)
+        +turn_off(dam_name: str, basin: ModelBasin)
+    }
+    class DamCollection {
+        dams: Dict[str,Dam]
+        from_pywr_names(names: List~str~, source_data: AllDamsDataSources)$
+    }
+    class ScenarioFileCreator {
+        dict_of_all_dams: Dict[str,List~str~]
+        dam_data: Dict[str, Any]
+        +create_preset_scenarios()
+        +create_preset_scenario(file_name: str, types: List~str~, statuses: List~str~)
+    }
     class IFCDamData {
         +name: str
         +data: dict
@@ -58,33 +83,7 @@ classDiagram
         +ifc_name() str
         +is_existing() bool
     }
-    Dam: List~str~ _EXISTING_DAM_STATUSES$
-    class AllDamsDataSources {
-        ifc_data: GeoDataFrame
-        pywr_data: dict~ModelBasin, dict~
-        +available_reservoirs(basin: ModelBasin) List~str~
-        +get_ifc_data(name_ifc: str) IFCDamData
-        +get_dam_by_ifc_name(name: str, basin: ModelBasin) Dam
-        +get_dam_by_pywr_name(name: str, basin: ModelBasin) Dam
-    }
-    class Scenario {
-        +name: str
-        +portfolio: Dict ~ModelBasin, Dict[str, DamStatus] ~
-        from_file(name: str, file_name: str)$ Scenario
-        +turn_on(dam_name: str, basin: ModelBasin)
-        +turn_off(dam_name: str, basin: ModelBasin)
-    }
-    class DamCollection {
-        dams: Dict~str, Dam~
-        from_pywr_names(names: List~str~, source_data: AllDamsDataSources)$
-    }
-    class ScenarioFileCreator {
-        dict_of_all_dams: Dict~str, List~str~~
-        dam_data: Dict~str, Any~
-        +create_preset_scenarios()
-        +create_preset_scenario(file_name: str, types: ~List~str~~, statuses: ~List~str~~)
-    }
-    ScenarioFileCreator: str SCENARIO_FOLDER$
+
     DamCollection o--> Dam
     DamCollection ..> AllDamsDataSources
     Scenario --> ModelBasin
@@ -97,6 +96,7 @@ classDiagram
     IFCDamData ..> ModelBasin
     AllDamsDataSources --> IFCPywrNameMap
 ```
+
 ## UML diagram of classes in `scenario_selector.py`
 ```mermaid
 classDiagram
