@@ -2,9 +2,8 @@
 
 <!-- PROJECT LOGO -->
 <p align="center">
-    <img alt="myanmar_hydro-logo" height="120" src="xxx"/>
+    <img alt="myanmar_hydro-logo" height="150" src="https://user-images.githubusercontent.com/8837107/228686968-226061fd-eaf7-493f-afb7-00a46055d71c.png"/>
 </p>
-
 
 <!-- ABOUT THE PROJECT -->
 ## About The Library
