@@ -4,21 +4,15 @@ logging:
   log_dir: './tmp/mya_hydro'
   log_filename: mya_hydro.log
   mode: w # w for writing and a for append
-remote_data:
-  pywr:
-    Irrawaddy:
-      url: ""
-      download_folder: ""
-    Salween:
-      url: ""
-      download_folder: ""
-    Sittaung:
-      url: ""
-      download_folder: ""
+data:
   ifc:
-    url: ""
-    download_folder: ""
-local_data:
+    url: "https://drive.google.com/drive/folders/1hdS-G5NmN8045aOwmf-kvW9JwdIJTlvv?usp=sharing"
+    folder: "../../bin_data/ifc_database"
+    file: "all_dams_replaced_refactored.shp"
+  pywr_inputs:
+    url_manifesto: "https://drive.google.com/file/d/1OlNcypFW0t-O2CB1fb_8xt3zEIr8N0WD/view?usp=share_link"
+    manifesto_md5: "97b269d5b731963bc2a8473c7e92880f"
+    manifesto_filename: "file_manifesto.yaml"
   pywr:
     model_folder: '../../models/pywr/'
     Sittaung:
@@ -32,5 +26,4 @@ local_data:
       hist_newKc: "Irrawaddy/Irrawaddy_pywr_historical_southampton_new_Kc.json"
       future_hms: "Irrawaddy/Irrawaddy_pywr_climate_hms.json"
       future_newKc: "Irrawaddy/Irrawaddy_pywr_climate_southampton_new_Kc.json"
-  ifc: "../../bin_data/ifc_database/all_dams_replaced_refactored.shp"
 ...

@@ -12,8 +12,8 @@ def download_pywr_inputs(verbose: bool = True) -> None:
     """Download pywr input data using the information stored in the file
     manifesto file."""
     data_config = read_config(
-        file_path=get_package_file("config/data_config.toml"))
-    pywr_inputs = data_config['bin_data']['pywr_inputs']
+        file_path=get_package_file("config/main_config.yaml"))
+    pywr_inputs = data_config['data']['pywr_inputs']
     md5_manifesto = pywr_inputs['manifesto_md5']
     url_manifesto = pywr_inputs['url_manifesto']
     manifesto_filename = pywr_inputs['manifesto_filename']

@@ -51,7 +51,7 @@ class GDriveDirDownloader:
     Does not check checksums during download."""
     quiet: bool = False
     remaining_ok: bool = False
-    
+
     def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
         """Download directory from Google Drive using a URL (shared link)"""
         if isinstance(output_path, pathlib.Path):
@@ -70,7 +70,7 @@ class GDriveFileDownloader:
     quiet: bool = False
     fuzzy: bool = True
     resume: bool = False
-    
+
     def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
         """Download file from Google Drive using a URL to output destination 
         (path) """
@@ -93,7 +93,7 @@ class GDriveCachedFileDownloader:
     quiet: bool = False
     md5: Optional[Any] = None
     extract: bool = False
-    
+
     def __call__(self, url: str, output_path: Union[pathlib.Path, str]) -> None:
         """Download cached file from Google Drive using a URL to output 
         destination (path) """
@@ -171,7 +171,7 @@ def download_from_url(
     else:
         local_logger.info("Downloading from url %s", url)
         downloader(url, output_path)
-        
+
     if post_checksum_check and checksum and not is_destination_dir:
         # Check the checksum of the downloaded file (does not work for folders)
         if file_valid(output_path, checksum):
