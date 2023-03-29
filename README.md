@@ -1,2 +1,135 @@
-# myanmar_watermodel
-Water Resources Model for Myanmar
+<div id="top"></div>
+
+<!-- PROJECT LOGO -->
+<p align="center">
+    <img alt="myanmar_hydro-logo" height="120" src="xxx"/>
+</p>
+
+
+<!-- ABOUT THE PROJECT -->
+## About The Library
+*Myanmar HYDRO* is a collection of models developed in the generalized network resource allocation model [Pywr](https://github.com/pywr/pywr) describing water resources in Myanmar. The models cover three major river basins in Myanmar:
+* Irrawaddy and Chindwin
+* Salween
+* Sittaung
+
+Each model describes two major water-management components: hydroelectric reservoir management and water management for agricultural purposes. The simulation environment allows to run the model from within Python scripts as well as from Command Line Interface (CLI). The models can be simulated for the duration of past 40 years using historical inputs as well as for the next 100 years using climate projection with 30 different climate change projection scenarios. Inputs to the model are:
+* Catchment flows
+* Evapotranspiration timeseries at the locations of reservoirs and agricultural demands
+* Rainfall timeseries at the locations of reservoirs and agricultural demands
+
+The models are simulated at a weekly (7 days) time step.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+## Installation
+### From GitHub
+1. Clone the repository using either:
+   - HTTPS
+   ```sh
+   git clone https://github.com/tomjanus/myanmar_hydro.git
+   ```
+   - SSH
+   ```sh
+   git clone git@github.com:tomjanus/myanmar_hydro.git
+   ```
+2. Install from source:
+   - for development
+      ```bash
+      pip install -e .
+      ```
+   - or as a build
+      ```bash
+      pip install build .
+      ```
+
+        or
+
+      ```bash
+      python3 -m build --sdist --wheel .
+      ```
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+## Usage
+#### Using Command Line Interface (CLI)
+In Terminal/Console
+```bash
+reemission [input-file] [output-file]
+```
+
+<!-- CONTRIBUTING -->
+## Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
+
+If you have a suggestion that would make this better, please fork the repository and create a pull request. You can also simply open an issue with the tag "*enhancement*".
+Don't forget to give the project a star! Thanks again!
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+## License
+[GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/)
+
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+<!-- CONTACT -->
+## :mailbox_with_mail: Contact
+- Tomasz Janus - tomasz.janus@manchester.ac.uk
+
+Project Link: [https://github.com/tomjanus/myanmar_hydro](https://github.com/tomjanus/myanmar_hydro)
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+### Institutions
+Development of this software and models was funded the [FutureDams](https://www.futuredams.org/) project and involved many institutions and people **ADD INSTITUTIONS HERE AND PEOPLE INTO CONTRIBUTORS** the [University of Manchester](https://www.manchester.ac.uk/).
+<table style="border: 0px hidden white;margin-left:auto;margin-right:auto;">
+  <tr>
+<td align="center"><a href="https://www.futuredams.org/"><img src="https://github.com/tomjanus/reemission/blob/master/graphics/futuredams-small.png?raw=true" height="90px;" alt=""/></td>
+<td align="center"><a href="https://www.manchester.ac.uk/"><img src="https://github.com/tomjanus/reemission/blob/master/graphics/TAB_col_white_background.png?raw=true" height="100px;" alt=""/></td>
+  </tr>
+</table>
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+### Resources
+* [Best README Template](https://github.com/othneildrew/Best-README-Template)
+* [Choose an Open Source License](https://choosealicense.com)
+* [Img Shields](https://shields.io)
+* [GitHub Pages](https://pages.github.com)
+* [Cookiecutter template for a Python library](https://github.com/ionelmc/cookiecutter-pylibrary)
+* [Cookiecutter template for a Python package](https://github.com/audreyfeldroy/cookiecutter-pypackage)
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+<!-- ACKNOWLEDGMENTS -->
+## References
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+## Contributors ✨
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/tomjanus"><img src="https://avatars.githubusercontent.com/tomjanus" width="100px;" alt=""/><br /><sub><b>Tomasz Janus</b></sub></a><br /><a href="https://github.com/tomjanus/reemission/commits?author=tomjanus" title="Code">💻</a><a href="https://github.com/tomjanus/reemission/commits?author=tomjanus" title="Tests">⚠️</a> <a href="https://github.com/tomjanus/reemission/issues/created_by/tomjanus" title="Bug reports">🐛</a><a href="#design-TJanus" title="Design">🎨</a><a href="" title="Documentation">📖</a></td>
+  </tr>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
