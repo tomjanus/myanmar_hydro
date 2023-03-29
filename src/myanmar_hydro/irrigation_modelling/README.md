@@ -57,7 +57,7 @@ classDiagram
         -_add_makeup(composition, makeup, area, month)$ Dict
         -_create_weighted_Kc_vector(Kc_vec,no_months, area)$ List~Float~
         +calculate_Kc(crop_database: CropDB) List~Float~
-        +calculate_crop_composition(self) Tuple ~Float, Dict~
+        +calculate_crop_composition(self) Tuple[Float, Dict]
     }
     class CropDB{
         -Dict ~str~:~Crop~ _data
