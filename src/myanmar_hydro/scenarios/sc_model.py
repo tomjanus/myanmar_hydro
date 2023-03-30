@@ -3,6 +3,7 @@ option analysis"""
 from typing import Protocol, Optional, List, Dict
 from dataclasses import dataclass
 import pathlib
+import pandas as pd
 import pywr
 from pywr.core import Model
 from myanmar_hydro.scenarios.inv_scenario import InvestmentScenario
@@ -97,6 +98,10 @@ class PywrHPScenarioModel:
             if recorder.water_elevation_parameter.name == elev_par_name:
                 return recorder
         return None
+    
+    def to_dataframe(self) -> pd.DataFrame:
+        """Wrapper method for pywr's to_dataframe"""
+        return self.model.to_dataframe()
 
     # Interface methods
 
