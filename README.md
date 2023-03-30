@@ -48,14 +48,24 @@ The models are simulated at a weekly (7 days) time step.
       python3 -m build --sdist --wheel .
       ```
 
+## Fetching input data
+Before the models can be simulated, you will need to download the required model inputs. These are stored in binary `.h5` files and represent time inflow time-series in catchment nodes and rainfall and evaporation time-series at the locations of "large-enough" reservoirs and irrigated areas. The input files are divided into three river basins categories: Irrawaddy, Salween and Sittaung. For each river basin, there are two sets of input data: historical and projected. The projected input data represent 30 different climatic scenarios obtained from global circulation models (GCMs)
+
+To fetch the data, type
+```sh
+myanmar fetch-inputs
+```
+in the Console/Terminal. The data with the underlying folder structure should be automatically fetched into `model_inputs` directory from remote (online) resources.
+
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 ## Usage
 #### Using Command Line Interface (CLI)
 In Terminal/Console
 ```bash
-reemission [input-file] [output-file]
+myanmar --help
 ```
+to get information on the usage of the command line interface commands.
 
 <!-- CONTRIBUTING -->
 ## Contributing
