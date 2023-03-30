@@ -16,6 +16,14 @@ class TypeByVolume(Enum):
     ROR = auto()
     STORAGE = auto()
     UNKNOWN = auto()
+    
+    
+class ModelBasin(Enum):
+    """Basins represented in the pywr model(s).
+    Sittaung contains four basins: Sittaung, Mekong, Rakhine, Tanintharyi"""
+    IRRAWADDY = auto()
+    SALWEEN = auto()
+    SITTAUNG = auto()
 
 
 DefinitiveDamStatus = Literal[ONOFFStatus.ON, ONOFFStatus.OFF]

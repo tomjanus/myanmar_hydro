@@ -6,7 +6,7 @@ from dataclasses import dataclass
 import geopandas as gpd
 from myanmar_hydro.dam_model.template import GenericDam, ONOFFStatus, \
     TypeByVolume
-from myanmar_hydro.dam_model.mya_dam_collection import ModelBasin
+from myanmar_hydro.dam_model.template import ModelBasin
 from myanmar_hydro.utils import get_package_file
 
 
