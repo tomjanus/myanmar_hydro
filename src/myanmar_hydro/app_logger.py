@@ -17,7 +17,7 @@ except (ValueError, TypeError):
     LOGGING_LEVEL = logging.DEBUG
 # Create logging path
 if APP_CONFIG['logging']['log_dir']:
-    logging_path = APP_CONFIG['logging']['log_dir']
+    logging_path = get_package_file(APP_CONFIG['logging']['log_dir'])
 else:
     logging_path = os.path.join(get_package_file(), 'logs')
 # Make logging path folder structure if not present
