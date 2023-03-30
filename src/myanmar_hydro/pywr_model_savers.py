@@ -1,7 +1,8 @@
 """Model saving strategies for pywr model outputs"""
-from typing import ClassVar, List, Protocol
+from typing import ClassVar, List, Protocol, Set, Type, Iterable
+import sys
 import pathlib
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import pandas as pd
 from pywr.core import Model as PywrModel
 from myanmar_hydro.app_logger import create_logger
@@ -156,9 +157,52 @@ def save_pywr_model(
     save_strategy(model, output_file)
 
 
+OUTPUT_SAVERS: Set[Type[PywrModelOutputSaver]] = (
+    PywrModelOutputToCSV, PywrModelOutputToExcel, PywrModelOutputToFeather,
+    PywrModelOutputToHDF, PywrModelOutputToPickle, PywrModelOutputToParquet)
+
+
+@dataclass
+class SaveByExtension:
+    """Saves pywr model output to a file using output saving strategy
+    determined via file extension."""
+    savers: Set[Type[PywrModelOutputSaver]] = field(default_factory=set)
+    
+    def __post_init__(self) -> None:
+        """ """
+        self.register_multiple(savers=OUTPUT_SAVERS)
+
+    def register(self, saver: Type[PywrModelOutputSaver]) -> None:
+        """Register saving strategy"""
+        self.savers.add(saver)
+        
+    def register_multiple(
+            self, savers: Iterable[Type[PywrModelOutputSaver]]) -> None:
+        """Register saving strategy from a list of strategies"""
+        try:
+            for saver in savers:
+                self.savers.add(saver)
+        except TypeError:
+            pywr_saver_logger.error("%s is not iterable", savers)
+
+    def save(self, model: PywrModel, output_file: pathlib.Path) -> None:
+        """Try saving the file with one of the available strategies."""
+        file_extension: str = output_file.suffix
+        for saver in self.savers:
+            if file_extension in saver.extensions:
+                save_pywr_model(model, output_file, saver())
+                break
+        else:
+            pywr_saver_logger.warning(
+                "File extension %s not recognized", file_extension)
+
+
 if __name__ == "__main__":
     """A quick test with a mockup model object"""
-
+    save_by = SaveByExtension()
+    save_by.register_multiple(PywrModelOutputToExcel)
+    print(save_by.savers)
+    sys.exit("Finish earlier")
     class MockPywrModel:
         """Mock PywrModel object for testing output saving strategies"""
         data = {'col1': [1, 2], 'col2': [3, 4]}
