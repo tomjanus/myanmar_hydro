@@ -17,6 +17,10 @@ ON_STATUSES = ['on', 'true', 'yes', 'active']
 OFF_STATUSES = ['off', 'false', 'no', 'inactive']
 
 
+class WrongAssetStatusDictFormat(Exception):
+    """ """
+
+
 class ScenarioKeyNotFound(Exception):
     """
      Attributes:
@@ -65,12 +69,33 @@ class InvestmentScenario:
             key: Optional[str] = None) -> InvestmentScenario:
         """Read configuration from config file. Multiple file formats are
         supported but YAML file format is preferred."""
+        def _validate_data(data: Dict) -> bool:
+            """Validate the dictionary of dam names - txt dam statuses"""
+            for dict_key, value in data.items():
+                if isinstance(value, dict) and isinstance(dict_key, str):
+                    msg1: str = \
+                        "Asset statuses should be strings but are dictionaries\n"
+                    msg2: str = \
+                        "You may be trying to read from config file with multiple models\n"
+                    msg = msg1 + msg2
+                    if key is None:
+                        msg3: str = "Use key to narrow down data"
+                        msg = msg + msg3
+                    raise WrongAssetStatusDictFormat(msg)
+                if not (isinstance(value, str) and isinstance(dict_key, str)):
+                    msg = "Asset status data not in Dict[str, str] format"
+                    raise WrongAssetStatusDictFormat(msg)
+            return True
+        
         data: Dict = read_config(file_name)
         if key is not None:
             try:
                 data = data[key]
             except KeyError as exc:
-                raise ScenarioKeyNotFound(file_name, data, key) from exc
+                raise ScenarioKeyNotFound(
+                    file_name.as_posix(), data, key) from exc
+        # Check if data has the right format
+        _validate_data(data)
         for name, txt_status in data.items():
             data[name] = cls.text_to_status(txt_status)
         return cls(config=data)
