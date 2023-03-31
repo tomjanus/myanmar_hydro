@@ -14,7 +14,7 @@ data:
     manifesto_md5: "97b269d5b731963bc2a8473c7e92880f"
     manifesto_filename: "file_manifesto.yaml"
   pywr:
-    model_folder: '../../models/pywr/'
+    model_folder: '../../models/pywr/sim_hp_recorders/'
     Sittaung:
       hist_newKc: "Sittaung/Sittaung_pywr_historical_southampton_new_Kc.json"
       future_newKc: "Sittaung/Sittaung_pywr_climate_southampton_new_Kc.json"

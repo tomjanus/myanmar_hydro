@@ -137,10 +137,16 @@ model_inputs/Sittaung
 *.lp
 *.mps
 
-under_development/
 .vscode/
 /outputs/
 /models/pywr/temp/
 /bin_data/
 
+# VIM Swap files
+*.swp
+
+# Output csv files from pywr models
 tests/pywr_component_tests/outputs/*.csv
+# File manifesto for model inputs
+model_inputs/file_manifesto.yaml
+

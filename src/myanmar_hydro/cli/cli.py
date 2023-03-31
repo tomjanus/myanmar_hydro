@@ -17,7 +17,6 @@ Why does this file exist, and why not put this in __main__?
 from typing import Dict, Optional
 import logging
 import pathlib
-import copy
 import click
 import pyfiglet
 from pywr.core import Model
@@ -50,60 +49,13 @@ basin_map: Dict[str, ModelBasin] = {
     "thanlwin": ModelBasin.SALWEEN,
     "sittaung": ModelBasin.SITTAUNG}
 
-def simulate_myanmar() -> None:
-    dir_tree, model_file = split_path(model)
-    if not scenario_key:
-        basin = "UNKNOWN"
-    else:
-        try:
-            basin = basin_map[basin.lower()]
-        except KeyError:
-            click.echo(f"Unknown river basin {basin}")
-            return
-    click.echo(
-        f"Simulating {basin} river basin model file `{model_file}` " +
-        f"in path `{dir_tree}`")
-    click.echo("Loading model...\n")
-    model = Model.load(model_file)
-    # Get model name automatically from model file name
-    model_name: str = pathlib.Path(model_file).stem
-    if scenario is not None:
-        # Process model scenario
-        wrapped_model = PyWrModelWrapper(model, basin=basin)
-        # Get scenario name automatically from scenario file name
-        scenario_name: str = pathlib.Path(scenario).stem
-        model_scenario = Scenario.from_file(
-            name=scenario_name, file_name=scenario)
-        sim = ScenarioSimulator(wrapped_model, model_scenario)
-        sim.apply_scenario()
-    else:
-        scenario_name = "undefined"
-        sim = copy.deepcopy(model)
-    click.echo(click.style(
-        f"Calculating model {model_name}, {scenario_name} scenario", 
-        blink=False, bg='blue', fg='black'))
-    try:
-        sim.run()
-    except RuntimeError as error:
-        log.error("Error occured whilst running the model.")
-        if debug and output:
-            log.error(error)
-            # TODO: Save intermediate output
-    else:
-        if output:
-            # TODO: Save final results
-            pass
-    click.echo(click.style(
-        "Calculation finished", blink=False, bg='green', fg='black'))
-
-
 
 @click.group()
 @add_version
 def main(figlet: bool = FIGLET) -> None:
     """------------------------ MYANMAR-HYDRO  ------------------------
 
-You are now using the Command line interface of myanmar_hydro, a
+You are using the Command Line Interface of myanmar_hydro, a
 water resources model of Myanmar, containing hydroelectric reservoirs
 and irriations schemes on a nation-wide scale.
 The model was designed to run using PyWr, a generalised network resource
@@ -160,7 +112,10 @@ def simulate(model: str, scenario: Optional[str], scenario_key: Optional[str],
         "Loading model...", blink=False, bg='blue', fg='black'))
     model_pywr = Model.load(model)
     # Get model name automatically from model file name
-    model_name: str = pathlib.Path(model_file).stem
+    if model_file:
+        model_name: str = pathlib.Path(model_file).stem
+    else:
+        model_name = ""
     if scenario is not None:
         # Instantiate model scenario from file
         _, sc_file = split_path(scenario)
@@ -168,7 +123,7 @@ def simulate(model: str, scenario: Optional[str], scenario_key: Optional[str],
         investment_sc = InvestmentScenario.from_file(
             file_name=pathlib.Path(scenario), key=scenario_key)
         # Build a model dam database from file
-        dam_db = PywrDB.from_file(file=model)
+        dam_db = PywrDB.from_file(file=pathlib.Path(model))
         # Create a dam collection with default dam settings
         dam_collection = PywrDamCollection.from_db(
             pywr_names=investment_sc.assets, dam_db=dam_db)
@@ -184,11 +139,9 @@ def simulate(model: str, scenario: Optional[str], scenario_key: Optional[str],
     sc_model.run()
     # Save results
     if output:
-        # Convert Pywr model outputs to a dataframe
-        df_out = sc_model.model.to_dataframe()
         save_by = SaveByExtension()
         for output_file in output:
-                save_by.save(sc_model, pathlib.Path(output_file))
+            save_by.save(sc_model, pathlib.Path(output_file))
     click.echo(click.style(
         "Calculation finished", blink=False, bg='green', fg='black'))
     
