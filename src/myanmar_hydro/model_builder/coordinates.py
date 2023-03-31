@@ -16,12 +16,14 @@ class GeoDivisionException(Exception):
         self.message = message
         super().__init__(self.message)
 
+
 class GeoMultiplicationException(Exception):
     """ """
     def __init__(self, message="Invalid divisor type") -> None:
         """ """
         self.message = message
         super().__init__(self.message)
+
 
 @dataclass
 class Coordinate:
@@ -160,6 +162,7 @@ class Segment:
 
 if __name__ == "__main__":
     """ """
+    
     def test_coordinates():
         """ """
         coord_input = Coordinate.from_list([97.4008, 19.5621])

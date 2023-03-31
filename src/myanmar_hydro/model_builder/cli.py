@@ -50,6 +50,7 @@ AGG_RES_LIST_FILE = "config/agricultural_reservoir_list.yaml"
 AGG_RES_CONFIG_FILE = "config/agricultural_reservoir_config.yaml"
 MRF_CONFIG_FILE = "config/rivergauge_flows.json"
 
+
 @click.group()
 @add_version
 def main(figlet: bool = FIGLET) -> None:

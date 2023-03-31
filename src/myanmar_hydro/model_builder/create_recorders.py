@@ -4,16 +4,14 @@ from typing import Tuple
 
 
 def create_node_deficit_recorder(
-        rec_name: str, node_name: str,
-        is_constraint: bool = False) -> dict:
+        rec_name: str, node_name: str) -> dict:
     """Creates a simple node deficit recorder with a specified name for a given
     node. The recorder is intended to measure deficits in agricultural and
     potable water abstraction nodes."""
     rec_entry = {
         rec_name: {
             "type": "NumpyArrayNodeDeficitRecorder",
-            "node": node_name,
-            "is_constraint": is_constraint
+            "node": node_name
         }
     }
     return rec_entry
