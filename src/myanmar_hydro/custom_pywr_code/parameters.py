@@ -275,6 +275,9 @@ class IrrigationWaterRequirementParameter(Parameter):
         self.reference_et = reference_et
         self.application_efficiency = application_efficiency
         self.conveyance_efficiency = conveyance_efficiency
+        # Add unit conversion coefficient TODO: Make it a field in the parameter
+        self.unit_conversion = 1e-5  # Assumes evaporation and rain in mm/d
+        # and area in ha
 
     def _ave_crop_field(
             self, crop_frac_dict: Dict[str, float], field: str) -> float:
@@ -309,7 +312,8 @@ class IrrigationWaterRequirementParameter(Parameter):
         else:
             # Irrigation required to meet shortfall in rainfall
             crop_water_requirement = (
-                crop_water_factor * evap - effective_rainfall) * self.area
+                crop_water_factor * evap - effective_rainfall) * self.area * \
+                    self.unit_conversion
         # Calculate overall efficiency
         efficiency = self.application_efficiency * self.conveyance_efficiency
         try:
