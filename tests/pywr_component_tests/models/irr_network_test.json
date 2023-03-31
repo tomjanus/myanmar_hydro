@@ -196,7 +196,7 @@
                     "SOYBEAN": 0.1
                 }
             },
-            "crop_db_url": "crop_parameters.json",
+            "crop_db_url": "../crop_parameters.json",
             "rainfall_parameter": "__Irrigation__:rain_mm",
             "et_parameter": "__Irrigation__:evaporation_mm",
             "crop_water_factor_parameter": {
