@@ -4,6 +4,7 @@ import hashlib
 from typing import Callable, Optional, Dict, Union, Tuple
 import pathlib
 from packaging import version
+import time
 import yaml
 import toml
 import json
@@ -149,3 +150,13 @@ def is_directory(input_path: pathlib.Path) -> bool:
     """Check if the path is a directory by checking if split_path returns file
     """
     return (split_path(input_path)[1] is None)
+
+
+def timeit(func):
+    """Wrapper for timing executions of functions"""
+    def wrapper(*args, **kwargs):
+        tic = time.perf_counter()
+        func(*args, **kwargs)
+        toc = time.perf_counter()
+        print(f"Execution time: {toc - tic:0.4f} seconds")
+    return wrapper
