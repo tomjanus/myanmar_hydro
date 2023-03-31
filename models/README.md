@@ -3,6 +3,10 @@
 * Salween: Contains Salween river basin
 * Sittaung: Contains Sittaung, Mekong, Rakhine and Tanintharyi river basins
 
+## Folders:
+* sim_hp_recorders: Model versions with hydropower recorders only.
+* sim_hp_irr_recorders: Model versions with hydropower recorders plus irrigation water demand and irrigation water deficit recorders.
+
 # Model information
 ## Timestep
 Timestep of one week ("1W") was chosen as a result of a comparison study performed on all three models in which the reservoir volumes and release rates were compared in model reservoirs at three differnet timesteps: daily, weekly and monthly.

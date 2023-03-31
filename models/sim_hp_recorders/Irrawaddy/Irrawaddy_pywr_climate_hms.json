@@ -5,10 +5,21 @@
         "minimum_version": "1.0"
     },
     "timestepper": {
-        "start": "1979-01-31",
-        "end": "2016-12-31",
+        "start": "2017-01-31",
+        "end": "2100-12-31",
         "timestep": 7
     },
+    "scenarios": [
+        {
+            "name": "climate",
+            "size": 30,
+            "slice": [
+                0,
+                30
+            ],
+            "comment": "scenario_comninations: [0] or slice: [0,1]"
+        }
+    ],
     "recorders": {
         "__Buywa_Turbine__:energy": {
             "type": "HydroPowerRecorder",
@@ -545,363 +556,423 @@
     "parameters": {
         "__catchment_Chindwin_Irrawaddy_merge__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Chindwin_Irrawaddy_merge__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Chindwin_Irrawaddy_merge__:flow"
         },
         "__catchment_Chipwi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Chipwi__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Chipwi__:flow"
         },
         "__catchment_Delta_West_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Delta_West_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Delta_West_Irrigation__:flow"
         },
         "__catchment_Irrawaddy_Thapanzeik_junction__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Irrawaddy_Thapanzeik_junction__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Irrawaddy_Thapanzeik_junction__:flow"
         },
         "__catchment_Kintat__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Kintat__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Kintat__:flow"
         },
         "__catchment_Linzin_et_al_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Linzin_et_al_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Linzin_et_al_Irrigation__:flow"
         },
         "__catchment_Male-Nattaung_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Male-Nattaung_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Male-Nattaung_Irrigation__:flow"
         },
         "__catchment_Mandalay_junction__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Mandalay_junction__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Mandalay_junction__:flow"
         },
         "__catchment_Ma_Mya_et_al_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Ma_Mya_et_al_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Ma_Mya_et_al_Irrigation__:flow"
         },
         "__catchment_Myitsone__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Myitsone__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Myitsone__:flow"
         },
         "__catchment_Nyangdom__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nyangdom__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nyangdom__:flow"
         },
         "__catchment_Shwedaung_et_al_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Shwedaung_et_al_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Shwedaung_et_al_Irrigation__:flow"
         },
         "__catchment_South_Khayan_Yezagyo_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_South_Khayan_Yezagyo_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_South_Khayan_Yezagyo_Irrigation__:flow"
         },
         "__catchment_Tabuhla_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Tabuhla_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Tabuhla_Irrigation__:flow"
         },
         "__catchment_Upper_Yeywa__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Upper_Yeywa__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Upper_Yeywa__:flow"
         },
         "__catchment_Yangon_Domestic_1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Yangon_Domestic_1__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Yangon_Domestic_1__:flow"
         },
         "__catchment_Yangon_Domestic_2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Yangon_Domestic_2__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Yangon_Domestic_2__:flow"
         },
         "__catchment_Chipwi_Nge__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Chipwi_Nge__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Chipwi_Nge__:flow"
         },
         "__catchment_Dapein_1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Dapein_1__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Dapein_1__:flow"
         },
         "__catchment_Dapein_2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Dapein_2__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Dapein_2__:flow"
         },
         "__catchment_Dum_Ban__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Dum_Ban__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Dum_Ban__:flow"
         },
         "__catchment_Gaw_Lan__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Gaw_Lan__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Gaw_Lan__:flow"
         },
         "__catchment_Hkankawn__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Hkankawn__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Hkankawn__:flow"
         },
         "__catchment_Khaunglanphu__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Khaunglanphu__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Khaunglanphu__:flow"
         },
         "__catchment_Kinda__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Kinda__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Kinda__:flow"
         },
         "__catchment_Lawngdin__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Lawngdin__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Lawngdin__:flow"
         },
         "__catchment_Laza__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Laza__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Laza__:flow"
         },
         "__catchment_Mali__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Mali__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Mali__:flow"
         },
         "__catchment_Manipur__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Manipur__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Manipur__:flow"
         },
         "__catchment_Middle_Yeywa__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Middle_Yeywa__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Middle_Yeywa__:flow"
         },
         "__catchment_Mindon__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Mindon__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Mindon__:flow"
         },
         "__catchment_Mone_Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Mone_Chaung__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Mone_Chaung__:flow"
         },
         "__catchment_Myittha__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Myittha__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Myittha__:flow"
         },
         "__catchment_Myogyi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Myogyi__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Myogyi__:flow"
         },
         "__catchment_Nam_Hsim__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Hsim__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Hsim__:flow"
         },
         "__catchment_Nam_Lang__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Lang__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Lang__:flow"
         },
         "__catchment_Nam_Li__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Li__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Li__:flow"
         },
         "__catchment_Nam_Paw__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Paw__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Paw__:flow"
         },
         "__catchment_Nam_Tabak_I__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Tabak_I__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Tabak_I__:flow"
         },
         "__catchment_Nam_Tabak_II__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Tabak_II__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Tabak_II__:flow"
         },
         "__catchment_Nam_Tu__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Nam_Tu__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Nam_Tu__:flow"
         },
         "__catchment_North_Yamar_et_al_Irrigation__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_North_Yamar_et_al_Irrigation__:flow"
+            "scenario": "climate",
+            "key": "__catchment_North_Yamar_et_al_Irrigation__:flow"
         },
         "__catchment_Pisa__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Pisa__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Pisa__:flow"
         },
         "__catchment_Renan__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Renan__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Renan__:flow"
         },
         "__catchment_Sedawgyi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Sedawgyi__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Sedawgyi__:flow"
         },
         "__catchment_Shweli1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Shweli1__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Shweli1__:flow"
         },
         "__catchment_Shweli2__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Shweli2__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Shweli2__:flow"
         },
         "__catchment_Shweli3__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Shweli3__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Shweli3__:flow"
         },
         "__catchment_Tamanthi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Tamanthi__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Tamanthi__:flow"
         },
         "__catchment_Tawog Hka__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Tawog Hka__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Tawog Hka__:flow"
         },
         "__catchment_Ta_Nai_Hka__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Ta_Nai_Hka__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Ta_Nai_Hka__:flow"
         },
         "__catchment_Ta_Rung_Hka__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Ta_Rung_Hka__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Ta_Rung_Hka__:flow"
         },
         "__catchment_Thapanzeik__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Thapanzeik__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Thapanzeik__:flow"
         },
         "__catchment_Tongxinqiao__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Tongxinqiao__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Tongxinqiao__:flow"
         },
         "__catchment_Upper_Buywa__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Upper_Buywa__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Upper_Buywa__:flow"
         },
         "__catchment_Upper_Sedawgyi__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Upper_Sedawgyi__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Upper_Sedawgyi__:flow"
         },
         "__catchment_U_Yu_Chaung__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_U_Yu_Chaung__:flow"
+            "scenario": "climate",
+            "key": "__catchment_U_Yu_Chaung__:flow"
         },
         "__catchment_Wutsok__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Wutsok__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Wutsok__:flow"
         },
         "__catchment_Yeywa__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Yeywa__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Yeywa__:flow"
         },
         "__catchment_Zawgyi1__:flow": {
             "type": "dataframeparameter",
-            "url": "../../../model_inputs/Irrawaddy/historical/southampton/new_Kc/historical_catchment_flows.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/hms/catchment_flows_multiindex.h5",
             "index_col": "timestamp",
-            "column": "__catchment_Zawgyi1__:flow"
+            "scenario": "climate",
+            "key": "__catchment_Zawgyi1__:flow"
         },
         "__Delta_Central_Irrigation__": {
             "type": "IrrigationWaterRequirement",
@@ -950,8 +1021,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1021,8 +1092,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1088,8 +1159,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1183,8 +1254,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1270,8 +1341,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Kinda__:rain",
-            "et_parameter": "__Kinda__:evaporation",
+            "rainfall_parameter": "__Kinda__:rain_mm",
+            "et_parameter": "__Kinda__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1357,8 +1428,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1444,8 +1515,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Sedawgyi__:rain",
-            "et_parameter": "__Sedawgyi__:evaporation",
+            "rainfall_parameter": "__Sedawgyi__:rain_mm",
+            "et_parameter": "__Sedawgyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1531,8 +1602,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1598,8 +1669,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1685,8 +1756,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myittha__:rain",
-            "et_parameter": "__Myittha__:evaporation",
+            "rainfall_parameter": "__Myittha__:rain_mm",
+            "et_parameter": "__Myittha__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1772,8 +1843,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myogyi__:rain",
-            "et_parameter": "__Myogyi__:evaporation",
+            "rainfall_parameter": "__Myogyi__:rain_mm",
+            "et_parameter": "__Myogyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1843,8 +1914,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myittha__:rain",
-            "et_parameter": "__Myittha__:evaporation",
+            "rainfall_parameter": "__Myittha__:rain_mm",
+            "et_parameter": "__Myittha__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1918,8 +1989,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2005,8 +2076,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Sedawgyi__:rain",
-            "et_parameter": "__Sedawgyi__:evaporation",
+            "rainfall_parameter": "__Sedawgyi__:rain_mm",
+            "et_parameter": "__Sedawgyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2080,8 +2151,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2167,8 +2238,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Manipur__:rain",
-            "et_parameter": "__Manipur__:evaporation",
+            "rainfall_parameter": "__Manipur__:rain_mm",
+            "et_parameter": "__Manipur__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2238,8 +2309,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Thapanzeik__:rain",
-            "et_parameter": "__Thapanzeik__:evaporation",
+            "rainfall_parameter": "__Thapanzeik__:rain_mm",
+            "et_parameter": "__Thapanzeik__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2325,8 +2396,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myogyi__:rain",
-            "et_parameter": "__Myogyi__:evaporation",
+            "rainfall_parameter": "__Myogyi__:rain_mm",
+            "et_parameter": "__Myogyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2412,8 +2483,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Zawgyi2__:rain",
-            "et_parameter": "__Zawgyi2__:evaporation",
+            "rainfall_parameter": "__Zawgyi2__:rain_mm",
+            "et_parameter": "__Zawgyi2__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -4342,9 +4413,10 @@
         },
         "__Buywa__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Buywa"
+            "scenario": "climate",
+            "key": "Buywa"
         },
         "__Buywa__:rain": {
             "type": "aggregated",
@@ -4357,9 +4429,10 @@
         },
         "__Buywa__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Buywa"
+            "scenario": "climate",
+            "key": "Buywa"
         },
         "__Buywa__:evaporation": {
             "type": "aggregated",
@@ -4372,9 +4445,10 @@
         },
         "__Dum Ban__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Dum Ban"
+            "scenario": "climate",
+            "key": "Dum Ban"
         },
         "__Dum Ban__:rain": {
             "type": "aggregated",
@@ -4387,9 +4461,10 @@
         },
         "__Dum Ban__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Dum Ban"
+            "scenario": "climate",
+            "key": "Dum Ban"
         },
         "__Dum Ban__:evaporation": {
             "type": "aggregated",
@@ -4402,9 +4477,10 @@
         },
         "__Khaunglanphu__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Khaunglanphu"
+            "scenario": "climate",
+            "key": "Khaunglanphu"
         },
         "__Khaunglanphu__:rain": {
             "type": "aggregated",
@@ -4417,9 +4493,10 @@
         },
         "__Khaunglanphu__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Khaunglanphu"
+            "scenario": "climate",
+            "key": "Khaunglanphu"
         },
         "__Khaunglanphu__:evaporation": {
             "type": "aggregated",
@@ -4432,9 +4509,10 @@
         },
         "__Kinda__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Kinda"
+            "scenario": "climate",
+            "key": "Kinda"
         },
         "__Kinda__:rain": {
             "type": "aggregated",
@@ -4447,9 +4525,10 @@
         },
         "__Kinda__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Kinda"
+            "scenario": "climate",
+            "key": "Kinda"
         },
         "__Kinda__:evaporation": {
             "type": "aggregated",
@@ -4462,9 +4541,10 @@
         },
         "__Kyee Ohn Kyee Wa__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Kyee Ohn Kyee Wa"
+            "scenario": "climate",
+            "key": "Kyee Ohn Kyee Wa"
         },
         "__Kyee Ohn Kyee Wa__:rain": {
             "type": "aggregated",
@@ -4477,9 +4557,10 @@
         },
         "__Kyee Ohn Kyee Wa__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Kyee Ohn Kyee Wa"
+            "scenario": "climate",
+            "key": "Kyee Ohn Kyee Wa"
         },
         "__Kyee Ohn Kyee Wa__:evaporation": {
             "type": "aggregated",
@@ -4492,9 +4573,10 @@
         },
         "__Laza__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Laza"
+            "scenario": "climate",
+            "key": "Laza"
         },
         "__Laza__:rain": {
             "type": "aggregated",
@@ -4507,9 +4589,10 @@
         },
         "__Laza__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Laza"
+            "scenario": "climate",
+            "key": "Laza"
         },
         "__Laza__:evaporation": {
             "type": "aggregated",
@@ -4522,9 +4605,10 @@
         },
         "__Mandalay_Domestic_Water__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Mandalay_Domestic_Water"
+            "scenario": "climate",
+            "key": "Mandalay_Domestic_Water"
         },
         "__Mandalay_Domestic_Water__:rain": {
             "type": "aggregated",
@@ -4537,9 +4621,10 @@
         },
         "__Mandalay_Domestic_Water__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Mandalay_Domestic_Water"
+            "scenario": "climate",
+            "key": "Mandalay_Domestic_Water"
         },
         "__Mandalay_Domestic_Water__:evaporation": {
             "type": "aggregated",
@@ -4552,9 +4637,10 @@
         },
         "__Manipur__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Manipur"
+            "scenario": "climate",
+            "key": "Manipur"
         },
         "__Manipur__:rain": {
             "type": "aggregated",
@@ -4567,9 +4653,10 @@
         },
         "__Manipur__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Manipur"
+            "scenario": "climate",
+            "key": "Manipur"
         },
         "__Manipur__:evaporation": {
             "type": "aggregated",
@@ -4582,9 +4669,10 @@
         },
         "__Middle Yeywa__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Middle Yeywa"
+            "scenario": "climate",
+            "key": "Middle Yeywa"
         },
         "__Middle Yeywa__:rain": {
             "type": "aggregated",
@@ -4597,9 +4685,10 @@
         },
         "__Middle Yeywa__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Middle Yeywa"
+            "scenario": "climate",
+            "key": "Middle Yeywa"
         },
         "__Middle Yeywa__:evaporation": {
             "type": "aggregated",
@@ -4612,9 +4701,10 @@
         },
         "__Mone Chaung__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Mone Chaung"
+            "scenario": "climate",
+            "key": "Mone Chaung"
         },
         "__Mone Chaung__:rain": {
             "type": "aggregated",
@@ -4627,9 +4717,10 @@
         },
         "__Mone Chaung__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Mone Chaung"
+            "scenario": "climate",
+            "key": "Mone Chaung"
         },
         "__Mone Chaung__:evaporation": {
             "type": "aggregated",
@@ -4642,9 +4733,10 @@
         },
         "__Myitsone__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Myitsone"
+            "scenario": "climate",
+            "key": "Myitsone"
         },
         "__Myitsone__:rain": {
             "type": "aggregated",
@@ -4657,9 +4749,10 @@
         },
         "__Myitsone__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Myitsone"
+            "scenario": "climate",
+            "key": "Myitsone"
         },
         "__Myitsone__:evaporation": {
             "type": "aggregated",
@@ -4672,9 +4765,10 @@
         },
         "__Myittha__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Myittha"
+            "scenario": "climate",
+            "key": "Myittha"
         },
         "__Myittha__:rain": {
             "type": "aggregated",
@@ -4687,9 +4781,10 @@
         },
         "__Myittha__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Myittha"
+            "scenario": "climate",
+            "key": "Myittha"
         },
         "__Myittha__:evaporation": {
             "type": "aggregated",
@@ -4702,9 +4797,10 @@
         },
         "__Myogyi__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Myogyi"
+            "scenario": "climate",
+            "key": "Myogyi"
         },
         "__Myogyi__:rain": {
             "type": "aggregated",
@@ -4717,9 +4813,10 @@
         },
         "__Myogyi__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Myogyi"
+            "scenario": "climate",
+            "key": "Myogyi"
         },
         "__Myogyi__:evaporation": {
             "type": "aggregated",
@@ -4732,9 +4829,10 @@
         },
         "__Nam Hsim__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam Hsim"
+            "scenario": "climate",
+            "key": "Nam Hsim"
         },
         "__Nam Hsim__:rain": {
             "type": "aggregated",
@@ -4747,9 +4845,10 @@
         },
         "__Nam Hsim__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam Hsim"
+            "scenario": "climate",
+            "key": "Nam Hsim"
         },
         "__Nam Hsim__:evaporation": {
             "type": "aggregated",
@@ -4762,9 +4861,10 @@
         },
         "__Nam Lang__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam Lang"
+            "scenario": "climate",
+            "key": "Nam Lang"
         },
         "__Nam Lang__:rain": {
             "type": "aggregated",
@@ -4777,9 +4877,10 @@
         },
         "__Nam Lang__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam Lang"
+            "scenario": "climate",
+            "key": "Nam Lang"
         },
         "__Nam Lang__:evaporation": {
             "type": "aggregated",
@@ -4792,9 +4893,10 @@
         },
         "__Nam Tu__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam Tu"
+            "scenario": "climate",
+            "key": "Nam Tu"
         },
         "__Nam Tu__:rain": {
             "type": "aggregated",
@@ -4807,9 +4909,10 @@
         },
         "__Nam Tu__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam Tu"
+            "scenario": "climate",
+            "key": "Nam Tu"
         },
         "__Nam Tu__:evaporation": {
             "type": "aggregated",
@@ -4822,9 +4925,10 @@
         },
         "__Nam_Paw__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam_Paw"
+            "scenario": "climate",
+            "key": "Nam_Paw"
         },
         "__Nam_Paw__:rain": {
             "type": "aggregated",
@@ -4837,9 +4941,10 @@
         },
         "__Nam_Paw__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Nam_Paw"
+            "scenario": "climate",
+            "key": "Nam_Paw"
         },
         "__Nam_Paw__:evaporation": {
             "type": "aggregated",
@@ -4852,9 +4957,10 @@
         },
         "__Renan__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Renan"
+            "scenario": "climate",
+            "key": "Renan"
         },
         "__Renan__:rain": {
             "type": "aggregated",
@@ -4867,9 +4973,10 @@
         },
         "__Renan__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Renan"
+            "scenario": "climate",
+            "key": "Renan"
         },
         "__Renan__:evaporation": {
             "type": "aggregated",
@@ -4882,9 +4989,10 @@
         },
         "__Sedawgyi__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Sedawgyi"
+            "scenario": "climate",
+            "key": "Sedawgyi"
         },
         "__Sedawgyi__:rain": {
             "type": "aggregated",
@@ -4897,9 +5005,10 @@
         },
         "__Sedawgyi__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Sedawgyi"
+            "scenario": "climate",
+            "key": "Sedawgyi"
         },
         "__Sedawgyi__:evaporation": {
             "type": "aggregated",
@@ -4912,9 +5021,10 @@
         },
         "__Shweli3__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Shweli3"
+            "scenario": "climate",
+            "key": "Shweli3"
         },
         "__Shweli3__:rain": {
             "type": "aggregated",
@@ -4927,9 +5037,10 @@
         },
         "__Shweli3__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Shweli3"
+            "scenario": "climate",
+            "key": "Shweli3"
         },
         "__Shweli3__:evaporation": {
             "type": "aggregated",
@@ -4942,9 +5053,10 @@
         },
         "__Ta Rung Hka__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Ta Rung Hka"
+            "scenario": "climate",
+            "key": "Ta Rung Hka"
         },
         "__Ta Rung Hka__:rain": {
             "type": "aggregated",
@@ -4957,9 +5069,10 @@
         },
         "__Ta Rung Hka__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Ta Rung Hka"
+            "scenario": "climate",
+            "key": "Ta Rung Hka"
         },
         "__Ta Rung Hka__:evaporation": {
             "type": "aggregated",
@@ -4972,9 +5085,10 @@
         },
         "__Tamanthi__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Tamanthi"
+            "scenario": "climate",
+            "key": "Tamanthi"
         },
         "__Tamanthi__:rain": {
             "type": "aggregated",
@@ -4987,9 +5101,10 @@
         },
         "__Tamanthi__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Tamanthi"
+            "scenario": "climate",
+            "key": "Tamanthi"
         },
         "__Tamanthi__:evaporation": {
             "type": "aggregated",
@@ -5002,9 +5117,10 @@
         },
         "__Tawog Hka__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Tawog Hka"
+            "scenario": "climate",
+            "key": "Tawog Hka"
         },
         "__Tawog Hka__:rain": {
             "type": "aggregated",
@@ -5017,9 +5133,10 @@
         },
         "__Tawog Hka__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Tawog Hka"
+            "scenario": "climate",
+            "key": "Tawog Hka"
         },
         "__Tawog Hka__:evaporation": {
             "type": "aggregated",
@@ -5032,9 +5149,10 @@
         },
         "__Thapanzeik__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Thapanzeik"
+            "scenario": "climate",
+            "key": "Thapanzeik"
         },
         "__Thapanzeik__:rain": {
             "type": "aggregated",
@@ -5047,9 +5165,10 @@
         },
         "__Thapanzeik__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Thapanzeik"
+            "scenario": "climate",
+            "key": "Thapanzeik"
         },
         "__Thapanzeik__:evaporation": {
             "type": "aggregated",
@@ -5062,9 +5181,10 @@
         },
         "__Upper Buywa__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Upper Buywa"
+            "scenario": "climate",
+            "key": "Upper Buywa"
         },
         "__Upper Buywa__:rain": {
             "type": "aggregated",
@@ -5077,9 +5197,10 @@
         },
         "__Upper Buywa__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Upper Buywa"
+            "scenario": "climate",
+            "key": "Upper Buywa"
         },
         "__Upper Buywa__:evaporation": {
             "type": "aggregated",
@@ -5092,9 +5213,10 @@
         },
         "__Upper Sedawgyi__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Upper Sedawgyi"
+            "scenario": "climate",
+            "key": "Upper Sedawgyi"
         },
         "__Upper Sedawgyi__:rain": {
             "type": "aggregated",
@@ -5107,9 +5229,10 @@
         },
         "__Upper Sedawgyi__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Upper Sedawgyi"
+            "scenario": "climate",
+            "key": "Upper Sedawgyi"
         },
         "__Upper Sedawgyi__:evaporation": {
             "type": "aggregated",
@@ -5122,9 +5245,10 @@
         },
         "__Upper Yeywa__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Upper Yeywa"
+            "scenario": "climate",
+            "key": "Upper Yeywa"
         },
         "__Upper Yeywa__:rain": {
             "type": "aggregated",
@@ -5137,9 +5261,10 @@
         },
         "__Upper Yeywa__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Upper Yeywa"
+            "scenario": "climate",
+            "key": "Upper Yeywa"
         },
         "__Upper Yeywa__:evaporation": {
             "type": "aggregated",
@@ -5152,9 +5277,10 @@
         },
         "__Yeywa__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Yeywa"
+            "scenario": "climate",
+            "key": "Yeywa"
         },
         "__Yeywa__:rain": {
             "type": "aggregated",
@@ -5167,9 +5293,10 @@
         },
         "__Yeywa__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Yeywa"
+            "scenario": "climate",
+            "key": "Yeywa"
         },
         "__Yeywa__:evaporation": {
             "type": "aggregated",
@@ -5182,9 +5309,10 @@
         },
         "__Zawgyi2__:rain_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_precipitation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_precipitation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Zawgyi2"
+            "scenario": "climate",
+            "key": "Zawgyi2"
         },
         "__Zawgyi2__:rain": {
             "type": "aggregated",
@@ -5197,9 +5325,10 @@
         },
         "__Zawgyi2__:evaporation_mm": {
             "type": "dataframe",
-            "url": "../../../model_inputs/Irrawaddy/historical/baseline_reservoir_evaporation.h5",
+            "url": "../../../model_inputs/Irrawaddy/climate_change/reservoir_evaporation_multiindex.h5",
             "index_col": "timestamp",
-            "column": "Zawgyi2"
+            "scenario": "climate",
+            "key": "Zawgyi2"
         },
         "__Zawgyi2__:evaporation": {
             "type": "aggregated",
@@ -11695,8 +11824,8 @@
             "flow": "__Buywa__:rain",
             "position": {
                 "geographic": [
-                    94.20649789755008,
-                    20.632214167577118
+                    94.171972399442,
+                    20.722156165151585
                 ]
             }
         },
@@ -11708,8 +11837,8 @@
             "max_flow": "__Buywa__:evaporation",
             "position": {
                 "geographic": [
-                    94.21438206988836,
-                    20.6627
+                    94.20540045410877,
+                    20.695086660221666
                 ]
             }
         },
@@ -11719,8 +11848,8 @@
             "flow": "__Dum Ban__:rain",
             "position": {
                 "geographic": [
-                    97.88122355798396,
-                    25.566745629313683
+                    97.95203357559838,
+                    25.46561844380026
                 ]
             }
         },
@@ -11732,8 +11861,8 @@
             "max_flow": "__Dum Ban__:evaporation",
             "position": {
                 "geographic": [
-                    97.8647236824465,
-                    25.462569515147152
+                    97.96807040651096,
+                    25.523445387920713
                 ]
             }
         },
@@ -11743,8 +11872,8 @@
             "flow": "__Khaunglanphu__:rain",
             "position": {
                 "geographic": [
-                    98.40496568508942,
-                    26.78928196996537
+                    98.41865434971187,
+                    26.798342299431013
                 ]
             }
         },
@@ -11756,8 +11885,8 @@
             "max_flow": "__Khaunglanphu__:evaporation",
             "position": {
                 "geographic": [
-                    98.3179438348484,
-                    26.825327600557998
+                    98.43981335647493,
+                    26.853463396569254
                 ]
             }
         },
@@ -11767,8 +11896,8 @@
             "flow": "__Kinda__:rain",
             "position": {
                 "geographic": [
-                    96.38242674915388,
-                    21.152801535417403
+                    96.29919306544417,
+                    21.22388981705384
                 ]
             }
         },
@@ -11780,8 +11909,8 @@
             "max_flow": "__Kinda__:evaporation",
             "position": {
                 "geographic": [
-                    96.27048014604188,
-                    21.126956625654284
+                    96.28373884668599,
+                    21.215672663181163
                 ]
             }
         },
@@ -11791,8 +11920,8 @@
             "flow": "__Kyee Ohn Kyee Wa__:rain",
             "position": {
                 "geographic": [
-                    94.39336735252768,
-                    20.398246125145004
+                    94.35056557750096,
+                    20.319415062030245
                 ]
             }
         },
@@ -11804,8 +11933,8 @@
             "max_flow": "__Kyee Ohn Kyee Wa__:evaporation",
             "position": {
                 "geographic": [
-                    94.45111981539569,
-                    20.385970460209805
+                    94.46940546962541,
+                    20.315265081550944
                 ]
             }
         },
@@ -11815,8 +11944,8 @@
             "flow": "__Laza__:rain",
             "position": {
                 "geographic": [
-                    97.7139562361696,
-                    26.486194552590717
+                    97.80728583242288,
+                    26.42900210244992
                 ]
             }
         },
@@ -11828,8 +11957,8 @@
             "max_flow": "__Laza__:evaporation",
             "position": {
                 "geographic": [
-                    97.82425770056898,
-                    26.442745650288128
+                    97.77022703386747,
+                    26.54653759533006
                 ]
             }
         },
@@ -11839,8 +11968,8 @@
             "flow": "__Mandalay_Domestic_Water__:rain",
             "position": {
                 "geographic": [
-                    96.16141335647494,
-                    21.950963396569254
+                    96.10666339656926,
+                    22.00571335647494
                 ]
             }
         },
@@ -11852,8 +11981,8 @@
             "max_flow": "__Mandalay_Domestic_Water__:evaporation",
             "position": {
                 "geographic": [
-                    96.15050997609818,
-                    21.907232326443054
+                    96.08378745045339,
+                    22.00431420367207
                 ]
             }
         },
@@ -11863,8 +11992,8 @@
             "flow": "__Manipur__:rain",
             "position": {
                 "geographic": [
-                    93.95441254954662,
-                    22.87481420367207
+                    93.97344802986375,
+                    22.86653734126686
                 ]
             }
         },
@@ -11876,8 +12005,8 @@
             "max_flow": "__Manipur__:evaporation",
             "position": {
                 "geographic": [
-                    93.94249099325815,
-                    22.751004107802977
+                    93.94468053350663,
+                    22.751157215372174
                 ]
             }
         },
@@ -11887,8 +12016,8 @@
             "flow": "__Middle Yeywa__:rain",
             "position": {
                 "geographic": [
-                    96.8873453879207,
-                    21.899229593489043
+                    96.92407266318116,
+                    21.923538846685993
                 ]
             }
         },
@@ -11900,8 +12029,8 @@
             "max_flow": "__Middle Yeywa__:evaporation",
             "position": {
                 "geographic": [
-                    96.81169205420952,
-                    21.94742608252739
+                    96.81668196996536,
+                    21.932934314910565
                 ]
             }
         },
@@ -11911,8 +12040,8 @@
             "flow": "__Mone Chaung__:rain",
             "position": {
                 "geographic": [
-                    94.26748493796975,
-                    20.550634422499044
+                    94.23926307703638,
+                    20.428392112738774
                 ]
             }
         },
@@ -11924,8 +12053,8 @@
             "max_flow": "__Mone Chaung__:evaporation",
             "position": {
                 "geographic": [
-                    94.23818064315596,
-                    20.55242674995152
+                    94.30512833452501,
+                    20.461952137666724
                 ]
             }
         },
@@ -11935,8 +12064,8 @@
             "flow": "__Myitsone__:rain",
             "position": {
                 "geographic": [
-                    97.56114802986374,
-                    25.76463734126686
+                    97.49357757979129,
+                    25.658572980348797
                 ]
             }
         },
@@ -11948,8 +12077,8 @@
             "max_flow": "__Myitsone__:evaporation",
             "position": {
                 "geographic": [
-                    97.58670440232545,
-                    25.69246837176302
+                    97.55834103494418,
+                    25.657442530034125
                 ]
             }
         },
@@ -11959,8 +12088,8 @@
             "flow": "__Myittha__:rain",
             "position": {
                 "geographic": [
-                    94.10260788726123,
-                    21.98286307703639
+                    94.00533679276286,
+                    21.94056840142251
                 ]
             }
         },
@@ -11972,8 +12101,8 @@
             "max_flow": "__Myittha__:evaporation",
             "position": {
                 "geographic": [
-                    94.00905896505581,
-                    21.938242530034124
+                    94.05571254954661,
+                    22.05371420367207
                 ]
             }
         },
@@ -11983,8 +12112,8 @@
             "flow": "__Myogyi__:rain",
             "position": {
                 "geographic": [
-                    96.42544103494419,
-                    21.519657469965875
+                    96.40921254954662,
+                    21.40418579632793
                 ]
             }
         },
@@ -11996,8 +12125,8 @@
             "max_flow": "__Myogyi__:evaporation",
             "position": {
                 "geographic": [
-                    96.34654229943102,
-                    21.506454349711873
+                    96.36643431491058,
+                    21.408681969965368
                 ]
             }
         },
@@ -12007,8 +12136,8 @@
             "flow": "__Nam Hsim__:rain",
             "position": {
                 "geographic": [
-                    97.18413442249904,
-                    22.542715062030243
+                    97.06655437068632,
+                    22.586676442016053
                 ]
             }
         },
@@ -12020,8 +12149,8 @@
             "max_flow": "__Nam Hsim__:evaporation",
             "position": {
                 "geographic": [
-                    97.15057511107088,
-                    22.61809050960481
+                    97.1573224202087,
+                    22.507772980348797
                 ]
             }
         },
@@ -12031,8 +12160,8 @@
             "flow": "__Nam Lang__:rain",
             "position": {
                 "geographic": [
-                    97.27626568508943,
-                    22.216218030034632
+                    97.25089455259071,
+                    22.096856236169593
                 ]
             }
         },
@@ -12044,8 +12173,8 @@
             "max_flow": "__Nam Lang__:evaporation",
             "position": {
                 "geographic": [
-                    97.18999453037459,
-                    22.18223491844906
+                    97.19782733681883,
+                    22.122738846685994
                 ]
             }
         },
@@ -12055,8 +12184,8 @@
             "flow": "__Nam Tu__:rain",
             "position": {
                 "geographic": [
-                    97.25750410780297,
-                    22.724890993258143
+                    97.25837325004848,
+                    22.732519356844037
                 ]
             }
         },
@@ -12068,8 +12197,8 @@
             "max_flow": "__Nam Tu__:evaporation",
             "position": {
                 "geographic": [
-                    97.38180794579048,
-                    22.73467391747261
+                    97.26330949039519,
+                    22.69502488892912
                 ]
             }
         },
@@ -12079,8 +12208,8 @@
             "flow": "__Nam_Paw__:rain",
             "position": {
                 "geographic": [
-                    97.8879786563783,
-                    23.89747842775808
+                    97.9603854685412,
+                    23.907010965421666
                 ]
             }
         },
@@ -12092,8 +12221,8 @@
             "max_flow": "__Nam_Paw__:evaporation",
             "position": {
                 "geographic": [
-                    97.8546562361696,
-                    23.955194552590715
+                    97.88701416757712,
+                    23.89800210244992
                 ]
             }
         },
@@ -12103,8 +12232,8 @@
             "flow": "__Renan__:rain",
             "position": {
                 "geographic": [
-                    98.12576320723713,
-                    27.575531598577488
+                    98.0916974434413,
+                    27.586272492644547
                 ]
             }
         },
@@ -12116,8 +12245,8 @@
             "max_flow": "__Renan__:evaporation",
             "position": {
                 "geographic": [
-                    98.15313759533005,
-                    27.51682703386748
+                    98.1047453879207,
+                    27.462129593489042
                 ]
             }
         },
@@ -12127,8 +12256,8 @@
             "flow": "__Sedawgyi__:rain",
             "position": {
                 "geographic": [
-                    96.27270210244991,
-                    22.396685832422882
+                    96.3572213436217,
+                    22.421721572241918
                 ]
             }
         },
@@ -12140,8 +12269,8 @@
             "max_flow": "__Sedawgyi__:evaporation",
             "position": {
                 "geographic": [
-                    96.27070949039518,
-                    22.33962488892912
+                    96.35818583242288,
+                    22.31120210244992
                 ]
             }
         },
@@ -12151,8 +12280,8 @@
             "flow": "__Shweli3__:rain",
             "position": {
                 "geographic": [
-                    96.84464337434571,
-                    23.356019853958127
+                    96.85278903457832,
+                    23.348685468541202
                 ]
             }
         },
@@ -12164,8 +12293,8 @@
             "max_flow": "__Shweli3__:evaporation",
             "position": {
                 "geographic": [
-                    96.74426240466994,
-                    23.31237296613252
+                    96.77535896505582,
+                    23.251342530034126
                 ]
             }
         },
@@ -12175,8 +12304,8 @@
             "flow": "__Ta Rung Hka__:rain",
             "position": {
                 "geographic": [
-                    96.40901018294616,
-                    26.734006934555833
+                    96.40796557750096,
+                    26.730884937969755
                 ]
             }
         },
@@ -12188,8 +12317,8 @@
             "max_flow": "__Ta Rung Hka__:evaporation",
             "position": {
                 "geographic": [
-                    96.51897266318117,
-                    26.675538846685992
+                    96.41788014604188,
+                    26.674656625654283
                 ]
             }
         },
@@ -12199,8 +12328,8 @@
             "flow": "__Tamanthi__:rain",
             "position": {
                 "geographic": [
-                    95.23467110767344,
-                    25.306313568542855
+                    95.26983431491057,
+                    25.367218030034632
                 ]
             }
         },
@@ -12212,8 +12341,8 @@
             "max_flow": "__Tamanthi__:evaporation",
             "position": {
                 "geographic": [
-                    95.3602437638304,
-                    25.312894552590716
+                    95.25066951514715,
+                    25.352776317553502
                 ]
             }
         },
@@ -12223,8 +12352,8 @@
             "flow": "__Tawog Hka__:rain",
             "position": {
                 "geographic": [
-                    96.53806339656926,
-                    26.370613356474937
+                    96.51412492271743,
+                    26.247460584684312
                 ]
             }
         },
@@ -12236,8 +12365,8 @@
             "max_flow": "__Tawog Hka__:evaporation",
             "position": {
                 "geographic": [
-                    96.51732608252739,
-                    26.246692054209518
+                    96.52491946649337,
+                    26.245557215372173
                 ]
             }
         },
@@ -12247,8 +12376,8 @@
             "flow": "__Thapanzeik__:rain",
             "position": {
                 "geographic": [
-                    95.33862134362171,
-                    23.40432157224192
+                    95.36740323994223,
+                    23.372356037987824
                 ]
             }
         },
@@ -12260,8 +12389,8 @@
             "max_flow": "__Thapanzeik__:evaporation",
             "position": {
                 "geographic": [
-                    95.32643264747233,
-                    23.409246125145003
+                    95.28759306544417,
+                    23.28971018294616
                 ]
             }
         },
@@ -12271,8 +12400,8 @@
             "flow": "__Upper Buywa__:rain",
             "position": {
                 "geographic": [
-                    94.020771665475,
-                    20.742952137666723
+                    94.02234253003414,
+                    20.740058965055816
                 ]
             }
         },
@@ -12284,8 +12413,8 @@
             "max_flow": "__Upper Buywa__:evaporation",
             "position": {
                 "geographic": [
-                    94.02234253003414,
-                    20.740058965055816
+                    94.02658014604188,
+                    20.733656625654284
                 ]
             }
         },
@@ -12295,8 +12424,8 @@
             "flow": "__Upper Sedawgyi__:rain",
             "position": {
                 "geographic": [
-                    96.17033431491058,
-                    22.70098196996537
+                    96.24940997609818,
+                    22.793567673556947
                 ]
             }
         },
@@ -12308,8 +12437,8 @@
             "max_flow": "__Upper Sedawgyi__:evaporation",
             "position": {
                 "geographic": [
-                    96.26043759533006,
-                    22.76407296613252
+                    96.20447296613253,
+                    22.69496240466994
                 ]
             }
         },
@@ -12319,8 +12448,8 @@
             "flow": "__Upper Yeywa__:rain",
             "position": {
                 "geographic": [
-                    97.09125174728109,
-                    22.293114067919003
+                    97.05903264747234,
+                    22.193953874854998
                 ]
             }
         },
@@ -12332,8 +12461,8 @@
             "max_flow": "__Upper Yeywa__:evaporation",
             "position": {
                 "geographic": [
-                    96.98425437068633,
-                    22.228823557983947
+                    97.00128018460433,
+                    22.302570460209804
                 ]
             }
         },
@@ -12343,8 +12472,8 @@
             "flow": "__Yeywa__:rain",
             "position": {
                 "geographic": [
-                    96.433185932081,
-                    21.727351747281084
+                    96.4599015354174,
+                    21.739526749153878
                 ]
             }
         },
@@ -12356,8 +12485,8 @@
             "max_flow": "__Yeywa__:evaporation",
             "position": {
                 "geographic": [
-                    96.46751356854286,
-                    21.61507110767344
+                    96.53400788726124,
+                    21.667963077036394
                 ]
             }
         },
@@ -12367,8 +12496,8 @@
             "flow": "__Zawgyi2__:rain",
             "position": {
                 "geographic": [
-                    96.93334612514501,
-                    21.58273264747233
+                    96.92245174728109,
+                    21.604114067919003
                 ]
             }
         },
@@ -12380,8 +12509,8 @@
             "max_flow": "__Zawgyi2__:evaporation",
             "position": {
                 "geographic": [
-                    96.85036508155095,
-                    21.62410546962541
+                    96.90896767355694,
+                    21.513890023901823
                 ]
             }
         },

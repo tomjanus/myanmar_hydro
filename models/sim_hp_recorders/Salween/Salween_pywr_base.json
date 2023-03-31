@@ -451,8 +451,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Ywathit__:rain",
-            "et_parameter": "__Ywathit__:evaporation",
+            "rainfall_parameter": "__Ywathit__:rain_mm",
+            "et_parameter": "__Ywathit__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -538,8 +538,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Ywathit__:rain",
-            "et_parameter": "__Ywathit__:evaporation",
+            "rainfall_parameter": "__Ywathit__:rain_mm",
+            "et_parameter": "__Ywathit__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [

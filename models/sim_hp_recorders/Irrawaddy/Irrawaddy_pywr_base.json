@@ -950,8 +950,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1021,8 +1021,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1088,8 +1088,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1183,8 +1183,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1270,8 +1270,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Kinda__:rain",
-            "et_parameter": "__Kinda__:evaporation",
+            "rainfall_parameter": "__Kinda__:rain_mm",
+            "et_parameter": "__Kinda__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1357,8 +1357,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1444,8 +1444,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Sedawgyi__:rain",
-            "et_parameter": "__Sedawgyi__:evaporation",
+            "rainfall_parameter": "__Sedawgyi__:rain_mm",
+            "et_parameter": "__Sedawgyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1531,8 +1531,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1598,8 +1598,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1685,8 +1685,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myittha__:rain",
-            "et_parameter": "__Myittha__:evaporation",
+            "rainfall_parameter": "__Myittha__:rain_mm",
+            "et_parameter": "__Myittha__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1772,8 +1772,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myogyi__:rain",
-            "et_parameter": "__Myogyi__:evaporation",
+            "rainfall_parameter": "__Myogyi__:rain_mm",
+            "et_parameter": "__Myogyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1843,8 +1843,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myittha__:rain",
-            "et_parameter": "__Myittha__:evaporation",
+            "rainfall_parameter": "__Myittha__:rain_mm",
+            "et_parameter": "__Myittha__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -1918,8 +1918,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2005,8 +2005,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Sedawgyi__:rain",
-            "et_parameter": "__Sedawgyi__:evaporation",
+            "rainfall_parameter": "__Sedawgyi__:rain_mm",
+            "et_parameter": "__Sedawgyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2080,8 +2080,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Mone Chaung__:rain",
-            "et_parameter": "__Mone Chaung__:evaporation",
+            "rainfall_parameter": "__Mone Chaung__:rain_mm",
+            "et_parameter": "__Mone Chaung__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2167,8 +2167,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Manipur__:rain",
-            "et_parameter": "__Manipur__:evaporation",
+            "rainfall_parameter": "__Manipur__:rain_mm",
+            "et_parameter": "__Manipur__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2238,8 +2238,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Thapanzeik__:rain",
-            "et_parameter": "__Thapanzeik__:evaporation",
+            "rainfall_parameter": "__Thapanzeik__:rain_mm",
+            "et_parameter": "__Thapanzeik__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2325,8 +2325,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Myogyi__:rain",
-            "et_parameter": "__Myogyi__:evaporation",
+            "rainfall_parameter": "__Myogyi__:rain_mm",
+            "et_parameter": "__Myogyi__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
@@ -2412,8 +2412,8 @@
                 }
             },
             "crop_db_url": "../../../model_inputs/crop_parameters.json",
-            "rainfall_parameter": "__Zawgyi2__:rain",
-            "et_parameter": "__Zawgyi2__:evaporation",
+            "rainfall_parameter": "__Zawgyi2__:rain_mm",
+            "et_parameter": "__Zawgyi2__:evaporation_mm",
             "crop_water_factor_parameter": {
                 "type": "monthlyprofile",
                 "values": [
