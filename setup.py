@@ -38,7 +38,11 @@ if __name__ == '__main__':
         package_data={'myanmar_hydro': ['json/*.json'], },
         py_modules=[splitext(basename(path))[0] for path in glob('src/*.py')],
         include_package_data=True,
-        zip_safe=False
+        zip_safe=False,
+        extras_require={
+            # other test dependencies
+            'testing':['IPython','jinja2'],
+        },
     )
 # use_scm_version=True,
 # setup_requires=['setuptools_scm']
