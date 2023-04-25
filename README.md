@@ -37,6 +37,10 @@ The models are simulated at a weekly (7 days) time step.
       ```bash
       pip install -e .
       ```
+      or for testing
+      ```bash
+      pip install -e ".[testing]"
+      ```
    - or as a build
       ```bash
       pip install build .
