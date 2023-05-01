@@ -31,6 +31,7 @@ from myanmar_hydro.custom_pywr_code.parameters import (
     IrrigationWaterRequirementParameter)
 from myanmar_hydro.custom_pywr_code.recorders import (
     RelativeCropYieldRecorder)
+from myanmar_hydro.visualisation import visualise_networks, create_geojson_files
 
 
 IrrigationWaterRequirementParameter.register()
@@ -80,6 +81,23 @@ def fetch_inputs(verbose: bool) -> None:
     download_pywr_inputs(verbose)
     click.echo(click.style(
         "DONE.", bg='blue', fg='black'))
+    
+
+@click.command()
+@click.option("-s", "--show", is_flag=True, 
+              help="Show network in browser.")
+def visualise_network(show: bool) -> None:
+    """Generate gejson files representing the Myanmar water resources model
+    and create an interactive map based on the information in the geojson files.
+    The interactive map is created using Folium - a library providing Python
+    API to JavaScript `leaflet.js` 
+
+    Args:
+        show (bool): Boolean flag defining whether the generated network map
+            in html should be shown after creation
+    """
+    create_geojson_files()
+    visualise_networks(show)
 
 
 @click.command()
@@ -154,4 +172,5 @@ def optimize() -> None:
 
 main.add_command(simulate)
 main.add_command(fetch_inputs)
+main.add_command(visualise_network)
 main.add_command(optimize)

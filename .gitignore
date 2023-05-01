@@ -133,6 +133,10 @@ model_inputs/Irrawaddy
 model_inputs/Salween
 model_inputs/Sittaung
 
+# MAP FILES
+network_map/**/*.qgz
+network_map/**/*.geojson
+
 # Linear program debug/error reports
 *.lp
 *.mps
