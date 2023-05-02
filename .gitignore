@@ -136,6 +136,7 @@ model_inputs/Sittaung
 # MAP FILES
 network_map/**/*.qgz
 network_map/**/*.geojson
+network_map/**/*.html
 
 # Linear program debug/error reports
 *.lp
