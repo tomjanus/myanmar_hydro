@@ -21,8 +21,9 @@ The models are simulated at a weekly (7 days) time step.
 
 The topology and the most important parameters of the model and its components are visualised in [https://tomjanus.github.io/mya_map/](https://tomjanus.github.io/mya_map/). A snapshot of the model map is shown below. 
 <p align="center">
-    <a href="https://tomjanus.github.io/mya_map/" target="_blank" rel="noopener noreferrer"><img alt="myanmar_hydro-map" width="450" src="https://user-images.githubusercontent.com/8837107/235451973-341c9d89-c21f-4668-ac23-14f350bbd9fb.gif"/></a>
+    <a href="https://tomjanus.github.io/mya_map/" target="_blank" rel="noopener noreferrer"><img alt="myanmar_hydro-map" width="650" src="https://user-images.githubusercontent.com/8837107/235599935-2350097a-b294-47ae-ae18-9e555386fa7c.gif"/></a>
 </p>
+
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
