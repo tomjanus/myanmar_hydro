@@ -163,10 +163,10 @@ class Node:
     @property
     def type(self) -> NodeType:
         """Get the node type"""
-        type_str = self.data['type']
+        type_str = self.data['type'].lower()
         if type_str == "link" and 'turbine' in self.name.lower():
             return NodeType("turbine")
-        return NodeType(self.data['type'])
+        return NodeType(type_str)
 
     @property
     def name(self) -> str:
@@ -227,9 +227,13 @@ class Parameter:
     data: Dict[str, Any]
 
     @property
-    def type(self) -> ParameterType:
+    def type(self) -> Union[ParameterType, str]:
         """Get the Parameter type"""
-        return ParameterType(self.data['type'])
+        try:
+            par_type = ParameterType(self.data['type'])
+        except ValueError:
+            par_type = self.data['type']
+        return par_type
     
     @property
     def value(self) -> Optional[Any]:
@@ -320,7 +324,11 @@ class Recorder:
     @property
     def type(self) -> RecorderType:
         """Get the Recorder type"""
-        return RecorderType(self.data['type'])
+        try:
+            rec_type = RecorderType(self.data['type'])
+        except ValueError:
+            rec_type = self.data['type']
+        return rec_type
 
 
 @dataclass
@@ -565,41 +573,46 @@ class PywrToGeoJson:
             types=_types, attribute_getter=LinkNodeAttrs())
 
 
+def model_to_geojson(model_path: pathlib.Path, output_folder: pathlib.Path) -> None:
+    """Convert model to GeoJSON and save to output folder"""
+    converter = PywrToGeoJson.from_json(model_path)
+    # Get all edges
+    edges = converter.get_edges_fc()
+    # Get all nodes
+    link_nodes = converter.get_links_fc()
+    storage_nodes = converter.get_reservoirs_fc()
+    input_nodes = converter.get_inputs_fc()
+    output_nodes = converter.get_outputs_fc()
+    turbine_nodes = converter.get_turbines_fc()
+    # Save the data
+    logger.info("Saving GeoJSON files to %s", output_folder.as_posix())
+    GeoJSONSaver.save(
+        edges, pathlib.Path('edges.geojson'),
+        folder_name=output_folder)
+    GeoJSONSaver.save(
+        link_nodes, pathlib.Path('link_nodes.geojson'),
+        folder_name=output_folder)
+    GeoJSONSaver.save(
+        storage_nodes, pathlib.Path('storage_nodes.geojson'),
+        folder_name=output_folder)
+    GeoJSONSaver.save(
+        input_nodes, pathlib.Path('input_nodes.geojson'),
+        folder_name=output_folder)
+    GeoJSONSaver.save(
+        output_nodes, pathlib.Path('output_nodes.geojson'),
+        folder_name=output_folder)
+    GeoJSONSaver.save(
+        turbine_nodes, pathlib.Path('turbine_nodes.geojson'),
+        folder_name=output_folder)
+
+
 def create_geojson_files() -> None:
     """Create geojson files with model components and save them in the
     network_map directory"""
     for model in MODELS:
         model_path = get_package_file(model['path'])
         output_folder = get_package_file(model['output_folder'])
-        converter = PywrToGeoJson.from_json(model_path)
-        # Get all edges
-        edges = converter.get_edges_fc()
-        # Get all nodes
-        link_nodes = converter.get_links_fc()
-        storage_nodes = converter.get_reservoirs_fc()
-        input_nodes = converter.get_inputs_fc()
-        output_nodes = converter.get_outputs_fc()
-        turbine_nodes = converter.get_turbines_fc()
-        # Save the data
-        logger.info("Saving GeoJSON files to %s", output_folder.as_posix())
-        GeoJSONSaver.save(
-            edges, pathlib.Path('edges.geojson'),
-            folder_name=output_folder)
-        GeoJSONSaver.save(
-            link_nodes, pathlib.Path('link_nodes.geojson'),
-            folder_name=output_folder)
-        GeoJSONSaver.save(
-            storage_nodes, pathlib.Path('storage_nodes.geojson'),
-            folder_name=output_folder)
-        GeoJSONSaver.save(
-            input_nodes, pathlib.Path('input_nodes.geojson'),
-            folder_name=output_folder)
-        GeoJSONSaver.save(
-            output_nodes, pathlib.Path('output_nodes.geojson'),
-            folder_name=output_folder)
-        GeoJSONSaver.save(
-            turbine_nodes, pathlib.Path('turbine_nodes.geojson'),
-            folder_name=output_folder)
+        model_to_geojson(model_path, output_folder)
 
 
 if __name__ == "__main__":
