@@ -162,6 +162,13 @@ OUTPUT_SAVERS: Set[Type[PywrModelOutputSaver]] = (
     PywrModelOutputToHDF, PywrModelOutputToPickle, PywrModelOutputToParquet)
 
 
+def available_output_extensions() -> str:
+    ext_list: List[str] = []
+    for saver in OUTPUT_SAVERS:
+        ext_list.extend(saver.extensions)
+    return ", ".join(ext_list)
+
+
 @dataclass
 class SaveByExtension:
     """Saves pywr model output to a file using output saving strategy

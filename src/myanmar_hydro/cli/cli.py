@@ -1,18 +1,5 @@
 """
-Module that contains the command line application.
-
-Why does this file exist, and why not put this in __main__?
-
-  You might be tempted to import things from __main__ later, but that will cause
-  problems: the code will get executed twice:
-
-  - When you run `python -m reemission` python will execute
-    ``__main__.py`` as a script. That means there won't be any
-    ``reemission.__main__`` in ``sys.modules``.
-  - When you import __main__ it will get executed again (as a module) because
-    there's no ``reemission.__main__`` in ``sys.modules``.
-
-  Also see (1) from http://click.pocoo.org/5/setuptools/#setuptools-integration
+Command Line Interface for Myanmar Hydro.
 """
 from typing import Dict, Optional
 import logging
@@ -26,7 +13,7 @@ from myanmar_hydro.dam_model.template import ModelBasin
 from myanmar_hydro.dam_model.pywr_dams import PywrDB, PywrDamCollection
 from myanmar_hydro.scenarios.inv_scenario import InvestmentScenario
 from myanmar_hydro.scenarios.sc_model import PywrHPScenarioModel
-from myanmar_hydro.pywr_model_savers import SaveByExtension
+from myanmar_hydro.pywr_model_savers import SaveByExtension, available_output_extensions
 from myanmar_hydro.custom_pywr_code.parameters import (
     IrrigationWaterRequirementParameter)
 from myanmar_hydro.custom_pywr_code.recorders import (
@@ -102,7 +89,7 @@ def visualise_network(show: bool) -> None:
 
 @click.command()
 @click.option("-m", "--model", type=click.Path(exists=True, dir_okay=False),
-              required=True)
+              required=True, help="Path to JSON file containing the Pywr model")
 @click.option("-s", "--scenario", type=click.STRING,
               help="Dam configuration scenario. If not provided, model is simulated `as is`")
 @click.option("-sk", "--scenario-key", type=click.STRING,
@@ -152,14 +139,20 @@ def simulate(model: str, scenario: Optional[str], scenario_key: Optional[str],
         sc_model.apply_scenario(scenario=investment_sc)
     else:
         sc_model = model_pywr
+    if not output:
+            click.echo("Output file not provided - see usage by typing 'myanmar simulate --help'. Results will not be saved.")
+            click.echo(f"Available extensions, {available_output_extensions()}")
+            click.echo("To save results to one of the supported formats, e.g. CSV type 'myanmar simulate [MODEL_FILE] -o [OUTPUT.csv]'")
+            click.echo("Saving to multiple files is also supported, e.g. 'myanmar simulate -m [MODEL_FILE] - o [OUTPUT.csv] - o [OUTPUT.h5]'")
+            if not click.confirm('Do you want to continue simulating without saving the results?'):
+                exit()
     click.echo(click.style(
         f"Running model `{model_name}`", blink=False, bg='blue', fg='black'))
     sc_model.run()
     # Save results
-    if output:
-        save_by = SaveByExtension()
-        for output_file in output:
-            save_by.save(sc_model, pathlib.Path(output_file))
+    save_by = SaveByExtension()
+    for output_file in output:
+        save_by.save(sc_model, pathlib.Path(output_file))
     click.echo(click.style(
         "Calculation finished", blink=False, bg='green', fg='black'))
     
