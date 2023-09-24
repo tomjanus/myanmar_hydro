@@ -5,6 +5,7 @@
 - Custom irrigation water demand: `test_custom_irrigation.py` 
 - Abstractions from reservoirs: `test_reservoir_abstraction.py`
 - Abstractions from river streams: `test_river_abstraction.py`
+- Abstractions from river with upstream storage: `test_river_reservoir_abstraction.py`
 - Abstractions from agricultural reservoir equipped with Ogee overflow: `test_agri_reservoir_abstraction.py`
 - Abstractions from agricultural reservoir with water release governed by a flow-volume relationship (curve), similarly to HP reservoirs: `test_agri_reservoir_abstraction_control_curve.py`
 
@@ -156,6 +157,26 @@ If the observed flow signal coming from the rolling mean flow recorder is below 
         "values":[0,1]}
 ```
 
+### Abstractions from river streams directly and via upstream storage
+
+Abstraction with upstream water storage is set up as follows:
+* Water is abstracted from the `River_split` node and split into two paths: the irrigation demand node and the reservoir.
+* The abstraction flow is zero if the rolling mean of the flow in the rivergauge node falls below the threshold. 
+* Direct abstraction from river has a higher priority than abstraction via reservoir, i.e. irrigation demand is satisfied first using the water taken up directly from the river stream and if this is not possible, e.g. because it would violate the Minimum Environmental Flow downstream, then the water is taken up from the reservoir. 
+* Spill from the reservoir (storage) is directed back to the `River_Gauge` node.
+
+The proportions of costs are as follows: `Demand` **<-6>**, `River_Abstraction` **<-4>**, `Storage` **<-3>**, `Spill` **<+1>**. In this way, agricultural demand is first satisfied via river abstraction (total cost of -10). If the demand cannot be satisfied via river abstraction, the demand is satisfied from reservoir. Water tends to pass through the reservoir, either to satisfy the agricultural demand (total cost of -9) or overflows the reservoir and comes back to the `River_Gauge` node via spill node (total cost of -2). River abstraction and Reservoir abstraction share the same rule, i.e. are based on the flow conditions in the `River_Gauge`.
+
+```mermaid
+graph LR;
+    River_split-->River_Gauge-->Merge
+    River_split-->River_Abstraction-->Demand
+    River_split-->Reservoir_Abstraction-->Storage-->Demand
+    Storage-->Spill-->River_Gauge
+    Demand-.->Return
+    Return-->Merge
+```
+
 ### Abstractions from irrigation reservoirs equipped with overflows
 
 Abstractions from irrigation reservoirs equipped with overflows resembles abstractions from river sections. As in the case of abstractions from rivers, demand restrictions are a function of the flow regime in the downstream `RiverGauge` node. 
@@ -195,7 +216,7 @@ The parameter in the above example calculates the flow from Ogee spillway with c
     }
 ```
 
-### Abstractions from irrigation reservoirs equipped operated using flow-volume release rules
+### Abstractions from irrigation reservoirs operated using flow-volume release rules
 
 It may be difficult to adjust the Ogee overflow parameters such that the operation of the reservoir under varying conditions, e.g. climate change perturbed inputs, is adaptive and maximizes the availability of water for irrigation whilst satisfying the environmental flow constraints. In such cases, the water release from reservoirs can be modelled using a volume-flow release curve, similiarly to what is often applied in the operation of hydroelectric reservoirs. The water abstraction configuration is the same like in case of reservoirs equipped with overflows, but the overflow discharge is modelled with Pywr's `ControlCurveInterpolatedParameter` parameter instead, e.g.
 ```json

@@ -1,0 +1,195 @@
+{
+    "metadata":{
+        "title": "Irrigation test network",
+        "description": "Simple network to test irrigation abstraction from rivers with upstream storage",
+        "minimum_version": "1.0"
+    },
+    "timestepper":{
+        "start": "1981-01-01",
+        "end": "1991-12-01",
+        "timestep": 7
+    },
+
+    "nodes": [
+        {
+            "name": "Catchment",
+            "type": "catchment",
+            "flow": "Catchment__:Inflows",
+            "comment": "Units []"
+        },
+        {
+            "name": "Split",
+            "type": "river"
+        },
+        {
+            "name": "Reservoir",
+            "type": "storage",
+            "cost": -3,
+            "initial_volume": 232,
+            "initial_volume_pc": 1.0,
+            "max_volume": 232,
+            "comment": "Units [Hm3]"
+        },
+        {
+            "name": "Spill",
+            "type": "link",
+            "cost": 1
+        },
+        {   "name": "River_Abstraction",
+            "type": "link",
+            "cost": -4,
+            "max_flow": "River_Abstraction_Flow",
+            "comment": "Limit abstraction as a function of river flow"
+        },
+        {   "name": "Reservoir_Abstraction",
+            "type": "link",
+            "max_flow": "Reservoir_Abstraction_Flow",
+            "comment": "Limit abstraction as a function of river flow"
+        },
+        {
+            "name": "Irrigation_demand",
+            "type": "output",
+            "max_flow": "Irrigation_demand__:Demand",
+            "cost": -6,
+            "comment": "Units []"
+        },
+        {
+            "name": "Irrigation_return",
+            "type": "input"
+        },
+        {
+            "name": "Irrigation_return_proportions",
+            "type": "aggregatednode",
+            "nodes": ["Irrigation_demand", "Irrigation_return"],
+            "factors": [1, 0.2]
+        },
+        {
+            "name": "Rivergauge",
+            "type": "link",
+            "comment": "units []"
+        },
+        {
+            "name": "Merge",
+            "type": "river",
+            "comment": "units []"
+        },
+        {
+            "name": "Outlet",
+            "cost": -1,
+            "type": "output"
+        }
+    ],
+    "edges":[
+        ["Catchment","Split"],
+        ["Split","River_Abstraction"],
+        ["River_Abstraction","Irrigation_demand"],
+        ["Split", "Reservoir_Abstraction"],
+        ["Reservoir_Abstraction", "Reservoir"],
+        ["Reservoir", "Irrigation_demand"],
+        ["Reservoir", "Spill"],
+        ["Spill", "Rivergauge"],
+        ["Split","Rivergauge"],
+        ["Irrigation_return", "Merge"],
+        ["Rivergauge","Merge"],
+        ["Merge","Outlet"]
+    ],
+    "parameters":
+    {
+        "Catchment__:Inflows": {
+            "type": "dataframe",
+            "url": "../inputs/Inflows_trimmed.xlsx",
+            "index_col": "timestamp",
+            "column": "Goczalkowice",
+            "comment": "[]"
+        },
+        "Irrigation_demand__:Demand":{
+            "type": "monthlyprofile",
+            "values": [1.20, 1.90, 2.97, 1.24, 0.5, 0.5, 0.3, 2, 1, 0.91, 1.53, 1.02]
+        },
+        "Reservoir_Abstraction_Max_Flow":{
+            "type": "constant",
+            "values": 5
+        },
+        "River_Abstraction_Flow": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                "Abstraction_Restriction",
+                "Irrigation_demand__:Demand"
+            ]
+        },
+        "Reservoir_Abstraction_Flow": {
+            "type": "aggregated",
+            "agg_func": "product",
+            "parameters": [
+                "Abstraction_Restriction",
+                "Reservoir_Abstraction_Max_Flow"
+            ]
+        },
+        "Abstraction_Restriction": {
+        	"type": "RecorderThreshold",
+        	"recorder": "__Rivergauge__:rolling_mean",
+        	"threshold": 5,
+        	"predicate": "GT",
+        	"values":[0,1]
+        }
+    },
+    "recorders": {
+        "Agro-deficit": {
+            "type": "NumpyArrayNodeDeficitRecorder",
+            "node": "Irrigation_demand",
+            "temporal_agg_func": {
+                "func": "percentile",
+                "args": [
+                    20
+                ]
+            },
+            "is_objective": null
+        },
+        "Agro_water-recorder":{
+            "type": "NumpyArrayParameterRecorder",
+            "parameter": "Irrigation_demand__:Demand"
+        },
+        "Agro-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Irrigation_demand"
+        },
+        "Split-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Split"
+        },
+        "Rivergauge-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Rivergauge"
+        },
+        "Catchment-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Catchment"
+        },
+        "Agro-flow-return": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Irrigation_return"
+        },
+        "Reservoir-water": {
+            "type": "NumpyArrayStorageRecorder",
+            "node": "Reservoir"
+        },
+        "River_abstraction-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "River_Abstraction"
+        },
+        "Reservoir_abstraction-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Reservoir_Abstraction"
+        },  
+        "Spill-flow": {
+            "type": "NumpyArrayNodeRecorder",
+            "node": "Spill"
+        },  
+        "__Rivergauge__:rolling_mean":{
+	    "type": "RollingMeanFlowNodeRecorder",
+	    "node": "Rivergauge",
+	    "timesteps": 4
+	}
+    }
+}
