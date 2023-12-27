@@ -8,6 +8,7 @@
 * sim_hp_recorders_new_pywr: Same as above but files modified to work with the newest version of pywr.
 * sim_hp_irr_recorders: Model versions with hydropower recorders plus irrigation water demand and irrigation water deficit recorders.
 * sim_hp_irr_recorders_new_pywr: Same as above but files modified to work with the newest version of pywr.
+* sim_hp_recorders_new_pywr_aligned: Same as sim_hp_recorders but with modified parameters to match the HP production from IFC data.
 
 
 # Model information
