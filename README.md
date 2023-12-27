@@ -25,6 +25,22 @@ The topology and the most important parameters of the model and its components a
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
+### Model calibration - HP
+
+The models were compared against annual hydropower production estimates from IFC using historical flow time-series - see the [SEA of the Hydropower Sector in Myanmar Resources Page](https://www.ifc.org/en/insights-reports/2018/sea-of-the-hydropower-sector-in-myanmar-resources-page).
+The comparison of annual HP production figures is shown below:
+![annual_power_gen](https://github.com/tomjanus/myanmar_hydro/assets/8837107/2e71c73f-923d-45aa-9ad1-bf9d6aa73588)
+The values align pretty well with occasional larger discrepancies which were not rectified because we were not sure about the accurracy of the data and the extent of modelling performed by the IFC. We therefore arrived at the "best guess" given the information provided by the IFC report, data from other sources and our own hydrological modelling.
+The plant factors from our model and from IFC data are shown below.
+![plant_factors](https://github.com/tomjanus/myanmar_hydro/assets/8837107/cd002802-8cbe-41f4-9884-f89f87fe9529)
+Similarly to annual power generation figures, plant factor estimates align well with the IFC data.
+
+We also compared the firm power estimates from our model against IFC. The results are summarised in the figure below.
+![firm_power](https://github.com/tomjanus/myanmar_hydro/assets/8837107/cd2b6d65-5292-437b-8d54-085cbb8c55c3)
+Here we can see that IFC is more optimistic with regards to firm power produced by the hydroelectric units. Our modelling efforts show that the amount of firm power is generally much less than the IFC estimates show due to the variability of the river flows between the dry and wet periods resulting in seasonal emptying of reservoirs, in particular the ones with smaller residence times.
+This is particularly visible in the figure below that shows firm power as a fraction of installed capacity.
+![firm_power_frac](https://github.com/tomjanus/myanmar_hydro/assets/8837107/c1c844b8-8ea9-4a56-a94b-0e9019d4d8c7)
+
 ## Installation
 ### From GitHub
 1. Clone the repository using either:
