@@ -41,6 +41,8 @@ Here we can see that IFC is more optimistic with regards to firm power produced 
 This is particularly visible in the figure below that shows firm power as a fraction of installed capacity.
 ![firm_power_frac](https://github.com/tomjanus/myanmar_hydro/assets/8837107/c1c844b8-8ea9-4a56-a94b-0e9019d4d8c7)
 
+Similar observations to ours were reported in [https://www.sciencedirect.com/science/article/pii/S2352484721011768](https://www.sciencedirect.com/science/article/pii/S2352484721011768)
+
 ## Installation
 ### From GitHub
 1. Clone the repository using either:

@@ -11,7 +11,7 @@ data:
     file: "all_dams_replaced_refactored.shp"
   pywr_inputs:
     url_manifesto: "https://drive.google.com/file/d/1OlNcypFW0t-O2CB1fb_8xt3zEIr8N0WD/view?usp=share_link"
-    manifesto_md5: "97b269d5b731963bc2a8473c7e92880f"
+    manifesto_md5: "da6acfb3179724bbd5c18409827ea923"
     manifesto_filename: "file_manifesto.yaml"
   pywr:
     model_folder: '../../models/pywr/sim_hp_recorders/'
