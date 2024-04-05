@@ -1,0 +1,120 @@
+{
+    "irrawaddy": {
+        "__catchment_Laza__:flow": {
+            "base": 0,
+            "factor": 365
+        },
+        "__catchment_Renan__:flow": {
+            "base": 20,
+            "factor": 10
+        },
+        "__catchment_Dapein_1__:flow": {
+            "base": 4,
+            "factor": 25
+        },
+        "__catchment_Shweli1__:flow": {
+            "base": 4,
+            "factor": 2
+        },
+        "__catchment_Thapanzeik__:flow": {
+            "base": 2.2,
+            "factor": 2.0
+        },
+        "__catchment_Manipur__:flow": {
+            "base": 2.2,
+            "factor": 8
+        },
+        "__catchment_Nam_Tu__:flow": {
+            "base": 3.0,
+            "factor": 1
+        },
+        "__catchment_Nam_Hsim__:flow": {
+            "base": 0.7,
+            "factor": 1
+        },
+        "__catchment_Zawgyi1__:flow": {
+            "base": 0.1,
+            "factor": 0.8
+        },
+        "__catchment_Upper_Buywa__:flow": {
+            "base": 0.1,
+            "factor": 0.8
+        },
+        "__catchment_Mindon__:flow": {
+            "base": 0.1,
+            "factor": 1
+        },
+        "__catchment_Myittha__:flow": {
+            "base": 0.1,
+            "factor": 1
+        }
+    },
+    "salween": {
+        "__catchment_KunLong__:flow": {
+            "base": 10,
+            "factor": 5
+        },
+        "__catchment_MongTon__:flow": {
+            "base": 0,
+            "factor": 30
+        },
+        "__catchment_Mantong__:flow": {
+            "base": 5,
+            "factor": 10
+        },
+        "__catchment_Nam Hka__:flow": {
+            "base": 3,
+            "factor": 2
+        },
+        "__catchment_Yunzalin__:flow": {
+            "base": 0.1,
+            "factor": 1
+        }
+    },
+    "sittaung": {
+        "__catchment_Saing_Din__:flow": {
+            "base": 0.2,
+            "factor": 1
+        },
+        "__catchment_Lemro_1__:flow": {
+            "base": 15,
+            "factor": 85
+        },
+        "__catchment_Thahtay__:flow": {
+            "base": 0,
+            "factor": 0.15
+        },
+        "__catchment_Than Dwe__:flow": {
+            "base": 0,
+            "factor": 3
+        },
+        "__catchment_Paung Laung (Upper)__:flow": {
+            "base": 3,
+            "factor": 2
+        },
+        "__catchment_Nancho__:flow": {
+            "base": 1,
+            "factor": 50
+        },
+        "__catchment_Kabaung__:flow": {
+            "base": 1,
+            "factor": 1.7
+        },
+        "__catchment_Kun Chaung__:flow": {
+            "base": 1.2,
+            "factor": 0.7
+        },
+        "__catchment_Shwegyin__:flow": {
+            "base": 5,
+            "factor": 25
+        },
+        "__catchment_Belin__:flow": {
+            "base": 2,
+            "factor": 10
+        },
+        "__catchment_Taninthayi__:flow": {
+            "base": 0,
+            "factor": 50
+        }
+    }
+}
